@@ -1,0 +1,20 @@
+# 由 xmas-2026 仓库 .appmanager/config.yaml 的发布脚本生成，这里是副本。
+# 服务器上的位置：/etc/systemd/system/xmas.service
+# node 的路径以服务器上 `command -v node` 为准，发布脚本会自动填。
+[Unit]
+Description=xmas-2026 (bead wall and christmas tree)
+After=network.target
+
+[Service]
+WorkingDirectory=/root/xmas-2026
+Environment=PORT=3100
+Environment=XMAS_DATA_DIR=/root/xmas-data
+EnvironmentFile=-/root/xmas-secrets/xmas.env
+ExecStart=/usr/bin/node server/index.mjs
+Restart=always
+RestartSec=2
+StandardOutput=append:/root/xmas.log
+StandardError=append:/root/xmas.log
+
+[Install]
+WantedBy=multi-user.target

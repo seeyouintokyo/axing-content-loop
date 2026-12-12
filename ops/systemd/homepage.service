@@ -1,0 +1,18 @@
+# 由 homepage 仓库 .appmanager/config.yaml 的发布脚本生成，这里是副本。
+# 服务器上的位置：/etc/systemd/system/homepage.service
+# npm 的路径以服务器上 `command -v npm` 为准，发布脚本会自动填。
+[Unit]
+Description=axing homepage (Next.js)
+After=network.target
+
+[Service]
+WorkingDirectory=/root/homepage
+Environment=NODE_ENV=production
+ExecStart=/bin/bash -c 'set -a; [ -f /root/homepage-secrets/payment.env ] && . /root/homepage-secrets/payment.env; set +a; exec /usr/bin/npm start -- -p 3000'
+Restart=always
+RestartSec=3
+StandardOutput=append:/root/app.log
+StandardError=append:/root/app.log
+
+[Install]
+WantedBy=multi-user.target

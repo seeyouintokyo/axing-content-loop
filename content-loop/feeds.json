@@ -1,0 +1,74 @@
+[
+  {
+    "id": "sspai",
+    "name": "少数派",
+    "group": "中文科技与工具",
+    "url": "https://sspai.com/feed",
+    "enabled": true,
+    "limit": 8
+  },
+  {
+    "id": "36kr",
+    "name": "36氪快讯",
+    "group": "中文科技与商业",
+    "url": "https://36kr.com/feed",
+    "enabled": true,
+    "limit": 8
+  },
+  {
+    "id": "ruanyifeng",
+    "name": "阮一峰科技周刊",
+    "group": "中文技术周刊",
+    "url": "https://www.ruanyifeng.com/blog/atom.xml",
+    "enabled": true,
+    "limit": 5
+  },
+  {
+    "id": "v2ex",
+    "name": "V2EX 热帖",
+    "group": "中文开发者社区",
+    "url": "https://www.v2ex.com/index.xml",
+    "enabled": true,
+    "limit": 8
+  },
+  {
+    "id": "zhihu_hot",
+    "name": "知乎热榜",
+    "group": "中文全网热榜",
+    "url": "https://rsshub.rssforever.com/zhihu/hotlist",
+    "enabled": true,
+    "limit": 8
+  },
+  {
+    "id": "simonw",
+    "name": "Simon Willison",
+    "group": "海外 AI 一手源",
+    "url": "https://simonwillison.net/atom/everything/",
+    "enabled": true,
+    "limit": 8
+  },
+  {
+    "id": "openai_blog",
+    "name": "OpenAI Blog",
+    "group": "海外 AI 一手源",
+    "url": "https://openai.com/news/rss.xml",
+    "enabled": true,
+    "limit": 6
+  },
+  {
+    "id": "hn_ai",
+    "name": "HN AI 热帖",
+    "group": "海外极客社区",
+    "url": "https://hnrss.org/newest?q=AI+OR+LLM+OR+Claude+OR+Agent&points=80",
+    "enabled": true,
+    "limit": 8
+  },
+  {
+    "id": "producthunt",
+    "name": "Product Hunt",
+    "group": "海外新品榜",
+    "url": "https://www.producthunt.com/feed",
+    "enabled": true,
+    "limit": 8
+  }
+]

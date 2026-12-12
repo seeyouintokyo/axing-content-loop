@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>阿星排版器 · Markdown 一键排成公众号文章</title>
+<style>/*__CSS__*/</style>
+</head>
+<body>
+<header class="top">
+  <div class="brand">
+    <span class="logo">排</span>
+    <div><b>阿星排版器</b><small>Markdown 一键排成公众号文章 · 开源免费</small><span class="wechat">作者阿星 · 微信 <em>YOUR_WECHAT_ID</em></span></div>
+  </div>
+  <div class="actions">
+    <button id="toggleEditor" class="btn ghost" type="button">编辑原文</button>
+    <button id="download" class="btn" type="button">下载 HTML</button>
+    <button id="copy" class="btn primary" type="button">复制全文到公众号</button>
+  </div>
+</header>
+<section class="bar">
+  <div class="row"><span class="label">风格</span><div id="styles" class="chips"></div></div>
+  <div class="row"><span class="label">配色</span><div id="palettes" class="chips"></div></div>
+</section>
+<main class="work">
+  <section class="pane editor">
+    <div class="pane-head">
+      <b>Markdown</b>
+      <span class="tools">
+        <label class="link">打开文件<input id="file" type="file" accept=".md,.markdown,.txt,image/*" multiple hidden></label>
+        <button id="sample" class="link" type="button">载入示例</button>
+        <button id="clear" class="link" type="button">清空</button>
+      </span>
+    </div>
+    <textarea id="md" spellcheck="false" placeholder="把 Markdown 粘贴到这里，或者把 .md 文件和图片（整个文件夹也行）一起拖进来"></textarea>
+    <div class="drop">松手导入 Markdown 和图片</div>
+  </section>
+  <section class="pane preview">
+    <div class="pane-head"><b>手机预览</b><span id="combo" class="muted"></span></div>
+    <div class="phone">
+      <div class="screen">
+        <p id="wxTitle" class="wx-title"></p>
+        <p class="wx-meta">预览 · 实际效果以公众号为准</p>
+        <div id="article"></div>
+      </div>
+    </div>
+  </section>
+  <aside class="pane report">
+    <div class="pane-head"><b>粘贴前检查</b></div>
+    <ul id="report"></ul>
+    <div class="howto">
+      <b>怎么用</b>
+      <ol>
+        <li>左边粘贴 Markdown，或把 .md 和图片一起拖进来</li>
+        <li>上面挑风格和配色，整篇跟着变</li>
+        <li>点「复制全文到公众号」，到公众号编辑器正文里粘贴</li>
+      </ol>
+      <p class="author">作者阿星，微信 <b>YOUR_WECHAT_ID</b>，欢迎加我交流</p>
+    </div>
+  </aside>
+</main>
+<div id="toast" class="toast"></div>
+<!--__INITIAL__-->
+<script>/*__APP__*/</script>
+</body>
+</html>

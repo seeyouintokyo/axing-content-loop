@@ -1,0 +1,29 @@
+name: 接入新平台
+description: 希望官方团队接入一个麦田还没有的平台。请提 Issue，不要开 PR。
+labels: [enhancement]
+body:
+  - type: markdown
+    attributes:
+      value: 不要贴账号、Cookie、token。
+  - type: input
+    id: name
+    attributes:
+      label: 平台名称
+    validations: { required: true }
+  - type: input
+    id: link
+    attributes:
+      label: 创作者后台或帮助文档的链接
+      description: 选填。公开页面即可。
+  - type: dropdown
+    id: scope
+    attributes:
+      label: 希望做到哪一步
+      multiple: true
+      options: [发布时填写, 采作品数据, 采粉丝, 大屏上显示]
+  - type: textarea
+    id: scene
+    attributes:
+      label: 你的使用场景
+      description: 你怎么用这个平台、为什么需要麦田接上。不要贴账号、Cookie、token。
+    validations: { required: true }

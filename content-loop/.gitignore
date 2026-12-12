@@ -1,0 +1,14 @@
+.env
+.state/
+outputs/
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store
+
+# 个人照片，不进仓库
+data/portraits/
+
+# 本机 IDE / 个人配置与视频素材，不进仓库
+.claude/
+英雄之旅视频素材/

@@ -1,0 +1,4 @@
+interface:
+  display_name: "阿星写作 DNA"
+  short_description: "按阿星公众号文章蒸馏出的规则写作、改稿和审校"
+  default_prompt: "用 $axing-writing-dna 按我的写作风格写一篇有真实结果的实操文章。"

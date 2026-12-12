@@ -1,0 +1,7194 @@
+[
+  {
+    "title": "AI知识付费，一上午卖2000复盘",
+    "date": "2026-10-21",
+    "author": "阿星",
+    "column": null,
+    "article_type": "复盘/经验",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "效率/工作流",
+      "创业/商业",
+      "工具/产品"
+    ],
+    "hook_type": "场景/时机式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 6234,
+    "notable": "自动初标；图片数=6；小标题数=0。分类字段需人工复核。",
+    "source_file": "001_AI知识付费，一上午卖2000复盘.md",
+    "image_count": 6,
+    "heading_count": 0
+  },
+  {
+    "title": "劝人创业，天打雷劈",
+    "date": "2026-10-21",
+    "author": "阿星",
+    "column": null,
+    "article_type": "复盘/经验",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "效率/工作流",
+      "创业/商业",
+      "工具/产品"
+    ],
+    "hook_type": "场景/时机式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 4052,
+    "notable": "自动初标；图片数=5；小标题数=0。分类字段需人工复核。",
+    "source_file": "002_劝人创业，天打雷劈.md",
+    "image_count": 5,
+    "heading_count": 0
+  },
+  {
+    "title": "Lovart 2.0个人设计AgentArti，我拿7条真实设计委托测完了",
+    "date": "2026-10-19",
+    "author": "阿星",
+    "column": null,
+    "article_type": "工具实测/开发记录",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "工具/产品"
+    ],
+    "hook_type": "场景/时机式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 14712,
+    "notable": "自动初标；图片数=52；小标题数=0。分类字段需人工复核。",
+    "source_file": "005_Lovart 2.md",
+    "image_count": 52,
+    "heading_count": 0
+  },
+  {
+    "title": "已开源！拖入口播就出片：Grok Bot 做 IP 视频包装，颜值爆表",
+    "date": "2026-10-15",
+    "author": "阿星",
+    "column": null,
+    "article_type": "工具实测/开发记录",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "工具/产品"
+    ],
+    "hook_type": "场景/时机式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "官方/公开资料"
+    ],
+    "word_count": 5840,
+    "notable": "自动初标；图片数=22；小标题数=0。分类字段需人工复核。",
+    "source_file": "006_已开源！拖入口播就出片：Grok Bot 做 IP 视频包装，颜值爆表.md",
+    "image_count": 22,
+    "heading_count": 0
+  },
+  {
+    "title": "codex做口播动画视频，只要5分钟",
+    "date": "2026-10-14",
+    "author": "阿星",
+    "column": null,
+    "article_type": "资讯/工具盘点",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "效率/工作流",
+      "工具/产品"
+    ],
+    "hook_type": "场景/时机式",
+    "structure_pattern": "过程/时间线",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 4853,
+    "notable": "自动初标；图片数=16；小标题数=0。分类字段需人工复核。",
+    "source_file": "007_codex做口播动画视频，只要5分钟.md",
+    "image_count": 16,
+    "heading_count": 0
+  },
+  {
+    "title": "14个宝藏AI自媒体工具，第2个让我的播放量翻了10倍！",
+    "date": "2026-10-12",
+    "author": "阿星AI工作室",
+    "column": null,
+    "article_type": "资讯/工具盘点",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "效率/工作流",
+      "工具/产品"
+    ],
+    "hook_type": "数字/结果式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 10272,
+    "notable": "自动初标；图片数=31；小标题数=22。分类字段需人工复核。",
+    "source_file": "008_14个宝藏AI自媒体工具，第2个让我的播放量翻了10倍！.md",
+    "image_count": 31,
+    "heading_count": 22
+  },
+  {
+    "title": "我用codex做了个算卦站，上线这5个坑是自己踩的",
+    "date": "2026-10-11",
+    "author": "阿星",
+    "column": null,
+    "article_type": "工具实测/开发记录",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "工具/产品"
+    ],
+    "hook_type": "数字/结果式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料"
+    ],
+    "word_count": 4039,
+    "notable": "自动初标；图片数=8；小标题数=0。分类字段需人工复核。",
+    "source_file": "009_我用codex做了个算卦站，上线这5个坑是自己踩的.md",
+    "image_count": 8,
+    "heading_count": 0
+  },
+  {
+    "title": "豆包工作接管 WPS，我把它彻底跑通了",
+    "date": "2026-10-10",
+    "author": "阿星",
+    "column": null,
+    "article_type": "资讯/工具盘点",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "效率/工作流",
+      "工具/产品"
+    ],
+    "hook_type": "场景/时机式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料"
+    ],
+    "word_count": 4859,
+    "notable": "自动初标；图片数=16；小标题数=0。分类字段需人工复核。",
+    "source_file": "011_豆包工作接管 WPS，我把它彻底跑通了.md",
+    "image_count": 16,
+    "heading_count": 0
+  },
+  {
+    "title": "codex做苹果App上架，只要5步太省心丨阿星开发日记",
+    "date": "2026-10-09",
+    "author": "阿星",
+    "column": null,
+    "article_type": "工具实测/开发记录",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "工具/产品"
+    ],
+    "hook_type": "数字/结果式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 4385,
+    "notable": "自动初标；图片数=13；小标题数=0。分类字段需人工复核。",
+    "source_file": "014_codex做苹果App上架，只要5步太省心丨阿星开发日记.md",
+    "image_count": 13,
+    "heading_count": 0
+  },
+  {
+    "title": "我用codex开发显化app，小白可上手",
+    "date": "2026-10-08",
+    "author": "阿星",
+    "column": null,
+    "article_type": "工具实测/开发记录",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容"
+    ],
+    "hook_type": "第一人称行动式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 3776,
+    "notable": "自动初标；图片数=10；小标题数=0。分类字段需人工复核。",
+    "source_file": "016_我用codex开发显化app，小白可上手.md",
+    "image_count": 10,
+    "heading_count": 0
+  },
+  {
+    "title": "打工人用AI搞第二曲线，做好这 10 个准备再动丨AI自媒体为例",
+    "date": "2026-10-07",
+    "author": "阿星",
+    "column": null,
+    "article_type": "资讯/工具盘点",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "创业/商业",
+      "工具/产品"
+    ],
+    "hook_type": "数字/结果式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 5654,
+    "notable": "自动初标；图片数=10；小标题数=0。分类字段需人工复核。",
+    "source_file": "018_打工人用AI搞第二曲线，做好这 10 个准备再动丨AI自媒体为例.md",
+    "image_count": 10,
+    "heading_count": 0
+  },
+  {
+    "title": "codex自动生成小红书卡片，5分钟转型 AI博主",
+    "date": "2026-10-07",
+    "author": "阿星",
+    "column": null,
+    "article_type": "资讯/工具盘点",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "工具/产品"
+    ],
+    "hook_type": "场景/时机式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料"
+    ],
+    "word_count": 4774,
+    "notable": "自动初标；图片数=14；小标题数=0。分类字段需人工复核。",
+    "source_file": "020_codex自动生成小红书卡片，5分钟转型 AI博主.md",
+    "image_count": 14,
+    "heading_count": 0
+  },
+  {
+    "title": "百万营收自媒体经验，我想教会你丨阿星AI自媒体实战营",
+    "date": "2026-10-04",
+    "author": "阿星",
+    "column": null,
+    "article_type": "复盘/经验",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "效率/工作流",
+      "创业/商业",
+      "工具/产品"
+    ],
+    "hook_type": "场景/时机式",
+    "structure_pattern": "过程/时间线",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 4712,
+    "notable": "自动初标；图片数=3；小标题数=0。分类字段需人工复核。",
+    "source_file": "021_百万营收自媒体经验，我想教会你丨阿星AI自媒体实战营.md",
+    "image_count": 3,
+    "heading_count": 0
+  },
+  {
+    "title": "codex神级skills，每月帮我省40%token",
+    "date": "2026-10-03",
+    "author": "阿星",
+    "column": null,
+    "article_type": "资讯/工具盘点",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "工具/产品"
+    ],
+    "hook_type": "数字/结果式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料"
+    ],
+    "word_count": 7600,
+    "notable": "自动初标；图片数=28；小标题数=0。分类字段需人工复核。",
+    "source_file": "022_codex神级skills，每月帮我省40%token.md",
+    "image_count": 28,
+    "heading_count": 0
+  },
+  {
+    "title": "codex实操工作坊丨招募中",
+    "date": "2026-10-02",
+    "author": "阿星",
+    "column": null,
+    "article_type": "资讯/工具盘点",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "效率/工作流",
+      "工具/产品"
+    ],
+    "hook_type": "观点/结果式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 3054,
+    "notable": "自动初标；图片数=7；小标题数=0。分类字段需人工复核。",
+    "source_file": "023_codex实操工作坊丨招募中.md",
+    "image_count": 7,
+    "heading_count": 0
+  },
+  {
+    "title": "如何在24小时内永久解锁执行力？丨阿星AI认知",
+    "date": "2026-10-02",
+    "author": "阿星",
+    "column": null,
+    "article_type": "教程/指南",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容"
+    ],
+    "hook_type": "问题式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 6264,
+    "notable": "自动初标；图片数=9；小标题数=0。分类字段需人工复核。",
+    "source_file": "024_如何在24小时内永久解锁执行力？丨阿星AI认知.md",
+    "image_count": 9,
+    "heading_count": 0
+  },
+  {
+    "title": "我用WorkBuddy蒸馏自己公众号，10分钟复制9年写作经验",
+    "date": "2026-09-30",
+    "author": "阿星",
+    "column": null,
+    "article_type": "工具实测/开发记录",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "工具/产品"
+    ],
+    "hook_type": "场景/时机式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "官方/公开资料"
+    ],
+    "word_count": 3792,
+    "notable": "自动初标；图片数=7；小标题数=0。分类字段需人工复核。",
+    "source_file": "026_我用WorkBuddy蒸馏自己公众号，10分钟复制9年写作经验.md",
+    "image_count": 7,
+    "heading_count": 0
+  },
+  {
+    "title": "DeepSeek Harness 桌面端发布！实测国产之光！",
+    "date": "2026-09-29",
+    "author": "阿星",
+    "column": null,
+    "article_type": "工具实测/开发记录",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "效率/工作流",
+      "工具/产品"
+    ],
+    "hook_type": "观点/结果式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料"
+    ],
+    "word_count": 8492,
+    "notable": "自动初标；图片数=28；小标题数=0。分类字段需人工复核。",
+    "source_file": "028_DeepSeek Harness 桌面端发布！实测国产之光！.md",
+    "image_count": 28,
+    "heading_count": 0
+  },
+  {
+    "title": "我开发了个 Mac 虚拟摄像头！OBS 一键接入抠像能换背景丨WokrBuddy编程实战",
+    "date": "2026-09-29",
+    "author": "阿星",
+    "column": null,
+    "article_type": "工具实测/开发记录",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程"
+    ],
+    "hook_type": "第一人称行动式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料"
+    ],
+    "word_count": 3748,
+    "notable": "自动初标；图片数=10；小标题数=0。分类字段需人工复核。",
+    "source_file": "029_我开发了个 Mac 虚拟摄像头！OBS 一键接入抠像能换背景丨WokrBuddy编程实战.md",
+    "image_count": 10,
+    "heading_count": 0
+  },
+  {
+    "title": "codex实操工作坊第7期丨招募中",
+    "date": "2026-09-29",
+    "author": "阿星",
+    "column": null,
+    "article_type": "资讯/工具盘点",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "工具/产品"
+    ],
+    "hook_type": "场景/时机式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料"
+    ],
+    "word_count": 1849,
+    "notable": "自动初标；图片数=3；小标题数=1。分类字段需人工复核。",
+    "source_file": "030_codex实操工作坊第7期丨招募中.md",
+    "image_count": 3,
+    "heading_count": 1
+  },
+  {
+    "title": "GPT-6 到底算不算 AGI？丨我在中关村创坛的分享笔记",
+    "date": "2026-09-27",
+    "author": "阿星",
+    "column": null,
+    "article_type": "复盘/经验",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "效率/工作流",
+      "工具/产品"
+    ],
+    "hook_type": "问题式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 13232,
+    "notable": "自动初标；图片数=23；小标题数=0。分类字段需人工复核。",
+    "source_file": "032_GPT-6 到底算不算 AGI？丨我在中关村创坛的分享笔记.md",
+    "image_count": 23,
+    "heading_count": 0
+  },
+  {
+    "title": "我是阿星：从大厂搬砖到AI创业，欢迎联系我",
+    "date": "2026-09-27",
+    "author": "阿星",
+    "column": null,
+    "article_type": "复盘/经验",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "创业/商业",
+      "工具/产品"
+    ],
+    "hook_type": "观点/结果式",
+    "structure_pattern": "过程/时间线",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 2438,
+    "notable": "自动初标；图片数=6；小标题数=0。分类字段需人工复核。",
+    "source_file": "034_我是阿星：从大厂搬砖到AI创业，欢迎联系我.md",
+    "image_count": 6,
+    "heading_count": 0
+  },
+  {
+    "title": "你卡了3天的问题，可能15分钟就能问明白｜阿星AI年卡首发，仅50席",
+    "date": "2026-09-24",
+    "author": "阿星",
+    "column": null,
+    "article_type": "资讯/工具盘点",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "创业/商业",
+      "工具/产品"
+    ],
+    "hook_type": "场景/时机式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料"
+    ],
+    "word_count": 2912,
+    "notable": "自动初标；图片数=6；小标题数=0。分类字段需人工复核。",
+    "source_file": "039_你卡了3天的问题，可能15分钟就能问明白｜阿星AI年卡首发，仅50席.md",
+    "image_count": 6,
+    "heading_count": 0
+  },
+  {
+    "title": "JEV分析聊谈记录，太香了！开源项目jev-chat-jarvis-mac实测",
+    "date": "2026-09-23",
+    "author": "阿星",
+    "column": null,
+    "article_type": "工具实测/开发记录",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "工具/产品"
+    ],
+    "hook_type": "观点/结果式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 6121,
+    "notable": "自动初标；图片数=8；小标题数=0。分类字段需人工复核。",
+    "source_file": "043_JEV分析聊谈记录，太香了！开源项目jev-chat-jarvis-mac实测.md",
+    "image_count": 8,
+    "heading_count": 0
+  },
+  {
+    "title": "codex视频剪辑：ScreenKite 用下来的感受",
+    "date": "2026-09-23",
+    "author": "阿星",
+    "column": null,
+    "article_type": "资讯/工具盘点",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "创业/商业",
+      "工具/产品"
+    ],
+    "hook_type": "观点/结果式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料"
+    ],
+    "word_count": 5471,
+    "notable": "自动初标；图片数=18；小标题数=0。分类字段需人工复核。",
+    "source_file": "044_codex视频剪辑：ScreenKite 用下来的感受.md",
+    "image_count": 18,
+    "heading_count": 0
+  },
+  {
+    "title": "让 Codex写个脚本，电脑清理内存50个G",
+    "date": "2026-09-23",
+    "author": "阿星",
+    "column": null,
+    "article_type": "资讯/工具盘点",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "工具/产品"
+    ],
+    "hook_type": "场景/时机式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 4388,
+    "notable": "自动初标；图片数=10；小标题数=0。分类字段需人工复核。",
+    "source_file": "045_让 Codex写个脚本，电脑清理内存50个G.md",
+    "image_count": 10,
+    "heading_count": 0
+  },
+  {
+    "title": "AI时代最危险行为，用意必固我维持负面一致性",
+    "date": "2026-09-23",
+    "author": "阿星",
+    "column": null,
+    "article_type": "观点/观察",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "创业/商业",
+      "工具/产品"
+    ],
+    "hook_type": "观点/结果式",
+    "structure_pattern": "过程/时间线",
+    "source_types": [
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 2658,
+    "notable": "自动初标；图片数=4；小标题数=0。分类字段需人工复核。",
+    "source_file": "046_AI时代最危险行为，用意必固我维持负面一致性.md",
+    "image_count": 4,
+    "heading_count": 0
+  },
+  {
+    "title": "学 AI 三个月，不如系统学三周",
+    "date": "2026-09-23",
+    "author": "阿星",
+    "column": null,
+    "article_type": "资讯/工具盘点",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "效率/工作流",
+      "创业/商业",
+      "工具/产品"
+    ],
+    "hook_type": "观点/结果式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 3518,
+    "notable": "自动初标；图片数=5；小标题数=0。分类字段需人工复核。",
+    "source_file": "047_学 AI 三个月，不如系统学三周.md",
+    "image_count": 5,
+    "heading_count": 0
+  },
+  {
+    "title": "腾讯新语音输入法 Chatterfly6个Skills实测",
+    "date": "2026-09-21",
+    "author": "阿星",
+    "column": null,
+    "article_type": "工具实测/开发记录",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "工具/产品"
+    ],
+    "hook_type": "数字/结果式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 7653,
+    "notable": "自动初标；图片数=16；小标题数=0。分类字段需人工复核。",
+    "source_file": "049_腾讯新语音输入法 Chatterfly6个Skills实测.md",
+    "image_count": 16,
+    "heading_count": 0
+  },
+  {
+    "title": "codex实操工作坊丨第6期招募中",
+    "date": "2026-09-21",
+    "author": "阿星",
+    "column": null,
+    "article_type": "资讯/工具盘点",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "效率/工作流",
+      "工具/产品"
+    ],
+    "hook_type": "场景/时机式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料"
+    ],
+    "word_count": 2782,
+    "notable": "自动初标；图片数=5；小标题数=0。分类字段需人工复核。",
+    "source_file": "050_codex实操工作坊丨第6期招募中.md",
+    "image_count": 5,
+    "heading_count": 0
+  },
+  {
+    "title": "上WorkBuddy领1000积分，开学季教师6 个真实用法附提示词",
+    "date": "2026-09-20",
+    "author": "阿星",
+    "column": null,
+    "article_type": "资讯/工具盘点",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "效率/工作流"
+    ],
+    "hook_type": "数字/结果式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 5193,
+    "notable": "自动初标；图片数=10；小标题数=1。分类字段需人工复核。",
+    "source_file": "052_上WorkBuddy领1000积分，开学季教师6 个真实用法附提示词.md",
+    "image_count": 10,
+    "heading_count": 1
+  },
+  {
+    "title": "我用WorkBuddy 做小绿书图文下载插件，一次打包 20 篇",
+    "date": "2026-09-20",
+    "author": "阿星",
+    "column": null,
+    "article_type": "工具实测/开发记录",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "效率/工作流",
+      "工具/产品"
+    ],
+    "hook_type": "数字/结果式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料"
+    ],
+    "word_count": 5814,
+    "notable": "自动初标；图片数=15；小标题数=0。分类字段需人工复核。",
+    "source_file": "053_我用WorkBuddy 做小绿书图文下载插件，一次打包 20 篇.md",
+    "image_count": 15,
+    "heading_count": 0
+  },
+  {
+    "title": "OBS多路推流插件 obs-multi-rtmp：一次编码同步推抖音+B站+视频号",
+    "date": "2026-09-19",
+    "author": "阿星",
+    "column": null,
+    "article_type": "资讯/工具盘点",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "效率/工作流",
+      "工具/产品"
+    ],
+    "hook_type": "场景/时机式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 4259,
+    "notable": "自动初标；图片数=12；小标题数=3。分类字段需人工复核。",
+    "source_file": "056_OBS多路推流插件 obs-multi-rtmp：一次编码同步推抖音+B站+视频号.md",
+    "image_count": 12,
+    "heading_count": 3
+  },
+  {
+    "title": "WPS Comate发布会干货：企业 AI 不是 IT 项目，是业务项目",
+    "date": "2026-09-18",
+    "author": "阿星",
+    "column": null,
+    "article_type": "工具实测/开发记录",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "效率/工作流",
+      "工具/产品"
+    ],
+    "hook_type": "观点/结果式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 5600,
+    "notable": "自动初标；图片数=10；小标题数=0。分类字段需人工复核。",
+    "source_file": "059_WPS Comate发布会干货：企业 AI 不是 IT 项目，是业务项目.md",
+    "image_count": 10,
+    "heading_count": 0
+  },
+  {
+    "title": "WorkBuddy+ardot 实操：拿到可编辑设计稿，AI 设计终于不是死图了",
+    "date": "2026-09-16",
+    "author": "阿星",
+    "column": null,
+    "article_type": "资讯/工具盘点",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "工具/产品"
+    ],
+    "hook_type": "场景/时机式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 4731,
+    "notable": "自动初标；图片数=17；小标题数=2。分类字段需人工复核。",
+    "source_file": "063_WorkBuddy+ardot 实操：拿到可编辑设计稿，AI 设计终于不是死图了.md",
+    "image_count": 17,
+    "heading_count": 2
+  },
+  {
+    "title": "用workbuddy资料库能力做的工作台，数据是活的",
+    "date": "2026-09-15",
+    "author": "阿星",
+    "column": null,
+    "article_type": "资讯/工具盘点",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容"
+    ],
+    "hook_type": "场景/时机式",
+    "structure_pattern": "过程/时间线",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 3934,
+    "notable": "自动初标；图片数=13；小标题数=1。分类字段需人工复核。",
+    "source_file": "068_用workbuddy资料库能力做的工作台，数据是活的.md",
+    "image_count": 13,
+    "heading_count": 1
+  },
+  {
+    "title": "WorkBuddy入门指南丨90分钟直播干货全在这",
+    "date": "2026-09-15",
+    "author": "阿星",
+    "column": null,
+    "article_type": "教程/指南",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "效率/工作流",
+      "工具/产品"
+    ],
+    "hook_type": "数字/结果式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 4625,
+    "notable": "自动初标；图片数=16；小标题数=11。分类字段需人工复核。",
+    "source_file": "070_WorkBuddy入门指南丨90分钟直播干货全在这.md",
+    "image_count": 16,
+    "heading_count": 11
+  },
+  {
+    "title": "3分钟让WorkBuddy自动操作浏览器：BrowserSkill六步安装指南",
+    "date": "2026-09-14",
+    "author": "阿星",
+    "column": null,
+    "article_type": "教程/指南",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "效率/工作流"
+    ],
+    "hook_type": "场景/时机式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 4472,
+    "notable": "自动初标；图片数=9；小标题数=1。分类字段需人工复核。",
+    "source_file": "071_3分钟让WorkBuddy自动操作浏览器：BrowserSkill六步安装指南.md",
+    "image_count": 9,
+    "heading_count": 1
+  },
+  {
+    "title": "WorkBuddy好不好用，看这10处设置",
+    "date": "2026-09-14",
+    "author": "阿星",
+    "column": null,
+    "article_type": "资讯/工具盘点",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "工具/产品"
+    ],
+    "hook_type": "数字/结果式",
+    "structure_pattern": "过程/时间线",
+    "source_types": [
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 4464,
+    "notable": "自动初标；图片数=11；小标题数=0。分类字段需人工复核。",
+    "source_file": "072_WorkBuddy好不好用，看这10处设置.md",
+    "image_count": 11,
+    "heading_count": 0
+  },
+  {
+    "title": "直播回顾丨线上7天Codex实操工作坊·第3期·第1次直播",
+    "date": "2026-09-14",
+    "author": "阿星",
+    "column": null,
+    "article_type": "资讯/工具盘点",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "效率/工作流",
+      "创业/商业",
+      "工具/产品"
+    ],
+    "hook_type": "数字/结果式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 3233,
+    "notable": "自动初标；图片数=8；小标题数=8。分类字段需人工复核。",
+    "source_file": "073_直播回顾丨线上7天Codex实操工作坊·第3期·第1次直播.md",
+    "image_count": 8,
+    "heading_count": 8
+  },
+  {
+    "title": "阿星公益AI课招募丨3天玩透WorkBuddy，搭一套能自己跑的AI工作流",
+    "date": "2026-09-13",
+    "author": "阿星",
+    "column": null,
+    "article_type": "资讯/工具盘点",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "效率/工作流",
+      "工具/产品"
+    ],
+    "hook_type": "数字/结果式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 3832,
+    "notable": "自动初标；图片数=12；小标题数=3。分类字段需人工复核。",
+    "source_file": "075_阿星公益AI课招募丨3天玩透WorkBuddy，搭一套能自己跑的AI工作流.md",
+    "image_count": 12,
+    "heading_count": 3
+  },
+  {
+    "title": "员工月薪三千，订阅两百，AI工具把账算给了谁",
+    "date": "2026-09-12",
+    "author": "阿星",
+    "column": null,
+    "article_type": "资讯/工具盘点",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "效率/工作流",
+      "创业/商业",
+      "工具/产品"
+    ],
+    "hook_type": "观点/结果式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 2462,
+    "notable": "自动初标；图片数=4；小标题数=0。分类字段需人工复核。",
+    "source_file": "078_员工月薪三千，订阅两百，AI工具把账算给了谁.md",
+    "image_count": 4,
+    "heading_count": 0
+  },
+  {
+    "title": "四个开箱即用的 PPT 技能，星标都破万了",
+    "date": "2026-09-12",
+    "author": "阿星",
+    "column": null,
+    "article_type": "资讯/工具盘点",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "效率/工作流",
+      "工具/产品"
+    ],
+    "hook_type": "场景/时机式",
+    "structure_pattern": "过程/时间线",
+    "source_types": [
+      "官方/公开资料"
+    ],
+    "word_count": 2915,
+    "notable": "自动初标；图片数=8；小标题数=4。分类字段需人工复核。",
+    "source_file": "079_四个开箱即用的 PPT 技能，星标都破万了.md",
+    "image_count": 8,
+    "heading_count": 4
+  },
+  {
+    "title": "WorkBuddy + DeepSeek V4.1 Flash 接入全流程",
+    "date": "2026-09-10",
+    "author": "阿星",
+    "column": null,
+    "article_type": "教程/指南",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "工具/产品"
+    ],
+    "hook_type": "数字/结果式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "官方/公开资料"
+    ],
+    "word_count": 2471,
+    "notable": "自动初标；图片数=4；小标题数=5。分类字段需人工复核。",
+    "source_file": "082_WorkBuddy + DeepSeek V4.md",
+    "image_count": 4,
+    "heading_count": 5
+  },
+  {
+    "title": "线下集合！手把手一下午学会AI丨Codex实操工作坊第2期招募中",
+    "date": "2026-09-10",
+    "author": "阿星",
+    "column": null,
+    "article_type": "资讯/工具盘点",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "效率/工作流",
+      "工具/产品"
+    ],
+    "hook_type": "场景/时机式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料"
+    ],
+    "word_count": 2993,
+    "notable": "自动初标；图片数=6；小标题数=0。分类字段需人工复核。",
+    "source_file": "083_线下集合！手把手一下午学会AI丨Codex实操工作坊第2期招募中.md",
+    "image_count": 6,
+    "heading_count": 0
+  },
+  {
+    "title": "线上集训！普通人学AI，7天入门真的够了丨Codex实操工作坊第3期招募中",
+    "date": "2026-09-10",
+    "author": "阿星",
+    "column": null,
+    "article_type": "资讯/工具盘点",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "效率/工作流",
+      "工具/产品"
+    ],
+    "hook_type": "数字/结果式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "官方/公开资料"
+    ],
+    "word_count": 3161,
+    "notable": "自动初标；图片数=9；小标题数=0。分类字段需人工复核。",
+    "source_file": "084_线上集训！普通人学AI，7天入门真的够了丨Codex实操工作坊第3期招募中.md",
+    "image_count": 9,
+    "heading_count": 0
+  },
+  {
+    "title": "AI agent产品已经进化到什么程度了？创业者还可以做什么？",
+    "date": "2026-09-09",
+    "author": "阿星",
+    "column": null,
+    "article_type": "复盘/经验",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "创业/商业",
+      "工具/产品"
+    ],
+    "hook_type": "问题式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 1887,
+    "notable": "自动初标；图片数=5；小标题数=0。分类字段需人工复核。",
+    "source_file": "087_AI agent产品已经进化到什么程度了？创业者还可以做什么？.md",
+    "image_count": 5,
+    "heading_count": 0
+  },
+  {
+    "title": "Marvis 和 WorkBuddy 到底装哪个？我把公开资料翻了一遍，答案是都装",
+    "date": "2026-09-08",
+    "author": "阿星",
+    "column": null,
+    "article_type": "资讯/工具盘点",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "效率/工作流",
+      "工具/产品"
+    ],
+    "hook_type": "问题式",
+    "structure_pattern": "过程/时间线",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 3041,
+    "notable": "自动初标；图片数=5；小标题数=0。分类字段需人工复核。",
+    "source_file": "089_Marvis 和 WorkBuddy 到底装哪个？我把公开资料翻了一遍，答案是都装.md",
+    "image_count": 5,
+    "heading_count": 0
+  },
+  {
+    "title": "WorkBuddy 换肤三步搞定，附10套主题怎么选",
+    "date": "2026-09-08",
+    "author": "阿星",
+    "column": null,
+    "article_type": "教程/指南",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "效率/工作流",
+      "创业/商业",
+      "工具/产品"
+    ],
+    "hook_type": "场景/时机式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 2853,
+    "notable": "自动初标；图片数=6；小标题数=7。分类字段需人工复核。",
+    "source_file": "090_WorkBuddy 换肤三步搞定，附10套主题怎么选.md",
+    "image_count": 6,
+    "heading_count": 7
+  },
+  {
+    "title": "老板花十几万学的 Codex，我用 99 元带你一个下午跑通",
+    "date": "2026-09-08",
+    "author": "阿星AI工作室",
+    "column": null,
+    "article_type": "工具实测/开发记录",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "效率/工作流",
+      "创业/商业",
+      "工具/产品"
+    ],
+    "hook_type": "数字/结果式",
+    "structure_pattern": "过程/时间线",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 4424,
+    "notable": "自动初标；图片数=15；小标题数=0。分类字段需人工复核。",
+    "source_file": "092_老板花十几万学的 Codex，我用 99 元带你一个下午跑通.md",
+    "image_count": 15,
+    "heading_count": 0
+  },
+  {
+    "title": "AI一人公司可以做什么IP业务？",
+    "date": "2026-09-07",
+    "author": "阿星AI工作室",
+    "column": null,
+    "article_type": "资讯/工具盘点",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "创业/商业",
+      "工具/产品"
+    ],
+    "hook_type": "问题式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 2441,
+    "notable": "自动初标；图片数=5；小标题数=0。分类字段需人工复核。",
+    "source_file": "093_AI一人公司可以做什么IP业务？.md",
+    "image_count": 5,
+    "heading_count": 0
+  },
+  {
+    "title": "AI办公卷疯了！我测了一圈，只留下了这一款",
+    "date": "2026-09-07",
+    "author": "阿星",
+    "column": null,
+    "article_type": "资讯/工具盘点",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "效率/工作流",
+      "创业/商业",
+      "工具/产品"
+    ],
+    "hook_type": "场景/时机式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 7147,
+    "notable": "自动初标；图片数=18；小标题数=0。分类字段需人工复核。",
+    "source_file": "094_AI办公卷疯了！我测了一圈，只留下了这一款.md",
+    "image_count": 18,
+    "heading_count": 0
+  },
+  {
+    "title": "难听实话：AI不是文科生的时代，这两种人才是下个时代的赢家",
+    "date": "2026-09-06",
+    "author": "阿星AI工作室",
+    "column": null,
+    "article_type": "观点/观察",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "创业/商业",
+      "工具/产品"
+    ],
+    "hook_type": "观点/结果式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 3342,
+    "notable": "自动初标；图片数=3；小标题数=0。分类字段需人工复核。",
+    "source_file": "096_难听实话：AI不是文科生的时代，这两种人才是下个时代的赢家.md",
+    "image_count": 3,
+    "heading_count": 0
+  },
+  {
+    "title": "WorkBuddy接入微信聊天记录，3步搞定6个神仙用法",
+    "date": "2026-09-06",
+    "author": "阿星AI工作室",
+    "column": null,
+    "article_type": "访谈/对谈",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "效率/工作流",
+      "创业/商业",
+      "工具/产品"
+    ],
+    "hook_type": "数字/结果式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 2393,
+    "notable": "自动初标；图片数=3；小标题数=7。分类字段需人工复核。",
+    "source_file": "098_WorkBuddy接入微信聊天记录，3步搞定6个神仙用法.md",
+    "image_count": 3,
+    "heading_count": 7
+  },
+  {
+    "title": "Codex线下实操工作坊第2期招募中",
+    "date": "2026-09-05",
+    "author": "阿星",
+    "column": null,
+    "article_type": "资讯/工具盘点",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "效率/工作流",
+      "创业/商业",
+      "工具/产品"
+    ],
+    "hook_type": "场景/时机式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 3402,
+    "notable": "自动初标；图片数=5；小标题数=0。分类字段需人工复核。",
+    "source_file": "100_Codex线下实操工作坊第2期招募中.md",
+    "image_count": 5,
+    "heading_count": 0
+  },
+  {
+    "title": "快进群，Codex 7天线上实操训练营来了！",
+    "date": "2026-09-04",
+    "author": "阿星",
+    "column": null,
+    "article_type": "资讯/工具盘点",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "效率/工作流",
+      "工具/产品"
+    ],
+    "hook_type": "数字/结果式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料"
+    ],
+    "word_count": 3027,
+    "notable": "自动初标；图片数=9；小标题数=7。分类字段需人工复核。",
+    "source_file": "101_快进群，Codex 7天线上实操训练营来了！.md",
+    "image_count": 9,
+    "heading_count": 7
+  },
+  {
+    "title": "和 IBM 朋友聊完，我看清了 AI 培训的天花板",
+    "date": "2026-09-04",
+    "author": "阿星",
+    "column": null,
+    "article_type": "观点/观察",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "创业/商业",
+      "工具/产品"
+    ],
+    "hook_type": "场景/时机式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 2693,
+    "notable": "自动初标；图片数=4；小标题数=0。分类字段需人工复核。",
+    "source_file": "102_和 IBM 朋友聊完，我看清了 AI 培训的天花板.md",
+    "image_count": 4,
+    "heading_count": 0
+  },
+  {
+    "title": "如何办一场AI活动？全流程拆解小白适用",
+    "date": "2026-09-04",
+    "author": "阿星",
+    "column": null,
+    "article_type": "教程/指南",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "效率/工作流",
+      "创业/商业",
+      "工具/产品"
+    ],
+    "hook_type": "问题式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 3347,
+    "notable": "自动初标；图片数=4；小标题数=0。分类字段需人工复核。",
+    "source_file": "103_如何办一场AI活动？全流程拆解小白适用.md",
+    "image_count": 4,
+    "heading_count": 0
+  },
+  {
+    "title": "Codex接入kimi实操教程，巨省钱！天才程序员起飞！",
+    "date": "2026-09-03",
+    "author": "阿星",
+    "column": null,
+    "article_type": "教程/指南",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "工具/产品"
+    ],
+    "hook_type": "观点/结果式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 5928,
+    "notable": "自动初标；图片数=11；小标题数=0。分类字段需人工复核。",
+    "source_file": "104_Codex接入kimi实操教程，巨省钱！天才程序员起飞！.md",
+    "image_count": 11,
+    "heading_count": 0
+  },
+  {
+    "title": "Codex实操工作坊第2期招募丨特邀专家分享：企业AI落地实务：场景、价值与避坑",
+    "date": "2026-09-03",
+    "author": "阿星",
+    "column": null,
+    "article_type": "资讯/工具盘点",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "效率/工作流",
+      "创业/商业",
+      "工具/产品"
+    ],
+    "hook_type": "场景/时机式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 3402,
+    "notable": "自动初标；图片数=5；小标题数=0。分类字段需人工复核。",
+    "source_file": "105_Codex实操工作坊第2期招募丨特邀专家分享：企业AI落地实务：场景、价值与避坑.md",
+    "image_count": 5,
+    "heading_count": 0
+  },
+  {
+    "title": "白板+录屏=直接出片，剪辑软件可以卸载了",
+    "date": "2026-09-01",
+    "author": "阿星",
+    "column": null,
+    "article_type": "资讯/工具盘点",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "效率/工作流",
+      "工具/产品"
+    ],
+    "hook_type": "观点/结果式",
+    "structure_pattern": "过程/时间线",
+    "source_types": [
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 3394,
+    "notable": "自动初标；图片数=11；小标题数=0。分类字段需人工复核。",
+    "source_file": "107_白板+录屏=直接出片，剪辑软件可以卸载了.md",
+    "image_count": 11,
+    "heading_count": 0
+  },
+  {
+    "title": "双向稀缺：会写代码又做内容的人，永远有定价权",
+    "date": "2026-09-01",
+    "author": "阿星",
+    "column": null,
+    "article_type": "资讯/工具盘点",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "效率/工作流",
+      "工具/产品"
+    ],
+    "hook_type": "观点/结果式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 2978,
+    "notable": "自动初标；图片数=7；小标题数=0。分类字段需人工复核。",
+    "source_file": "108_双向稀缺：会写代码又做内容的人，永远有定价权.md",
+    "image_count": 7,
+    "heading_count": 0
+  },
+  {
+    "title": "为什么学AI，我劝你先碰编程",
+    "date": "2026-08-31",
+    "author": "阿星",
+    "column": null,
+    "article_type": "观点/观察",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "效率/工作流",
+      "创业/商业",
+      "工具/产品"
+    ],
+    "hook_type": "场景/时机式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 4155,
+    "notable": "自动初标；图片数=13；小标题数=0。分类字段需人工复核。",
+    "source_file": "109_为什么学AI，我劝你先碰编程.md",
+    "image_count": 13,
+    "heading_count": 0
+  },
+  {
+    "title": "本月GitHub最火开源项目：AI 编程助手正在接管你的整个工作流",
+    "date": "2026-08-31",
+    "author": "阿星",
+    "column": null,
+    "article_type": "工具实测/开发记录",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "效率/工作流",
+      "工具/产品"
+    ],
+    "hook_type": "观点/结果式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 6922,
+    "notable": "自动初标；图片数=20；小标题数=5。分类字段需人工复核。",
+    "source_file": "110_本月GitHub最火开源项目：AI 编程助手正在接管你的整个工作流.md",
+    "image_count": 20,
+    "heading_count": 5
+  },
+  {
+    "title": "Codex工作坊回顾丨上周六那4小时，他们真的跑出了自己的AI工具",
+    "date": "2026-08-29",
+    "author": "阿星AI工作室",
+    "column": null,
+    "article_type": "资讯/工具盘点",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "效率/工作流",
+      "工具/产品"
+    ],
+    "hook_type": "场景/时机式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 3695,
+    "notable": "自动初标；图片数=10；小标题数=0。分类字段需人工复核。",
+    "source_file": "112_Codex工作坊回顾丨上周六那4小时，他们真的跑出了自己的AI工具.md",
+    "image_count": 10,
+    "heading_count": 0
+  },
+  {
+    "title": "硅谷的“阳谋”：Claude守高地，DeepSeek 们正在吃掉所有“不值当”的流量",
+    "date": "2026-08-29",
+    "author": "阿星",
+    "column": null,
+    "article_type": "资讯/工具盘点",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "效率/工作流",
+      "创业/商业"
+    ],
+    "hook_type": "观点/结果式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 5382,
+    "notable": "自动初标；图片数=6；小标题数=0。分类字段需人工复核。",
+    "source_file": "113_硅谷的“阳谋”：Claude守高地，DeepSeek 们正在吃掉所有“不值当”的流量.md",
+    "image_count": 6,
+    "heading_count": 0
+  },
+  {
+    "title": "普通人靠AI改命，只有两条路",
+    "date": "2026-08-27",
+    "author": "阿星",
+    "column": null,
+    "article_type": "资讯/工具盘点",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "效率/工作流",
+      "创业/商业",
+      "工具/产品"
+    ],
+    "hook_type": "观点/结果式",
+    "structure_pattern": "过程/时间线",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 7000,
+    "notable": "自动初标；图片数=1；小标题数=0。分类字段需人工复核。",
+    "source_file": "115_普通人靠AI改命，只有两条路.md",
+    "image_count": 1,
+    "heading_count": 0
+  },
+  {
+    "title": "阿星AI工作坊合作伙伴招募：我把AI Coding线下工作坊跑通了，现在想复制到你的城市",
+    "date": "2026-08-26",
+    "author": "阿星",
+    "column": null,
+    "article_type": "资讯/工具盘点",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "效率/工作流",
+      "工具/产品"
+    ],
+    "hook_type": "第一人称行动式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "官方/公开资料"
+    ],
+    "word_count": 2274,
+    "notable": "自动初标；图片数=5；小标题数=0。分类字段需人工复核。",
+    "source_file": "116_阿星AI工作坊合作伙伴招募：我把AI Coding线下工作坊跑通了，现在想复制到你的城市.md",
+    "image_count": 5,
+    "heading_count": 0
+  },
+  {
+    "title": "豆包工作上线！5步上手，7个功能点评，一篇讲透",
+    "date": "2026-08-26",
+    "author": "阿星",
+    "column": null,
+    "article_type": "资讯/工具盘点",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "效率/工作流",
+      "工具/产品"
+    ],
+    "hook_type": "场景/时机式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 11519,
+    "notable": "自动初标；图片数=43；小标题数=5。分类字段需人工复核。",
+    "source_file": "118_豆包工作上线！5步上手，7个功能点评，一篇讲透.md",
+    "image_count": 43,
+    "heading_count": 5
+  },
+  {
+    "title": "19万Star DeepSeek Harness小白 10 分钟上手实操",
+    "date": "2026-08-24",
+    "author": "阿星",
+    "column": null,
+    "article_type": "资讯/工具盘点",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "效率/工作流",
+      "工具/产品"
+    ],
+    "hook_type": "场景/时机式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 8362,
+    "notable": "自动初标；图片数=26；小标题数=1。分类字段需人工复核。",
+    "source_file": "119_19万Star DeepSeek Harness小白 10 分钟上手实操.md",
+    "image_count": 26,
+    "heading_count": 1
+  },
+  {
+    "title": "上手AI最快的路，是明天北京这个下午",
+    "date": "2026-08-21",
+    "author": "阿星",
+    "column": null,
+    "article_type": "资讯/工具盘点",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "效率/工作流",
+      "创业/商业",
+      "工具/产品"
+    ],
+    "hook_type": "场景/时机式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 4961,
+    "notable": "自动初标；图片数=12；小标题数=4。分类字段需人工复核。",
+    "source_file": "121_上手AI最快的路，是明天北京这个下午.md",
+    "image_count": 12,
+    "heading_count": 4
+  },
+  {
+    "title": "收藏100个教程，动手还是0？一个下午带你做出第一版成果｜早鸟99仅12位",
+    "date": "2026-08-20",
+    "author": "阿星",
+    "column": null,
+    "article_type": "教程/指南",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "效率/工作流",
+      "工具/产品"
+    ],
+    "hook_type": "问题式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 4683,
+    "notable": "自动初标；图片数=11；小标题数=4。分类字段需人工复核。",
+    "source_file": "122_收藏100个教程，动手还是0？一个下午带你做出第一版成果｜早鸟99仅12位.md",
+    "image_count": 11,
+    "heading_count": 4
+  },
+  {
+    "title": "Codex线下实操工作坊｜带电脑来，带作品走，4小时把AI变成你的员工",
+    "date": "2026-08-17",
+    "author": "阿星",
+    "column": null,
+    "article_type": "资讯/工具盘点",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "效率/工作流",
+      "工具/产品"
+    ],
+    "hook_type": "场景/时机式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料"
+    ],
+    "word_count": 3240,
+    "notable": "自动初标；图片数=8；小标题数=0。分类字段需人工复核。",
+    "source_file": "125_Codex线下实操工作坊｜带电脑来，带作品走，4小时把AI变成你的员工.md",
+    "image_count": 8,
+    "heading_count": 0
+  },
+  {
+    "title": "救命！高级感公众号排版全靠这个skills？保姆级教程+源码拆解来了！",
+    "date": "2026-08-16",
+    "author": "阿星",
+    "column": null,
+    "article_type": "教程/指南",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "效率/工作流",
+      "工具/产品"
+    ],
+    "hook_type": "问题式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 3557,
+    "notable": "自动初标；图片数=6；小标题数=0。分类字段需人工复核。",
+    "source_file": "128_救命！高级感公众号排版全靠这个skills？保姆级教程+源码拆解来了！.md",
+    "image_count": 6,
+    "heading_count": 0
+  },
+  {
+    "title": "一文看懂爆火的 Graph Engineering，以及它和 Loop Engineering、Agent 循环到底啥关系",
+    "date": "2026-08-15",
+    "author": "阿星",
+    "column": null,
+    "article_type": "资讯/工具盘点",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "创业/商业",
+      "工具/产品"
+    ],
+    "hook_type": "场景/时机式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 5913,
+    "notable": "自动初标；图片数=11；小标题数=10。分类字段需人工复核。",
+    "source_file": "130_一文看懂爆火的 Graph Engineering，以及它和 Loop Engineering、Agent 循环到底啥关系.md",
+    "image_count": 11,
+    "heading_count": 10
+  },
+  {
+    "title": "自学AI没头绪？手把手带你做出第一个Codex成果，小半天全学会，带着能用的东西走",
+    "date": "2026-08-14",
+    "author": "阿星",
+    "column": null,
+    "article_type": "资讯/工具盘点",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "效率/工作流",
+      "工具/产品"
+    ],
+    "hook_type": "问题式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "官方/公开资料"
+    ],
+    "word_count": 2925,
+    "notable": "自动初标；图片数=12；小标题数=0。分类字段需人工复核。",
+    "source_file": "131_自学AI没头绪？手把手带你做出第一个Codex成果，小半天全学会，带着能用的东西走.md",
+    "image_count": 12,
+    "heading_count": 0
+  },
+  {
+    "title": "12个Codex实战技巧：配置调优→会话分工→上下文防丢，一套流程吃透",
+    "date": "2026-08-11",
+    "author": "阿星",
+    "column": null,
+    "article_type": "教程/指南",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "效率/工作流",
+      "工具/产品"
+    ],
+    "hook_type": "数字/结果式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 4456,
+    "notable": "自动初标；图片数=12；小标题数=16。分类字段需人工复核。",
+    "source_file": "135_12个Codex实战技巧：配置调优→会话分工→上下文防丢，一套流程吃透.md",
+    "image_count": 12,
+    "heading_count": 16
+  },
+  {
+    "title": "1分钟把codex和workbuddy做的东西部署上线丨0配置、不动 DNS、不影响旧域名",
+    "date": "2026-08-10",
+    "author": "阿星",
+    "column": null,
+    "article_type": "资讯/工具盘点",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "工具/产品"
+    ],
+    "hook_type": "数字/结果式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 4290,
+    "notable": "自动初标；图片数=4；小标题数=10。分类字段需人工复核。",
+    "source_file": "137_1分钟把codex和workbuddy做的东西部署上线丨0配置、不动 DNS、不影响旧域名.md",
+    "image_count": 4,
+    "heading_count": 10
+  },
+  {
+    "title": "高成长AI创业者必经的12层限制性信念",
+    "date": "2026-08-10",
+    "author": "阿星",
+    "column": null,
+    "article_type": "复盘/经验",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "创业/商业"
+    ],
+    "hook_type": "场景/时机式",
+    "structure_pattern": "过程/时间线",
+    "source_types": [
+      "官方/公开资料"
+    ],
+    "word_count": 670,
+    "notable": "自动初标；图片数=1；小标题数=0。分类字段需人工复核。",
+    "source_file": "138_高成长AI创业者必经的12层限制性信念.md",
+    "image_count": 1,
+    "heading_count": 0
+  },
+  {
+    "title": "阿星AI工作坊丨用Codex搭建5套业务工作流，4小时给自己的工作配一套生产线",
+    "date": "2026-08-06",
+    "author": "阿星",
+    "column": null,
+    "article_type": "资讯/工具盘点",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "效率/工作流",
+      "工具/产品"
+    ],
+    "hook_type": "数字/结果式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 4106,
+    "notable": "自动初标；图片数=8；小标题数=13。分类字段需人工复核。",
+    "source_file": "141_阿星AI工作坊丨用Codex搭建5套业务工作流，4小时给自己的工作配一套生产线.md",
+    "image_count": 8,
+    "heading_count": 13
+  },
+  {
+    "title": "codex一键接入微信支付，一个提示词搞定",
+    "date": "2026-08-05",
+    "author": "阿星",
+    "column": null,
+    "article_type": "资讯/工具盘点",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "工具/产品"
+    ],
+    "hook_type": "观点/结果式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 6314,
+    "notable": "自动初标；图片数=14；小标题数=15。分类字段需人工复核。",
+    "source_file": "142_codex一键接入微信支付，一个提示词搞定.md",
+    "image_count": 14,
+    "heading_count": 15
+  },
+  {
+    "title": "WorkBuddy王炸更新：个人工作台一键生成app",
+    "date": "2026-08-04",
+    "author": "阿星",
+    "column": null,
+    "article_type": "资讯/工具盘点",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容"
+    ],
+    "hook_type": "场景/时机式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 6340,
+    "notable": "自动初标；图片数=21；小标题数=12。分类字段需人工复核。",
+    "source_file": "143_WorkBuddy王炸更新：个人工作台一键生成app.md",
+    "image_count": 21,
+    "heading_count": 12
+  },
+  {
+    "title": "WorkBuddy+ima，一键搭好你的AI知识库（保姆教程）",
+    "date": "2026-08-03",
+    "author": "阿星",
+    "column": null,
+    "article_type": "教程/指南",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "效率/工作流",
+      "工具/产品"
+    ],
+    "hook_type": "场景/时机式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 5203,
+    "notable": "自动初标；图片数=17；小标题数=25。分类字段需人工复核。",
+    "source_file": "144_WorkBuddy+ima，一键搭好你的AI知识库（保姆教程）.md",
+    "image_count": 17,
+    "heading_count": 25
+  },
+  {
+    "title": "纳米Work，企业AI落地新范式",
+    "date": "2026-07-30",
+    "author": "阿星",
+    "column": null,
+    "article_type": "资讯/工具盘点",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "效率/工作流",
+      "工具/产品"
+    ],
+    "hook_type": "场景/时机式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 4714,
+    "notable": "自动初标；图片数=18；小标题数=0。分类字段需人工复核。",
+    "source_file": "147_纳米Work，企业AI落地新范式.md",
+    "image_count": 18,
+    "heading_count": 0
+  },
+  {
+    "title": "2.4万人星标的AI学习手册，带你从原理一路撸到多Agent协作丨开源项目ai-agent-book",
+    "date": "2026-07-28",
+    "author": "阿星AI工作室",
+    "column": null,
+    "article_type": "工具实测/开发记录",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "效率/工作流",
+      "工具/产品"
+    ],
+    "hook_type": "场景/时机式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 5170,
+    "notable": "自动初标；图片数=11；小标题数=13。分类字段需人工复核。",
+    "source_file": "148_2.md",
+    "image_count": 11,
+    "heading_count": 13
+  },
+  {
+    "title": "codex+火山引擎手搓AI投标工作台：把公开招标变成精准商机",
+    "date": "2026-07-27",
+    "author": "阿星",
+    "column": null,
+    "article_type": "资讯/工具盘点",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "工具/产品"
+    ],
+    "hook_type": "观点/结果式",
+    "structure_pattern": "过程/时间线",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 4575,
+    "notable": "自动初标；图片数=14；小标题数=9。分类字段需人工复核。",
+    "source_file": "150_codex+火山引擎手搓AI投标工作台：把公开招标变成精准商机.md",
+    "image_count": 14,
+    "heading_count": 9
+  },
+  {
+    "title": "WorkBuddy为什么能出圈？一只\"小龙虾\"背后的腾讯AI野望",
+    "date": "2026-07-21",
+    "author": "阿星",
+    "column": null,
+    "article_type": "观点/观察",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "效率/工作流",
+      "工具/产品"
+    ],
+    "hook_type": "问题式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 5049,
+    "notable": "自动初标；图片数=11；小标题数=8。分类字段需人工复核。",
+    "source_file": "152_WorkBuddy为什么能出圈？一只_小龙虾_背后的腾讯AI野望.md",
+    "image_count": 11,
+    "heading_count": 8
+  },
+  {
+    "title": "我给Codex做了一套QQ皮肤，还能自由切换",
+    "date": "2026-07-16",
+    "author": "阿星",
+    "column": null,
+    "article_type": "资讯/工具盘点",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "工具/产品"
+    ],
+    "hook_type": "场景/时机式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料"
+    ],
+    "word_count": 3599,
+    "notable": "自动初标；图片数=10；小标题数=6。分类字段需人工复核。",
+    "source_file": "154_我给Codex做了一套QQ皮肤，还能自由切换.md",
+    "image_count": 10,
+    "heading_count": 6
+  },
+  {
+    "title": "Codex+AgentPlan电商视频图片秒出，还能接入ArkClaw",
+    "date": "2026-07-10",
+    "author": "阿星",
+    "column": null,
+    "article_type": "资讯/工具盘点",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "工具/产品"
+    ],
+    "hook_type": "场景/时机式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 10360,
+    "notable": "自动初标；图片数=25；小标题数=6。分类字段需人工复核。",
+    "source_file": "157_Codex+AgentPlan电商视频图片秒出，还能接入ArkClaw.md",
+    "image_count": 25,
+    "heading_count": 6
+  },
+  {
+    "title": "培训回顾：在中关村（大兴）国际氢能示范区培训AI编程",
+    "date": "2026-07-10",
+    "author": "阿星",
+    "column": null,
+    "article_type": "资讯/工具盘点",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "效率/工作流",
+      "创业/商业",
+      "工具/产品"
+    ],
+    "hook_type": "观点/结果式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 2247,
+    "notable": "自动初标；图片数=5；小标题数=0。分类字段需人工复核。",
+    "source_file": "158_培训回顾：在中关村（大兴）国际氢能示范区培训AI编程.md",
+    "image_count": 5,
+    "heading_count": 0
+  },
+  {
+    "title": "WorkBuddy接入deepseek等9款平价大模型，告别积分焦虑",
+    "date": "2026-07-05",
+    "author": "阿星",
+    "column": null,
+    "article_type": "资讯/工具盘点",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容"
+    ],
+    "hook_type": "数字/结果式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 6289,
+    "notable": "自动初标；图片数=26；小标题数=3。分类字段需人工复核。",
+    "source_file": "162_WorkBuddy接入deepseek等9款平价大模型，告别积分焦虑.md",
+    "image_count": 26,
+    "heading_count": 3
+  },
+  {
+    "title": "只有用toB姿态进行社会活动的人，才有可能活到下个时期",
+    "date": "2026-07-04",
+    "author": "阿星",
+    "column": null,
+    "article_type": "资讯/工具盘点",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "创业/商业",
+      "工具/产品"
+    ],
+    "hook_type": "观点/结果式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "一手体验/操作",
+      "案例/用户场景"
+    ],
+    "word_count": 3709,
+    "notable": "自动初标；图片数=0；小标题数=0。分类字段需人工复核。",
+    "source_file": "163_只有用toB姿态进行社会活动的人，才有可能活到下个时期.md",
+    "image_count": 0,
+    "heading_count": 0
+  },
+  {
+    "title": "技术娱乐化时代，AI创业者如何用IP构建第二曲线",
+    "date": "2026-07-04",
+    "author": "Zoran",
+    "column": null,
+    "article_type": "复盘/经验",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "效率/工作流",
+      "创业/商业",
+      "工具/产品"
+    ],
+    "hook_type": "观点/结果式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 8305,
+    "notable": "自动初标；图片数=16；小标题数=0。分类字段需人工复核。",
+    "source_file": "164_技术娱乐化时代，AI创业者如何用IP构建第二曲线.md",
+    "image_count": 16,
+    "heading_count": 0
+  },
+  {
+    "title": "Codex+飞书 CLI接入教程，办公效率拉满",
+    "date": "2026-07-03",
+    "author": "阿星",
+    "column": null,
+    "article_type": "教程/指南",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "效率/工作流",
+      "工具/产品"
+    ],
+    "hook_type": "观点/结果式",
+    "structure_pattern": "过程/时间线",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 6513,
+    "notable": "自动初标；图片数=6；小标题数=30。分类字段需人工复核。",
+    "source_file": "165_Codex+飞书 CLI接入教程，办公效率拉满.md",
+    "image_count": 6,
+    "heading_count": 30
+  },
+  {
+    "title": "AI时代只有工程级编程能力和商业能力算数",
+    "date": "2026-06-30",
+    "author": "阿星",
+    "column": null,
+    "article_type": "复盘/经验",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "效率/工作流",
+      "创业/商业",
+      "工具/产品"
+    ],
+    "hook_type": "观点/结果式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 2063,
+    "notable": "自动初标；图片数=3；小标题数=0。分类字段需人工复核。",
+    "source_file": "167_AI时代只有工程级编程能力和商业能力算数.md",
+    "image_count": 3,
+    "heading_count": 0
+  },
+  {
+    "title": "3种方法把写好的网页部署上线，0代码小白保姆级教程",
+    "date": "2026-06-28",
+    "author": "阿星AI工作室",
+    "column": null,
+    "article_type": "教程/指南",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "效率/工作流",
+      "创业/商业",
+      "工具/产品"
+    ],
+    "hook_type": "场景/时机式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 12433,
+    "notable": "自动初标；图片数=51；小标题数=15。分类字段需人工复核。",
+    "source_file": "169_3种方法把写好的网页部署上线，0代码小白保姆级教程.md",
+    "image_count": 51,
+    "heading_count": 15
+  },
+  {
+    "title": "我把直播切片软件改成了Agent，现在它自己会‘思考’了",
+    "date": "2026-06-28",
+    "author": "阿星",
+    "column": null,
+    "article_type": "资讯/工具盘点",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "工具/产品"
+    ],
+    "hook_type": "第一人称行动式",
+    "structure_pattern": "分节盘点/总分",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 6326,
+    "notable": "自动初标；图片数=14；小标题数=11。分类字段需人工复核。",
+    "source_file": "170_我把直播切片软件改成了Agent，现在它自己会‘思考’了.md",
+    "image_count": 14,
+    "heading_count": 11
+  },
+  {
+    "title": "4种agent和workflow的混合架构",
+    "date": "2026-06-25",
+    "author": "阿星",
+    "column": null,
+    "article_type": "资讯/工具盘点",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "效率/工作流",
+      "工具/产品"
+    ],
+    "hook_type": "数字/结果式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 1487,
+    "notable": "自动初标；图片数=3；小标题数=0。分类字段需人工复核。",
+    "source_file": "172_4种agent和workflow的混合架构.md",
+    "image_count": 3,
+    "heading_count": 0
+  },
+  {
+    "title": "我给codex装了个彩铃，干完活儿终于会吭声了",
+    "date": "2026-06-22",
+    "author": "阿星",
+    "column": null,
+    "article_type": "资讯/工具盘点",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "工具/产品"
+    ],
+    "hook_type": "第一人称行动式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 6494,
+    "notable": "自动初标；图片数=15；小标题数=8。分类字段需人工复核。",
+    "source_file": "176_我给codex装了个彩铃，干完活儿终于会吭声了.md",
+    "image_count": 15,
+    "heading_count": 8
+  },
+  {
+    "title": "我用codex手搓交叉验证skill，防止被模型忽悠",
+    "date": "2026-06-18",
+    "author": "阿星",
+    "column": null,
+    "article_type": "工具实测/开发记录",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "效率/工作流",
+      "工具/产品"
+    ],
+    "hook_type": "第一人称行动式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 5920,
+    "notable": "自动初标；图片数=14；小标题数=8。分类字段需人工复核。",
+    "source_file": "181_我用codex手搓交叉验证skill，防止被模型忽悠.md",
+    "image_count": 14,
+    "heading_count": 8
+  },
+  {
+    "title": "我用Codex20分钟手搓直播切片软件",
+    "date": "2026-06-17",
+    "author": "阿星",
+    "column": null,
+    "article_type": "工具实测/开发记录",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "效率/工作流",
+      "工具/产品"
+    ],
+    "hook_type": "数字/结果式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 7358,
+    "notable": "自动初标；图片数=21；小标题数=10。分类字段需人工复核。",
+    "source_file": "183_我用Codex20分钟手搓直播切片软件.md",
+    "image_count": 21,
+    "heading_count": 10
+  },
+  {
+    "title": "黄仁勋这句话，适合每个高考家庭在百度上查一遍",
+    "date": "2026-06-16",
+    "author": "阿星AI工作室",
+    "column": null,
+    "article_type": "资讯/工具盘点",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "工具/产品"
+    ],
+    "hook_type": "观点/结果式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 5118,
+    "notable": "自动初标；图片数=13；小标题数=7。分类字段需人工复核。",
+    "source_file": "186_黄仁勋这句话，适合每个高考家庭在百度上查一遍.md",
+    "image_count": 13,
+    "heading_count": 7
+  },
+  {
+    "title": "WPS笔记来了：AI 时代，笔记不该只是第二个硬盘",
+    "date": "2026-06-06",
+    "author": "阿星AI工作室",
+    "column": null,
+    "article_type": "观点/观察",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "工具/产品"
+    ],
+    "hook_type": "观点/结果式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 10494,
+    "notable": "自动初标；图片数=43；小标题数=0。分类字段需人工复核。",
+    "source_file": "197_WPS笔记来了：AI 时代，笔记不该只是第二个硬盘.md",
+    "image_count": 43,
+    "heading_count": 0
+  },
+  {
+    "title": "codex抓取公众号skill：正文、图片、链接，能直接存成 Markdown",
+    "date": "2026-06-01",
+    "author": "阿星",
+    "column": null,
+    "article_type": "资讯/工具盘点",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "效率/工作流",
+      "工具/产品"
+    ],
+    "hook_type": "观点/结果式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 3833,
+    "notable": "自动初标；图片数=10；小标题数=3。分类字段需人工复核。",
+    "source_file": "198_codex抓取公众号skill：正文、图片、链接，能直接存成 Markdown.md",
+    "image_count": 10,
+    "heading_count": 3
+  },
+  {
+    "title": "像优化agent优化自己，向世界输入更好的prompt",
+    "date": "2026-05-31",
+    "author": "阿星AI工作室",
+    "column": null,
+    "article_type": "资讯/工具盘点",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "创业/商业",
+      "工具/产品"
+    ],
+    "hook_type": "观点/结果式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 5639,
+    "notable": "自动初标；图片数=12；小标题数=11。分类字段需人工复核。",
+    "source_file": "199_像优化agent优化自己，向世界输入更好的prompt.md",
+    "image_count": 12,
+    "heading_count": 11
+  },
+  {
+    "title": "系统学习Codex：OpenAI Academy 这个入口值得收藏",
+    "date": "2026-05-28",
+    "author": "阿星",
+    "column": null,
+    "article_type": "资讯/工具盘点",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "效率/工作流",
+      "工具/产品"
+    ],
+    "hook_type": "场景/时机式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 4834,
+    "notable": "自动初标；图片数=12；小标题数=9。分类字段需人工复核。",
+    "source_file": "201_系统学习Codex：OpenAI Academy 这个入口值得收藏.md",
+    "image_count": 12,
+    "heading_count": 9
+  },
+  {
+    "title": "codex官方推荐的14个实用插件，用完效率翻倍",
+    "date": "2026-05-25",
+    "author": "阿星AI工作室",
+    "column": null,
+    "article_type": "资讯/工具盘点",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "效率/工作流",
+      "工具/产品"
+    ],
+    "hook_type": "场景/时机式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 12058,
+    "notable": "自动初标；图片数=40；小标题数=15。分类字段需人工复核。",
+    "source_file": "204_codex官方推荐的14个实用插件，用完效率翻倍.md",
+    "image_count": 40,
+    "heading_count": 15
+  },
+  {
+    "title": "codex官方推荐的10个实用技巧，用完效率翻倍",
+    "date": "2026-05-22",
+    "author": "阿星AI工作室",
+    "column": null,
+    "article_type": "资讯/工具盘点",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "效率/工作流",
+      "工具/产品"
+    ],
+    "hook_type": "场景/时机式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 8593,
+    "notable": "自动初标；图片数=23；小标题数=13。分类字段需人工复核。",
+    "source_file": "207_codex官方推荐的10个实用技巧，用完效率翻倍.md",
+    "image_count": 23,
+    "heading_count": 13
+  },
+  {
+    "title": "AI这三年长出的10种企业交付能力，正在拉开差距",
+    "date": "2026-05-19",
+    "author": "阿星AI工作室",
+    "column": null,
+    "article_type": "资讯/工具盘点",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "效率/工作流",
+      "创业/商业",
+      "工具/产品"
+    ],
+    "hook_type": "数字/结果式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 11769,
+    "notable": "自动初标；图片数=23；小标题数=11。分类字段需人工复核。",
+    "source_file": "208_AI这三年长出的10种企业交付能力，正在拉开差距.md",
+    "image_count": 23,
+    "heading_count": 11
+  },
+  {
+    "title": "阿星Codex编程白皮书：0基础入门AI编程保姆级实操手册",
+    "date": "2026-05-18",
+    "author": "阿星AI工作室",
+    "column": null,
+    "article_type": "教程/指南",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "效率/工作流",
+      "工具/产品"
+    ],
+    "hook_type": "数字/结果式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 14325,
+    "notable": "自动初标；图片数=23；小标题数=42。分类字段需人工复核。",
+    "source_file": "209_阿星Codex编程白皮书：0基础入门AI编程保姆级实操手册.md",
+    "image_count": 23,
+    "heading_count": 42
+  },
+  {
+    "title": "刘润年中大课笔记：一句话说清AI落地之战的本质",
+    "date": "2026-05-16",
+    "author": "阿星",
+    "column": null,
+    "article_type": "资讯/工具盘点",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "创业/商业",
+      "工具/产品"
+    ],
+    "hook_type": "场景/时机式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 4770,
+    "notable": "自动初标；图片数=9；小标题数=0。分类字段需人工复核。",
+    "source_file": "210_刘润年中大课笔记：一句话说清AI落地之战的本质.md",
+    "image_count": 9,
+    "heading_count": 0
+  },
+  {
+    "title": "豆包帮我省了100刀，“丝滑小蓝条”让我已经不想打字了",
+    "date": "2026-05-14",
+    "author": "阿星",
+    "column": null,
+    "article_type": "资讯/工具盘点",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "工具/产品"
+    ],
+    "hook_type": "场景/时机式",
+    "structure_pattern": "过程/时间线",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 3042,
+    "notable": "自动初标；图片数=10；小标题数=0。分类字段需人工复核。",
+    "source_file": "211_豆包帮我省了100刀，“丝滑小蓝条”让我已经不想打字了.md",
+    "image_count": 10,
+    "heading_count": 0
+  },
+  {
+    "title": "为了听到代码的声音，我vibecoding了一架钢琴丨code piano",
+    "date": "2026-05-13",
+    "author": "阿星",
+    "column": null,
+    "article_type": "资讯/工具盘点",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容"
+    ],
+    "hook_type": "场景/时机式",
+    "structure_pattern": "过程/时间线",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 3803,
+    "notable": "自动初标；图片数=12；小标题数=0。分类字段需人工复核。",
+    "source_file": "213_为了听到代码的声音，我vibecoding了一架钢琴丨code piano.md",
+    "image_count": 12,
+    "heading_count": 0
+  },
+  {
+    "title": "Codex+Figma MCP：GPT-image-2出图转前端",
+    "date": "2026-05-11",
+    "author": "阿星",
+    "column": null,
+    "article_type": "资讯/工具盘点",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容"
+    ],
+    "hook_type": "场景/时机式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料"
+    ],
+    "word_count": 6203,
+    "notable": "自动初标；图片数=22；小标题数=4。分类字段需人工复核。",
+    "source_file": "216_Codex+Figma MCP：GPT-image-2出图转前端.md",
+    "image_count": 22,
+    "heading_count": 4
+  },
+  {
+    "title": "一个AI街溜子的自我救赎：我不是在创业，我是在逃跑",
+    "date": "2026-05-09",
+    "author": "阿星AI工作室",
+    "column": null,
+    "article_type": "复盘/经验",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "创业/商业"
+    ],
+    "hook_type": "观点/结果式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 13578,
+    "notable": "自动初标；图片数=19；小标题数=22。分类字段需人工复核。",
+    "source_file": "218_一个AI街溜子的自我救赎：我不是在创业，我是在逃跑.md",
+    "image_count": 19,
+    "heading_count": 22
+  },
+  {
+    "title": "15个宝藏AI一手信源，没时间每周看这些就够了",
+    "date": "2026-05-07",
+    "author": "阿星",
+    "column": null,
+    "article_type": "资讯/工具盘点",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "创业/商业",
+      "工具/产品"
+    ],
+    "hook_type": "场景/时机式",
+    "structure_pattern": "过程/时间线",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 9124,
+    "notable": "自动初标；图片数=22；小标题数=21。分类字段需人工复核。",
+    "source_file": "220_15个宝藏AI一手信源，没时间每周看这些就够了.md",
+    "image_count": 22,
+    "heading_count": 21
+  },
+  {
+    "title": "五城联动丨Google Cloud Next @三人行必有AI黑客松报名",
+    "date": "2026-05-06",
+    "author": "王晗",
+    "column": null,
+    "article_type": "资讯/工具盘点",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "效率/工作流",
+      "创业/商业"
+    ],
+    "hook_type": "场景/时机式",
+    "structure_pattern": "过程/时间线",
+    "source_types": [
+      "官方/公开资料"
+    ],
+    "word_count": 6286,
+    "notable": "自动初标；图片数=31；小标题数=0。分类字段需人工复核。",
+    "source_file": "221_五城联动丨Google Cloud Next @三人行必有AI黑客松报名.md",
+    "image_count": 31,
+    "heading_count": 0
+  },
+  {
+    "title": "如何在云端配置 Codex CLI",
+    "date": "2026-05-06",
+    "author": "阿星",
+    "column": null,
+    "article_type": "教程/指南",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容"
+    ],
+    "hook_type": "场景/时机式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 1658,
+    "notable": "自动初标；图片数=5；小标题数=0。分类字段需人工复核。",
+    "source_file": "222_如何在云端配置 Codex CLI.md",
+    "image_count": 5,
+    "heading_count": 0
+  },
+  {
+    "title": "OPC必修课：小红书从0到1万粉喂饭教程丨认知篇",
+    "date": "2026-05-05",
+    "author": "阿星",
+    "column": null,
+    "article_type": "复盘/经验",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "效率/工作流",
+      "创业/商业",
+      "工具/产品"
+    ],
+    "hook_type": "场景/时机式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 6604,
+    "notable": "自动初标；图片数=11；小标题数=8。分类字段需人工复核。",
+    "source_file": "223_OPC必修课：小红书从0到1万粉喂饭教程丨认知篇.md",
+    "image_count": 11,
+    "heading_count": 8
+  },
+  {
+    "title": "如何手搓一个土土的套壳网站？用codex把kimi API 包装为搜索网站",
+    "date": "2026-05-03",
+    "author": "阿星AI工作室",
+    "column": null,
+    "article_type": "教程/指南",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容"
+    ],
+    "hook_type": "问题式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 4776,
+    "notable": "自动初标；图片数=9；小标题数=1。分类字段需人工复核。",
+    "source_file": "224_如何手搓一个土土的套壳网站？用codex把kimi API 包装为搜索网站.md",
+    "image_count": 9,
+    "heading_count": 1
+  },
+  {
+    "title": "我的3年内容驱动型OPC实战经验：从0到1跑通第二曲线丨2050大会万字分享笔记",
+    "date": "2026-04-27",
+    "author": "阿星",
+    "column": null,
+    "article_type": "复盘/经验",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "效率/工作流",
+      "创业/商业",
+      "工具/产品"
+    ],
+    "hook_type": "数字/结果式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 21736,
+    "notable": "自动初标；图片数=44；小标题数=0。分类字段需人工复核。",
+    "source_file": "225_我的3年内容驱动型OPC实战经验：从0到1跑通第二曲线丨2050大会万字分享笔记.md",
+    "image_count": 44,
+    "heading_count": 0
+  },
+  {
+    "title": "疯了！GPT-image-2一张自拍直接生成360°全景，还能像玩游戏一样拖拽视角？",
+    "date": "2026-04-23",
+    "author": "阿星",
+    "column": null,
+    "article_type": "资讯/工具盘点",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "工具/产品"
+    ],
+    "hook_type": "问题式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 2242,
+    "notable": "自动初标；图片数=8；小标题数=0。分类字段需人工复核。",
+    "source_file": "228_疯了！GPT-image-2一张自拍直接生成360°全景，还能像玩游戏一样拖拽视角？.md",
+    "image_count": 8,
+    "heading_count": 0
+  },
+  {
+    "title": "GPT-Image-2：20个AI绘画封神级提示词合集，一键复刻爆款模板",
+    "date": "2026-04-22",
+    "author": "阿星",
+    "column": null,
+    "article_type": "资讯/工具盘点",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "创业/商业",
+      "工具/产品"
+    ],
+    "hook_type": "场景/时机式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 13720,
+    "notable": "自动初标；图片数=30；小标题数=21。分类字段需人工复核。",
+    "source_file": "229_GPT-Image-2：20个AI绘画封神级提示词合集，一键复刻爆款模板.md",
+    "image_count": 30,
+    "heading_count": 21
+  },
+  {
+    "title": "Kimi K2.6体验报告：更美、更牛、更壮，前端和编码能力肉眼可见的强",
+    "date": "2026-04-21",
+    "author": "阿星AI工作室",
+    "column": null,
+    "article_type": "资讯/工具盘点",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "工具/产品"
+    ],
+    "hook_type": "数字/结果式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 3774,
+    "notable": "自动初标；图片数=11；小标题数=8。分类字段需人工复核。",
+    "source_file": "230_Kimi K2.md",
+    "image_count": 11,
+    "heading_count": 8
+  },
+  {
+    "title": "Codex登录又崩了？零基础用CCSwitch秒连教程",
+    "date": "2026-04-21",
+    "author": "阿星",
+    "column": null,
+    "article_type": "教程/指南",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容"
+    ],
+    "hook_type": "问题式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料"
+    ],
+    "word_count": 2705,
+    "notable": "自动初标；图片数=8；小标题数=3。分类字段需人工复核。",
+    "source_file": "231_Codex登录又崩了？零基础用CCSwitch秒连教程.md",
+    "image_count": 8,
+    "heading_count": 3
+  },
+  {
+    "title": "不愧是专门给程序员做的显示器：明基RD270Q，从字符区分到夜猫子模式全是细节",
+    "date": "2026-04-17",
+    "author": "阿星",
+    "column": null,
+    "article_type": "资讯/工具盘点",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容"
+    ],
+    "hook_type": "场景/时机式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 7806,
+    "notable": "自动初标；图片数=31；小标题数=3。分类字段需人工复核。",
+    "source_file": "234_不愧是专门给程序员做的显示器：明基RD270Q，从字符区分到夜猫子模式全是细节.md",
+    "image_count": 31,
+    "heading_count": 3
+  },
+  {
+    "title": "微信发一句语音，自动记账到飞书多维表格丨 openclaw开源skills",
+    "date": "2026-04-16",
+    "author": "阿星",
+    "column": null,
+    "article_type": "工具实测/开发记录",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "效率/工作流",
+      "工具/产品"
+    ],
+    "hook_type": "场景/时机式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 5522,
+    "notable": "自动初标；图片数=17；小标题数=4。分类字段需人工复核。",
+    "source_file": "235_微信发一句语音，自动记账到飞书多维表格丨 openclaw开源skills.md",
+    "image_count": 17,
+    "heading_count": 4
+  },
+  {
+    "title": "AI Agent 要落地的，不只是模型更是 Harness",
+    "date": "2026-04-15",
+    "author": "阿星",
+    "column": null,
+    "article_type": "资讯/工具盘点",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "效率/工作流",
+      "工具/产品"
+    ],
+    "hook_type": "观点/结果式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 2061,
+    "notable": "自动初标；图片数=2；小标题数=1。分类字段需人工复核。",
+    "source_file": "236_AI Agent 要落地的，不只是模型更是 Harness.md",
+    "image_count": 2,
+    "heading_count": 1
+  },
+  {
+    "title": "GitHub会成为主理人们的宣发地，但你学的慢也没关系",
+    "date": "2026-04-14",
+    "author": "阿星",
+    "column": null,
+    "article_type": "资讯/工具盘点",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "创业/商业"
+    ],
+    "hook_type": "场景/时机式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 1934,
+    "notable": "自动初标；图片数=2；小标题数=0。分类字段需人工复核。",
+    "source_file": "237_GitHub会成为主理人们的宣发地，但你学的慢也没关系.md",
+    "image_count": 2,
+    "heading_count": 0
+  },
+  {
+    "title": "我用Gemini手搓了高颜MBTI人格测试网站！附全套提示词",
+    "date": "2026-04-13",
+    "author": "阿星",
+    "column": null,
+    "article_type": "工具实测/开发记录",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容"
+    ],
+    "hook_type": "场景/时机式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 7706,
+    "notable": "自动初标；图片数=20；小标题数=4。分类字段需人工复核。",
+    "source_file": "238_我用Gemini手搓了高颜MBTI人格测试网站！附全套提示词.md",
+    "image_count": 20,
+    "heading_count": 4
+  },
+  {
+    "title": "小白瞬间“专业程序员上身”，这套AI工作流把编程短板全补上了 | 实测Superpowers",
+    "date": "2026-04-12",
+    "author": "阿星",
+    "column": null,
+    "article_type": "工具实测/开发记录",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "效率/工作流",
+      "创业/商业",
+      "工具/产品"
+    ],
+    "hook_type": "场景/时机式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 4767,
+    "notable": "自动初标；图片数=14；小标题数=3。分类字段需人工复核。",
+    "source_file": "239_小白瞬间“专业程序员上身”，这套AI工作流把编程短板全补上了 _ 实测Superpowers.md",
+    "image_count": 14,
+    "heading_count": 3
+  },
+  {
+    "title": "这篇发给AI，Google登录+Stripe支付就搞定了丨附提示词",
+    "date": "2026-04-09",
+    "author": "阿星",
+    "column": null,
+    "article_type": "资讯/工具盘点",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容"
+    ],
+    "hook_type": "场景/时机式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 5799,
+    "notable": "自动初标；图片数=11；小标题数=1。分类字段需人工复核。",
+    "source_file": "241_这篇发给AI，Google登录+Stripe支付就搞定了丨附提示词.md",
+    "image_count": 11,
+    "heading_count": 1
+  },
+  {
+    "title": "手把手教你跑通出海支付！Stripe接入+扣款成功全流程实录",
+    "date": "2026-04-08",
+    "author": "阿星",
+    "column": null,
+    "article_type": "教程/指南",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "效率/工作流",
+      "工具/产品"
+    ],
+    "hook_type": "场景/时机式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 7603,
+    "notable": "自动初标；图片数=19；小标题数=3。分类字段需人工复核。",
+    "source_file": "242_手把手教你跑通出海支付！Stripe接入+扣款成功全流程实录.md",
+    "image_count": 19,
+    "heading_count": 3
+  },
+  {
+    "title": "小白如何使用github？以100美刀平替录屏软件为例",
+    "date": "2026-04-07",
+    "author": "阿星",
+    "column": null,
+    "article_type": "教程/指南",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "效率/工作流",
+      "工具/产品"
+    ],
+    "hook_type": "问题式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 5620,
+    "notable": "自动初标；图片数=18；小标题数=2。分类字段需人工复核。",
+    "source_file": "243_小白如何使用github？以100美刀平替录屏软件为例.md",
+    "image_count": 18,
+    "heading_count": 2
+  },
+  {
+    "title": "2个无脑方法更快打开markdown：一个系统自带，一个更懒人",
+    "date": "2026-04-05",
+    "author": "阿星AI工作室",
+    "column": null,
+    "article_type": "资讯/工具盘点",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "效率/工作流",
+      "工具/产品"
+    ],
+    "hook_type": "数字/结果式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 3130,
+    "notable": "自动初标；图片数=12；小标题数=2。分类字段需人工复核。",
+    "source_file": "245_2个无脑方法更快打开markdown：一个系统自带，一个更懒人.md",
+    "image_count": 12,
+    "heading_count": 2
+  },
+  {
+    "title": "飞书OpenClaw插件太香了！自动写文+整理表格+按评论修改保姆级教程",
+    "date": "2026-04-02",
+    "author": "阿星",
+    "column": null,
+    "article_type": "教程/指南",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "效率/工作流"
+    ],
+    "hook_type": "观点/结果式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 7046,
+    "notable": "自动初标；图片数=13；小标题数=24。分类字段需人工复核。",
+    "source_file": "247_飞书OpenClaw插件太香了！自动写文+整理表格+按评论修改保姆级教程.md",
+    "image_count": 13,
+    "heading_count": 24
+  },
+  {
+    "title": "给 OpenClaw 搞了只像素龙虾桌宠，居然有点可爱…",
+    "date": "2026-03-29",
+    "author": "阿星",
+    "column": null,
+    "article_type": "资讯/工具盘点",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "效率/工作流",
+      "工具/产品"
+    ],
+    "hook_type": "场景/时机式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 6934,
+    "notable": "自动初标；图片数=16；小标题数=0。分类字段需人工复核。",
+    "source_file": "249_给 OpenClaw 搞了只像素龙虾桌宠，居然有点可爱….md",
+    "image_count": 16,
+    "heading_count": 0
+  },
+  {
+    "title": "OpenClaw电商提效，从链路搭建到权限配置全讲清",
+    "date": "2026-03-28",
+    "author": "阿星",
+    "column": null,
+    "article_type": "资讯/工具盘点",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "效率/工作流",
+      "工具/产品"
+    ],
+    "hook_type": "场景/时机式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 8888,
+    "notable": "自动初标；图片数=21；小标题数=21。分类字段需人工复核。",
+    "source_file": "250_OpenClaw电商提效，从链路搭建到权限配置全讲清.md",
+    "image_count": 21,
+    "heading_count": 21
+  },
+  {
+    "title": "openclaw爆火的8个原因",
+    "date": "2026-03-23",
+    "author": "阿星",
+    "column": null,
+    "article_type": "资讯/工具盘点",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "效率/工作流",
+      "工具/产品"
+    ],
+    "hook_type": "数字/结果式",
+    "structure_pattern": "过程/时间线",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 1398,
+    "notable": "自动初标；图片数=2；小标题数=0。分类字段需人工复核。",
+    "source_file": "254_openclaw爆火的8个原因.md",
+    "image_count": 2,
+    "heading_count": 0
+  },
+  {
+    "title": "电商人的OpenClaw关键词神器，一次搞定20个SEO/GEO神技能！",
+    "date": "2026-03-20",
+    "author": "阿星",
+    "column": null,
+    "article_type": "资讯/工具盘点",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "创业/商业",
+      "工具/产品"
+    ],
+    "hook_type": "场景/时机式",
+    "structure_pattern": "比较评测",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 5807,
+    "notable": "自动初标；图片数=10；小标题数=31。分类字段需人工复核。",
+    "source_file": "255_电商人的OpenClaw关键词神器，一次搞定20个SEO_GEO神技能！.md",
+    "image_count": 10,
+    "heading_count": 31
+  },
+  {
+    "title": "Openclaw的持续在线意味着什么？",
+    "date": "2026-03-18",
+    "author": "阿星",
+    "column": null,
+    "article_type": "资讯/工具盘点",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "效率/工作流",
+      "创业/商业",
+      "工具/产品"
+    ],
+    "hook_type": "问题式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 3584,
+    "notable": "自动初标；图片数=7；小标题数=8。分类字段需人工复核。",
+    "source_file": "257_Openclaw的持续在线意味着什么？.md",
+    "image_count": 7,
+    "heading_count": 8
+  },
+  {
+    "title": "3分钟搞定！OpenClaw 龙虾 + Kimi 联网搜索，小白也能上手",
+    "date": "2026-03-17",
+    "author": "阿星",
+    "column": null,
+    "article_type": "资讯/工具盘点",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "效率/工作流",
+      "工具/产品"
+    ],
+    "hook_type": "数字/结果式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 2015,
+    "notable": "自动初标；图片数=4；小标题数=6。分类字段需人工复核。",
+    "source_file": "258_3分钟搞定！OpenClaw 龙虾 + Kimi 联网搜索，小白也能上手.md",
+    "image_count": 4,
+    "heading_count": 6
+  },
+  {
+    "title": "openclaw龙虾爆火：workflow、claudecode、agent的演进",
+    "date": "2026-03-16",
+    "author": "阿星",
+    "column": null,
+    "article_type": "资讯/工具盘点",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "效率/工作流",
+      "工具/产品"
+    ],
+    "hook_type": "场景/时机式",
+    "structure_pattern": "过程/时间线",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 1691,
+    "notable": "自动初标；图片数=2；小标题数=0。分类字段需人工复核。",
+    "source_file": "259_openclaw龙虾爆火：workflow、claudecode、agent的演进.md",
+    "image_count": 2,
+    "heading_count": 0
+  },
+  {
+    "title": "腾讯版OpenClaw微信就能用，WorkBuddy养小龙虾轻松搞定日常办公",
+    "date": "2026-03-13",
+    "author": "阿星",
+    "column": null,
+    "article_type": "资讯/工具盘点",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "效率/工作流"
+    ],
+    "hook_type": "场景/时机式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 1955,
+    "notable": "自动初标；图片数=8；小标题数=0。分类字段需人工复核。",
+    "source_file": "260_腾讯版OpenClaw微信就能用，WorkBuddy养小龙虾轻松搞定日常办公.md",
+    "image_count": 8,
+    "heading_count": 0
+  },
+  {
+    "title": "3分钟给龙虾装上20个宝藏技能，秒变全能AI助理",
+    "date": "2026-03-11",
+    "author": "阿星",
+    "column": null,
+    "article_type": "资讯/工具盘点",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "效率/工作流"
+    ],
+    "hook_type": "场景/时机式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 5010,
+    "notable": "自动初标；图片数=15；小标题数=24。分类字段需人工复核。",
+    "source_file": "262_3分钟给龙虾装上20个宝藏技能，秒变全能AI助理.md",
+    "image_count": 15,
+    "heading_count": 24
+  },
+  {
+    "title": "轻松部署OpenClaw到企业微信丨阿里云新加坡服务器版教程",
+    "date": "2026-03-07",
+    "author": "阿星",
+    "column": null,
+    "article_type": "教程/指南",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "创业/商业"
+    ],
+    "hook_type": "场景/时机式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料"
+    ],
+    "word_count": 11421,
+    "notable": "自动初标；图片数=23；小标题数=0。分类字段需人工复核。",
+    "source_file": "265_轻松部署OpenClaw到企业微信丨阿里云新加坡服务器版教程.md",
+    "image_count": 23,
+    "heading_count": 0
+  },
+  {
+    "title": "电商人的openclaw：真正跑在业务上的AI助手",
+    "date": "2026-03-06",
+    "author": "阿星",
+    "column": null,
+    "article_type": "资讯/工具盘点",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "效率/工作流"
+    ],
+    "hook_type": "场景/时机式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 7487,
+    "notable": "自动初标；图片数=23；小标题数=11。分类字段需人工复核。",
+    "source_file": "266_电商人的openclaw：真正跑在业务上的AI助手.md",
+    "image_count": 23,
+    "heading_count": 11
+  },
+  {
+    "title": "万字长文：我的三年AI一人公司之路丨2023-2026",
+    "date": "2026-03-04",
+    "author": "阿星",
+    "column": null,
+    "article_type": "资讯/工具盘点",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "效率/工作流",
+      "创业/商业",
+      "工具/产品"
+    ],
+    "hook_type": "场景/时机式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 20702,
+    "notable": "自动初标；图片数=47；小标题数=0。分类字段需人工复核。",
+    "source_file": "268_万字长文：我的三年AI一人公司之路丨2023-2026.md",
+    "image_count": 47,
+    "heading_count": 0
+  },
+  {
+    "title": "给openclaw龙虾造了间像素办公室！实时看它写代码、摸鱼、修bug、写日报，太可爱了吧！",
+    "date": "2026-03-01",
+    "author": "阿星AI工作室",
+    "column": null,
+    "article_type": "资讯/工具盘点",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "效率/工作流",
+      "工具/产品"
+    ],
+    "hook_type": "场景/时机式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 6647,
+    "notable": "自动初标；图片数=21；小标题数=7。分类字段需人工复核。",
+    "source_file": "269_给openclaw龙虾造了间像素办公室！实时看它写代码、摸鱼、修bug、写日报，太可爱了吧！.md",
+    "image_count": 21,
+    "heading_count": 7
+  },
+  {
+    "title": "小白秒装ClaudeCode和CCswitch，世界先进AI编程模型随便切！手把手教程",
+    "date": "2026-02-26",
+    "author": "阿星",
+    "column": null,
+    "article_type": "教程/指南",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "效率/工作流"
+    ],
+    "hook_type": "观点/结果式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 5071,
+    "notable": "自动初标；图片数=17；小标题数=14。分类字段需人工复核。",
+    "source_file": "273_小白秒装ClaudeCode和CCswitch，世界先进AI编程模型随便切！手把手教程.md",
+    "image_count": 17,
+    "heading_count": 14
+  },
+  {
+    "title": "字节TRAE上线Skills！10个宝藏技能包，直接抄作业",
+    "date": "2026-02-26",
+    "author": "阿星",
+    "column": null,
+    "article_type": "资讯/工具盘点",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "效率/工作流",
+      "工具/产品"
+    ],
+    "hook_type": "数字/结果式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 6413,
+    "notable": "自动初标；图片数=25；小标题数=6。分类字段需人工复核。",
+    "source_file": "275_字节TRAE上线Skills！10个宝藏技能包，直接抄作业.md",
+    "image_count": 25,
+    "heading_count": 6
+  },
+  {
+    "title": "为什么普通人的选择里AI自媒体算上上策",
+    "date": "2026-02-25",
+    "author": "阿星",
+    "column": null,
+    "article_type": "观点/观察",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "效率/工作流",
+      "创业/商业",
+      "工具/产品"
+    ],
+    "hook_type": "观点/结果式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 2998,
+    "notable": "自动初标；图片数=5；小标题数=8。分类字段需人工复核。",
+    "source_file": "276_为什么普通人的选择里AI自媒体算上上策.md",
+    "image_count": 5,
+    "heading_count": 8
+  },
+  {
+    "title": "我做了个飞书转公众号排版器，6套高颜值主题想换就换",
+    "date": "2026-02-24",
+    "author": "阿星",
+    "column": null,
+    "article_type": "工具实测/开发记录",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "工具/产品"
+    ],
+    "hook_type": "数字/结果式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 4974,
+    "notable": "自动初标；图片数=10；小标题数=6。分类字段需人工复核。",
+    "source_file": "277_我做了个飞书转公众号排版器，6套高颜值主题想换就换.md",
+    "image_count": 10,
+    "heading_count": 6
+  },
+  {
+    "title": "一个简单Demo彻底理解前后端怎么连的丨Figma + Supabase + Vercel",
+    "date": "2026-02-23",
+    "author": "阿星",
+    "column": null,
+    "article_type": "教程/指南",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "效率/工作流",
+      "工具/产品"
+    ],
+    "hook_type": "场景/时机式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 9945,
+    "notable": "自动初标；图片数=28；小标题数=8。分类字段需人工复核。",
+    "source_file": "279_一个简单Demo彻底理解前后端怎么连的丨Figma + Supabase + Vercel.md",
+    "image_count": 28,
+    "heading_count": 8
+  },
+  {
+    "title": "我搭了一个 AI 写作机器人，每天自动写文章发到公众号草稿箱",
+    "date": "2026-02-21",
+    "author": "阿星",
+    "column": null,
+    "article_type": "资讯/工具盘点",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "效率/工作流",
+      "工具/产品"
+    ],
+    "hook_type": "场景/时机式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "官方/公开资料"
+    ],
+    "word_count": 2444,
+    "notable": "自动初标；图片数=2；小标题数=5。分类字段需人工复核。",
+    "source_file": "282_我搭了一个 AI 写作机器人，每天自动写文章发到公众号草稿箱.md",
+    "image_count": 2,
+    "heading_count": 5
+  },
+  {
+    "title": "OpenClaw+百度智能云赋能电商运营，5分钟给公司招了个AI员工，无痛接入飞书钉钉",
+    "date": "2026-02-19",
+    "author": "阿星",
+    "column": null,
+    "article_type": "资讯/工具盘点",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "工具/产品"
+    ],
+    "hook_type": "场景/时机式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 5320,
+    "notable": "自动初标；图片数=22；小标题数=5。分类字段需人工复核。",
+    "source_file": "284_OpenClaw+百度智能云赋能电商运营，5分钟给公司招了个AI员工，无痛接入飞书钉钉.md",
+    "image_count": 22,
+    "heading_count": 5
+  },
+  {
+    "title": "宝藏skills！90个顶尖博客信源自动抓，AI每天帮我筛出20篇精华！",
+    "date": "2026-02-14",
+    "author": "阿星",
+    "column": null,
+    "article_type": "资讯/工具盘点",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "工具/产品"
+    ],
+    "hook_type": "数字/结果式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料"
+    ],
+    "word_count": 3830,
+    "notable": "自动初标；图片数=14；小标题数=0。分类字段需人工复核。",
+    "source_file": "286_宝藏skills！90个顶尖博客信源自动抓，AI每天帮我筛出20篇精华！.md",
+    "image_count": 14,
+    "heading_count": 0
+  },
+  {
+    "title": "中国人的世界第一模型！豆包seedance2.0一句话出AE特效，商业剪辑分镜超省事",
+    "date": "2026-02-12",
+    "author": "阿星",
+    "column": null,
+    "article_type": "复盘/经验",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "创业/商业"
+    ],
+    "hook_type": "场景/时机式",
+    "structure_pattern": "过程/时间线",
+    "source_types": [
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 4182,
+    "notable": "自动初标；图片数=9；小标题数=11。分类字段需人工复核。",
+    "source_file": "288_中国人的世界第一模型！豆包seedance2.md",
+    "image_count": 9,
+    "heading_count": 11
+  },
+  {
+    "title": "clawdbot无痛升级openclaw，飞书变个人AI助理保姆级教程",
+    "date": "2026-02-12",
+    "author": "阿星",
+    "column": null,
+    "article_type": "教程/指南",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "效率/工作流"
+    ],
+    "hook_type": "观点/结果式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 3636,
+    "notable": "自动初标；图片数=4；小标题数=7。分类字段需人工复核。",
+    "source_file": "289_clawdbot无痛升级openclaw，飞书变个人AI助理保姆级教程.md",
+    "image_count": 4,
+    "heading_count": 7
+  },
+  {
+    "title": "即梦seedance2.0实测：无痛当跳舞视频博主，万物皆可cos",
+    "date": "2026-02-08",
+    "author": "阿星",
+    "column": null,
+    "article_type": "工具实测/开发记录",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "创业/商业",
+      "工具/产品"
+    ],
+    "hook_type": "数字/结果式",
+    "structure_pattern": "过程/时间线",
+    "source_types": [
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 2625,
+    "notable": "自动初标；图片数=5；小标题数=2。分类字段需人工复核。",
+    "source_file": "290_即梦seedance2.md",
+    "image_count": 5,
+    "heading_count": 2
+  },
+  {
+    "title": "用星流AI做库洛米卡牌APP，每一张都颜值爆表！",
+    "date": "2026-02-06",
+    "author": "阿星",
+    "column": null,
+    "article_type": "资讯/工具盘点",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容"
+    ],
+    "hook_type": "观点/结果式",
+    "structure_pattern": "过程/时间线",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 5350,
+    "notable": "自动初标；图片数=16；小标题数=5。分类字段需人工复核。",
+    "source_file": "292_用星流AI做库洛米卡牌APP，每一张都颜值爆表！.md",
+    "image_count": 16,
+    "heading_count": 5
+  },
+  {
+    "title": "clawdbot接入飞书阿里云，立即拥有24小时AI助理贾维斯",
+    "date": "2026-01-29",
+    "author": "阿星",
+    "column": null,
+    "article_type": "资讯/工具盘点",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "效率/工作流",
+      "工具/产品"
+    ],
+    "hook_type": "场景/时机式",
+    "structure_pattern": "过程/时间线",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 8132,
+    "notable": "自动初标；图片数=33；小标题数=7。分类字段需人工复核。",
+    "source_file": "299_clawdbot接入飞书阿里云，立即拥有24小时AI助理贾维斯.md",
+    "image_count": 33,
+    "heading_count": 7
+  },
+  {
+    "title": "这10个隐藏扣子skills，每一个都能让你封神",
+    "date": "2026-01-28",
+    "author": "阿星",
+    "column": null,
+    "article_type": "资讯/工具盘点",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "工具/产品"
+    ],
+    "hook_type": "数字/结果式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 6279,
+    "notable": "自动初标；图片数=29；小标题数=0。分类字段需人工复核。",
+    "source_file": "300_这10个隐藏扣子skills，每一个都能让你封神.md",
+    "image_count": 29,
+    "heading_count": 0
+  },
+  {
+    "title": "阿里云+Qoder一键生成个人主页，面试率翻倍坐等offer",
+    "date": "2026-01-23",
+    "author": "阿星",
+    "column": null,
+    "article_type": "资讯/工具盘点",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "工具/产品"
+    ],
+    "hook_type": "观点/结果式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 8430,
+    "notable": "自动初标；图片数=27；小标题数=5。分类字段需人工复核。",
+    "source_file": "301_阿里云+Qoder一键生成个人主页，面试率翻倍坐等offer.md",
+    "image_count": 27,
+    "heading_count": 5
+  },
+  {
+    "title": "万字长文：我的3年AI一人公司之路，OPC实践全纪录丨2023-2026",
+    "date": "2026-01-19",
+    "author": "阿星",
+    "column": null,
+    "article_type": "复盘/经验",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "效率/工作流",
+      "创业/商业",
+      "工具/产品"
+    ],
+    "hook_type": "场景/时机式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 20640,
+    "notable": "自动初标；图片数=47；小标题数=0。分类字段需人工复核。",
+    "source_file": "304_万字长文：我的3年AI一人公司之路，OPC实践全纪录丨2023-2026.md",
+    "image_count": 47,
+    "heading_count": 0
+  },
+  {
+    "title": "魔改豆包输入法变电脑版，立即拥有千元AI语音输入法typeless平替",
+    "date": "2026-01-12",
+    "author": "阿星",
+    "column": null,
+    "article_type": "资讯/工具盘点",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "效率/工作流",
+      "工具/产品"
+    ],
+    "hook_type": "场景/时机式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 5189,
+    "notable": "自动初标；图片数=16；小标题数=15。分类字段需人工复核。",
+    "source_file": "305_魔改豆包输入法变电脑版，立即拥有千元AI语音输入法typeless平替.md",
+    "image_count": 16,
+    "heading_count": 15
+  },
+  {
+    "title": "终端秒变录屏动画！教Claude自己写Skills，这个「套娃」项目让AI自学成才",
+    "date": "2026-01-09",
+    "author": "阿星",
+    "column": null,
+    "article_type": "资讯/工具盘点",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "效率/工作流",
+      "工具/产品"
+    ],
+    "hook_type": "场景/时机式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 7926,
+    "notable": "自动初标；图片数=19；小标题数=5。分类字段需人工复核。",
+    "source_file": "306_终端秒变录屏动画！教Claude自己写Skills，这个「套娃」项目让AI自学成才.md",
+    "image_count": 19,
+    "heading_count": 5
+  },
+  {
+    "title": "用Gemini3把屏幕变成会呼吸的雾面画布，0代码保姆级教程附提示词",
+    "date": "2026-01-08",
+    "author": "阿星",
+    "column": null,
+    "article_type": "教程/指南",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容"
+    ],
+    "hook_type": "数字/结果式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 2580,
+    "notable": "自动初标；图片数=5；小标题数=0。分类字段需人工复核。",
+    "source_file": "308_用Gemini3把屏幕变成会呼吸的雾面画布，0代码保姆级教程附提示词.md",
+    "image_count": 5,
+    "heading_count": 0
+  },
+  {
+    "title": "阶跃星辰Step-GUI上手：零代码让AI替你刷手机！保姆级教程",
+    "date": "2025-12-30",
+    "author": "阿星",
+    "column": null,
+    "article_type": "教程/指南",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "效率/工作流",
+      "工具/产品"
+    ],
+    "hook_type": "场景/时机式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 5531,
+    "notable": "自动初标；图片数=19；小标题数=8。分类字段需人工复核。",
+    "source_file": "309_阶跃星辰Step-GUI上手：零代码让AI替你刷手机！保姆级教程.md",
+    "image_count": 19,
+    "heading_count": 8
+  },
+  {
+    "title": "第一次围观AI打牌，明星模型居然集体翻车？丨开源项目CATArena拆解",
+    "date": "2025-12-28",
+    "author": "阿星",
+    "column": null,
+    "article_type": "工具实测/开发记录",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "创业/商业",
+      "工具/产品"
+    ],
+    "hook_type": "问题式",
+    "structure_pattern": "比较评测",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 3922,
+    "notable": "自动初标；图片数=16；小标题数=6。分类字段需人工复核。",
+    "source_file": "310_第一次围观AI打牌，明星模型居然集体翻车？丨开源项目CATArena拆解.md",
+    "image_count": 16,
+    "heading_count": 6
+  },
+  {
+    "title": "这一年，改变阿星人生的13个认知",
+    "date": "2025-12-27",
+    "author": "阿星",
+    "column": null,
+    "article_type": "观点/观察",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "创业/商业"
+    ],
+    "hook_type": "数字/结果式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "一手体验/操作",
+      "案例/用户场景"
+    ],
+    "word_count": 4956,
+    "notable": "自动初标；图片数=0；小标题数=13。分类字段需人工复核。",
+    "source_file": "311_这一年，改变阿星人生的13个认知.md",
+    "image_count": 0,
+    "heading_count": 13
+  },
+  {
+    "title": "破防了！阿星一年用AI撸了50个项目，这10条避坑经验你必须知道",
+    "date": "2025-12-26",
+    "author": "阿星",
+    "column": null,
+    "article_type": "资讯/工具盘点",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "效率/工作流",
+      "工具/产品"
+    ],
+    "hook_type": "数字/结果式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 5748,
+    "notable": "自动初标；图片数=23；小标题数=10。分类字段需人工复核。",
+    "source_file": "312_破防了！阿星一年用AI撸了50个项目，这10条避坑经验你必须知道.md",
+    "image_count": 23,
+    "heading_count": 10
+  },
+  {
+    "title": "给50个老板安利了Lovart：几乎是唯一能直接上架的品牌设计弹药",
+    "date": "2025-12-22",
+    "author": "阿星",
+    "column": null,
+    "article_type": "资讯/工具盘点",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "创业/商业",
+      "工具/产品"
+    ],
+    "hook_type": "场景/时机式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 6317,
+    "notable": "自动初标；图片数=24；小标题数=7。分类字段需人工复核。",
+    "source_file": "313_给50个老板安利了Lovart：几乎是唯一能直接上架的品牌设计弹药.md",
+    "image_count": 24,
+    "heading_count": 7
+  },
+  {
+    "title": "用Gemini3做小红书图文种草生成器，电商素材效率暴增1000%",
+    "date": "2025-12-18",
+    "author": "阿星",
+    "column": null,
+    "article_type": "资讯/工具盘点",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "效率/工作流",
+      "工具/产品"
+    ],
+    "hook_type": "场景/时机式",
+    "structure_pattern": "过程/时间线",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 5870,
+    "notable": "自动初标；图片数=23；小标题数=12。分类字段需人工复核。",
+    "source_file": "314_用Gemini3做小红书图文种草生成器，电商素材效率暴增1000%.md",
+    "image_count": 23,
+    "heading_count": 12
+  },
+  {
+    "title": "超前体验豆包Seedance 1.5 Pro！一键照片变圣诞水晶球视频！刷屏朋友圈",
+    "date": "2025-12-17",
+    "author": "阿星",
+    "column": null,
+    "article_type": "资讯/工具盘点",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容"
+    ],
+    "hook_type": "数字/结果式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 3973,
+    "notable": "自动初标；图片数=10；小标题数=8。分类字段需人工复核。",
+    "source_file": "315_超前体验豆包Seedance 1.md",
+    "image_count": 10,
+    "heading_count": 8
+  },
+  {
+    "title": "让gemini3做的网页拥有支付功能，访客变付费用户！附提示词",
+    "date": "2025-12-13",
+    "author": "阿星AI工作室",
+    "column": null,
+    "article_type": "资讯/工具盘点",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "效率/工作流"
+    ],
+    "hook_type": "数字/结果式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 6393,
+    "notable": "自动初标；图片数=13；小标题数=11。分类字段需人工复核。",
+    "source_file": "317_让gemini3做的网页拥有支付功能，访客变付费用户！附提示词.md",
+    "image_count": 13,
+    "heading_count": 11
+  },
+  {
+    "title": "3个方法把gemini3做的应用部署成网站！",
+    "date": "2025-12-11",
+    "author": "阿星AI工作室",
+    "column": null,
+    "article_type": "资讯/工具盘点",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "效率/工作流",
+      "创业/商业",
+      "工具/产品"
+    ],
+    "hook_type": "数字/结果式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 12414,
+    "notable": "自动初标；图片数=51；小标题数=15。分类字段需人工复核。",
+    "source_file": "318_3个方法把gemini3做的应用部署成网站！.md",
+    "image_count": 51,
+    "heading_count": 15
+  },
+  {
+    "title": "自媒体人的终极外挂找到了！剪辑/排版/分发/回私信全包",
+    "date": "2025-12-09",
+    "author": "阿星",
+    "column": null,
+    "article_type": "资讯/工具盘点",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "工具/产品"
+    ],
+    "hook_type": "场景/时机式",
+    "structure_pattern": "过程/时间线",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 6795,
+    "notable": "自动初标；图片数=33；小标题数=0。分类字段需人工复核。",
+    "source_file": "319_自媒体人的终极外挂找到了！剪辑_排版_分发_回私信全包.md",
+    "image_count": 33,
+    "heading_count": 0
+  },
+  {
+    "title": "gemini3手势互动圣诞树保姆级教程来了！附提示词",
+    "date": "2025-12-08",
+    "author": "阿星",
+    "column": null,
+    "article_type": "教程/指南",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "创业/商业"
+    ],
+    "hook_type": "数字/结果式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料"
+    ],
+    "word_count": 3704,
+    "notable": "自动初标；图片数=8；小标题数=7。分类字段需人工复核。",
+    "source_file": "320_gemini3手势互动圣诞树保姆级教程来了！附提示词.md",
+    "image_count": 8,
+    "heading_count": 7
+  },
+  {
+    "title": "0基础也能开发苹果APP，从注册到上架手把手喂饭教程",
+    "date": "2025-12-04",
+    "author": "阿星",
+    "column": null,
+    "article_type": "教程/指南",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "工具/产品"
+    ],
+    "hook_type": "场景/时机式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 11654,
+    "notable": "自动初标；图片数=40；小标题数=15。分类字段需人工复核。",
+    "source_file": "321_0基础也能开发苹果APP，从注册到上架手把手喂饭教程.md",
+    "image_count": 40,
+    "heading_count": 15
+  },
+  {
+    "title": "我的红薯卡片app上线苹果商店啦！实战经验分享！含内测邀请",
+    "date": "2025-12-01",
+    "author": "阿星",
+    "column": null,
+    "article_type": "复盘/经验",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "创业/商业",
+      "工具/产品"
+    ],
+    "hook_type": "观点/结果式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 6344,
+    "notable": "自动初标；图片数=22；小标题数=9。分类字段需人工复核。",
+    "source_file": "322_我的红薯卡片app上线苹果商店啦！实战经验分享！含内测邀请.md",
+    "image_count": 22,
+    "heading_count": 9
+  },
+  {
+    "title": "我用Gemini3手搓英语点读机，省下2000块！",
+    "date": "2025-11-29",
+    "author": "阿星",
+    "column": null,
+    "article_type": "工具实测/开发记录",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "创业/商业",
+      "工具/产品"
+    ],
+    "hook_type": "数字/结果式",
+    "structure_pattern": "过程/时间线",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料"
+    ],
+    "word_count": 1888,
+    "notable": "自动初标；图片数=6；小标题数=6。分类字段需人工复核。",
+    "source_file": "323_我用Gemini3手搓英语点读机，省下2000块！.md",
+    "image_count": 6,
+    "heading_count": 6
+  },
+  {
+    "title": "Gemini3开发复古拍立得相机，上班可以偷偷臭美啦",
+    "date": "2025-11-26",
+    "author": "阿星AI工作室",
+    "column": null,
+    "article_type": "工具实测/开发记录",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "创业/商业",
+      "工具/产品"
+    ],
+    "hook_type": "场景/时机式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 4407,
+    "notable": "自动初标；图片数=10；小标题数=4。分类字段需人工复核。",
+    "source_file": "324_Gemini3开发复古拍立得相机，上班可以偷偷臭美啦.md",
+    "image_count": 10,
+    "heading_count": 4
+  },
+  {
+    "title": "Nano Banana Pro实测！用Lovart搞定全流程营销，效率开挂！",
+    "date": "2025-11-21",
+    "author": "阿星",
+    "column": null,
+    "article_type": "教程/指南",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "效率/工作流",
+      "工具/产品"
+    ],
+    "hook_type": "观点/结果式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 7422,
+    "notable": "自动初标；图片数=24；小标题数=13。分类字段需人工复核。",
+    "source_file": "327_Nano Banana Pro实测！用Lovart搞定全流程营销，效率开挂！.md",
+    "image_count": 24,
+    "heading_count": 13
+  },
+  {
+    "title": "Gemini3做小红书封面生成器，效率暴增1000% ，实现爆款封面自由！",
+    "date": "2025-11-20",
+    "author": "阿星AI工作室",
+    "column": null,
+    "article_type": "资讯/工具盘点",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "效率/工作流",
+      "工具/产品"
+    ],
+    "hook_type": "数字/结果式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料"
+    ],
+    "word_count": 4483,
+    "notable": "自动初标；图片数=19；小标题数=6。分类字段需人工复核。",
+    "source_file": "328_Gemini3做小红书封面生成器，效率暴增1000% ，实现爆款封面自由！.md",
+    "image_count": 19,
+    "heading_count": 6
+  },
+  {
+    "title": "蚂蚁灵光APP火了！30秒造小红书卡片生成器应用！国产AI原地封神",
+    "date": "2025-11-19",
+    "author": "阿星",
+    "column": null,
+    "article_type": "资讯/工具盘点",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "工具/产品"
+    ],
+    "hook_type": "场景/时机式",
+    "structure_pattern": "分节盘点/总分",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 3472,
+    "notable": "自动初标；图片数=8；小标题数=12。分类字段需人工复核。",
+    "source_file": "329_蚂蚁灵光APP火了！30秒造小红书卡片生成器应用！国产AI原地封神.md",
+    "image_count": 8,
+    "heading_count": 12
+  },
+  {
+    "title": "AI一键生成Boss直聘自动打招呼插件，精准出击坐等HR回复和offer",
+    "date": "2025-11-16",
+    "author": "阿星AI工作室",
+    "column": null,
+    "article_type": "资讯/工具盘点",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "效率/工作流",
+      "工具/产品"
+    ],
+    "hook_type": "场景/时机式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 7607,
+    "notable": "自动初标；图片数=15；小标题数=6。分类字段需人工复核。",
+    "source_file": "331_AI一键生成Boss直聘自动打招呼插件，精准出击坐等HR回复和offer.md",
+    "image_count": 15,
+    "heading_count": 6
+  },
+  {
+    "title": "一拍即存！小红书爆款一键提取到飞书多维表格含快捷指令",
+    "date": "2025-11-13",
+    "author": "阿星",
+    "column": null,
+    "article_type": "资讯/工具盘点",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容"
+    ],
+    "hook_type": "观点/结果式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料"
+    ],
+    "word_count": 4830,
+    "notable": "自动初标；图片数=22；小标题数=0。分类字段需人工复核。",
+    "source_file": "332_一拍即存！小红书爆款一键提取到飞书多维表格含快捷指令.md",
+    "image_count": 22,
+    "heading_count": 0
+  },
+  {
+    "title": "一句指令实现飞书机器人自动发消息丨手把手教你3分钟cursor开发MCP！",
+    "date": "2025-11-11",
+    "author": "阿星",
+    "column": null,
+    "article_type": "工具实测/开发记录",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "工具/产品"
+    ],
+    "hook_type": "场景/时机式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 9300,
+    "notable": "自动初标；图片数=18；小标题数=4。分类字段需人工复核。",
+    "source_file": "333_一句指令实现飞书机器人自动发消息丨手把手教你3分钟cursor开发MCP！.md",
+    "image_count": 18,
+    "heading_count": 4
+  },
+  {
+    "title": "手机背面敲两下，直接召唤豆包截屏答疑！deepseek也适用！",
+    "date": "2025-11-06",
+    "author": "阿星AI工作室",
+    "column": null,
+    "article_type": "资讯/工具盘点",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "创业/商业"
+    ],
+    "hook_type": "观点/结果式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "官方/公开资料"
+    ],
+    "word_count": 2772,
+    "notable": "自动初标；图片数=14；小标题数=0。分类字段需人工复核。",
+    "source_file": "335_手机背面敲两下，直接召唤豆包截屏答疑！deepseek也适用！.md",
+    "image_count": 14,
+    "heading_count": 0
+  },
+  {
+    "title": "10分钟搞定出海域名！Vercel+Cloudflare完美低成本绑定丨小白AI出海教程",
+    "date": "2025-11-05",
+    "author": "阿星",
+    "column": null,
+    "article_type": "教程/指南",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容"
+    ],
+    "hook_type": "场景/时机式",
+    "structure_pattern": "过程/时间线",
+    "source_types": [
+      "官方/公开资料"
+    ],
+    "word_count": 5916,
+    "notable": "自动初标；图片数=22；小标题数=4。分类字段需人工复核。",
+    "source_file": "336_10分钟搞定出海域名！Vercel+Cloudflare完美低成本绑定丨小白AI出海教程.md",
+    "image_count": 22,
+    "heading_count": 4
+  },
+  {
+    "title": "实测Lovart：AI生图不好改？这个图层解锁功能，让我扔掉了PS！",
+    "date": "2025-11-03",
+    "author": "阿星",
+    "column": null,
+    "article_type": "工具实测/开发记录",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "效率/工作流",
+      "工具/产品"
+    ],
+    "hook_type": "问题式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 6011,
+    "notable": "自动初标；图片数=17；小标题数=3。分类字段需人工复核。",
+    "source_file": "337_实测Lovart：AI生图不好改？这个图层解锁功能，让我扔掉了PS！.md",
+    "image_count": 17,
+    "heading_count": 3
+  },
+  {
+    "title": "小红书同款3D百万运镜平替！他们用AE肝到崩，我们用这个一键直接出丨ScreenSage",
+    "date": "2025-10-30",
+    "author": "阿星AI工作室",
+    "column": null,
+    "article_type": "资讯/工具盘点",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "创业/商业",
+      "工具/产品"
+    ],
+    "hook_type": "场景/时机式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 3346,
+    "notable": "自动初标；图片数=9；小标题数=3。分类字段需人工复核。",
+    "source_file": "338_小红书同款3D百万运镜平替！他们用AE肝到崩，我们用这个一键直接出丨ScreenSage.md",
+    "image_count": 9,
+    "heading_count": 3
+  },
+  {
+    "title": "PDF/epub电子书转思维导图，AI帮你10分钟搞定全书精华",
+    "date": "2025-10-27",
+    "author": "阿星AI工作室",
+    "column": null,
+    "article_type": "资讯/工具盘点",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "工具/产品"
+    ],
+    "hook_type": "场景/时机式",
+    "structure_pattern": "观点展开/总分总",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 3675,
+    "notable": "自动初标；图片数=17；小标题数=0。分类字段需人工复核。",
+    "source_file": "339_PDF_epub电子书转思维导图，AI帮你10分钟搞定全书精华.md",
+    "image_count": 17,
+    "heading_count": 0
+  },
+  {
+    "title": "Vercel+Cloudflare搞定出海域名，10分钟完美绑定丨小白AI出海教程",
+    "date": "2025-10-20",
+    "author": "阿星",
+    "column": null,
+    "article_type": "教程/指南",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容"
+    ],
+    "hook_type": "场景/时机式",
+    "structure_pattern": "过程/时间线",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料"
+    ],
+    "word_count": 5662,
+    "notable": "自动初标；图片数=20；小标题数=4。分类字段需人工复核。",
+    "source_file": "343_Vercel+Cloudflare搞定出海域名，10分钟完美绑定丨小白AI出海教程.md",
+    "image_count": 20,
+    "heading_count": 4
+  },
+  {
+    "title": "AI赛道到现在还有啥高杠杆机会？",
+    "date": "2025-10-18",
+    "author": "阿星",
+    "column": null,
+    "article_type": "资讯/工具盘点",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "创业/商业",
+      "工具/产品"
+    ],
+    "hook_type": "问题式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 1419,
+    "notable": "自动初标；图片数=0；小标题数=0。分类字段需人工复核。",
+    "source_file": "344_AI赛道到现在还有啥高杠杆机会？.md",
+    "image_count": 0,
+    "heading_count": 0
+  },
+  {
+    "title": "实测谷歌Veo 3.1视频模型！附零门槛免费使用攻略和提示词",
+    "date": "2025-10-16",
+    "author": "阿星",
+    "column": null,
+    "article_type": "工具实测/开发记录",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "工具/产品"
+    ],
+    "hook_type": "数字/结果式",
+    "structure_pattern": "过程/时间线",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料"
+    ],
+    "word_count": 2531,
+    "notable": "自动初标；图片数=6；小标题数=7。分类字段需人工复核。",
+    "source_file": "346_实测谷歌Veo 3.md",
+    "image_count": 6,
+    "heading_count": 7
+  },
+  {
+    "title": "一键运行Vibe Prompts工作流，打包AI产品经理+UI设计师",
+    "date": "2025-10-14",
+    "author": "阿星",
+    "column": null,
+    "article_type": "资讯/工具盘点",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "效率/工作流",
+      "工具/产品"
+    ],
+    "hook_type": "观点/结果式",
+    "structure_pattern": "比较评测",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 4729,
+    "notable": "自动初标；图片数=16；小标题数=7。分类字段需人工复核。",
+    "source_file": "347_一键运行Vibe Prompts工作流，打包AI产品经理+UI设计师.md",
+    "image_count": 16,
+    "heading_count": 7
+  },
+  {
+    "title": "AI出海避坑指南：流量怎么来？钱怎么赚？",
+    "date": "2025-10-13",
+    "author": "阿星",
+    "column": null,
+    "article_type": "教程/指南",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "创业/商业",
+      "工具/产品"
+    ],
+    "hook_type": "问题式",
+    "structure_pattern": "比较评测",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 1222,
+    "notable": "自动初标；图片数=1；小标题数=2。分类字段需人工复核。",
+    "source_file": "348_AI出海避坑指南：流量怎么来？钱怎么赚？.md",
+    "image_count": 1,
+    "heading_count": 2
+  },
+  {
+    "title": "小白快速出海上站指南：Vercel + Supabase先上个站再说",
+    "date": "2025-10-12",
+    "author": "阿星",
+    "column": null,
+    "article_type": "教程/指南",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "工具/产品"
+    ],
+    "hook_type": "观点/结果式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 6600,
+    "notable": "自动初标；图片数=18；小标题数=7。分类字段需人工复核。",
+    "source_file": "349_小白快速出海上站指南：Vercel + Supabase先上个站再说.md",
+    "image_count": 18,
+    "heading_count": 7
+  },
+  {
+    "title": "1分钟搞定高级感PPT演示！Obsidian+Excalidraw神级玩法，手残党亲测有效",
+    "date": "2025-10-07",
+    "author": "阿星",
+    "column": null,
+    "article_type": "资讯/工具盘点",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "效率/工作流",
+      "工具/产品"
+    ],
+    "hook_type": "数字/结果式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "官方/公开资料"
+    ],
+    "word_count": 1543,
+    "notable": "自动初标；图片数=6；小标题数=2。分类字段需人工复核。",
+    "source_file": "351_1分钟搞定高级感PPT演示！Obsidian+Excalidraw神级玩法，手残党亲测有效.md",
+    "image_count": 6,
+    "heading_count": 2
+  },
+  {
+    "title": "当独立开发者会做内容，才是数字时代的「超级杠杆」",
+    "date": "2025-10-03",
+    "author": "阿星",
+    "column": null,
+    "article_type": "工具实测/开发记录",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "工具/产品"
+    ],
+    "hook_type": "观点/结果式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 2068,
+    "notable": "自动初标；图片数=0；小标题数=5。分类字段需人工复核。",
+    "source_file": "353_当独立开发者会做内容，才是数字时代的「超级杠杆」.md",
+    "image_count": 0,
+    "heading_count": 5
+  },
+  {
+    "title": "手把手教你Stripe Atlas注册美国公司，搞定AI出海支付第一步",
+    "date": "2025-10-02",
+    "author": "阿星",
+    "column": null,
+    "article_type": "资讯/工具盘点",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容"
+    ],
+    "hook_type": "场景/时机式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "官方/公开资料"
+    ],
+    "word_count": 2682,
+    "notable": "自动初标；图片数=9；小标题数=3。分类字段需人工复核。",
+    "source_file": "354_手把手教你Stripe Atlas注册美国公司，搞定AI出海支付第一步.md",
+    "image_count": 9,
+    "heading_count": 3
+  },
+  {
+    "title": "免费开源！小红书卡片生成神器Obsidian插件，一键做出高级感笔记！​",
+    "date": "2025-09-29",
+    "author": "阿星",
+    "column": null,
+    "article_type": "工具实测/开发记录",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "效率/工作流",
+      "工具/产品"
+    ],
+    "hook_type": "场景/时机式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料"
+    ],
+    "word_count": 7814,
+    "notable": "自动初标；图片数=15；小标题数=9。分类字段需人工复核。",
+    "source_file": "358_免费开源！小红书卡片生成神器Obsidian插件，一键做出高级感笔记！​.md",
+    "image_count": 15,
+    "heading_count": 9
+  },
+  {
+    "title": "剪映AI真的绝了！3分钟复刻爆款口播，搞定电商带货短视频！",
+    "date": "2025-09-26",
+    "author": "阿星AI工作室",
+    "column": null,
+    "article_type": "资讯/工具盘点",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "效率/工作流",
+      "工具/产品"
+    ],
+    "hook_type": "场景/时机式",
+    "structure_pattern": "观点展开/总分总",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料"
+    ],
+    "word_count": 3077,
+    "notable": "自动初标；图片数=11；小标题数=0。分类字段需人工复核。",
+    "source_file": "359_剪映AI真的绝了！3分钟复刻爆款口播，搞定电商带货短视频！.md",
+    "image_count": 11,
+    "heading_count": 0
+  },
+  {
+    "title": "告别重复劳动！用AI一键为全员生成考勤表格丨excel提效",
+    "date": "2025-09-24",
+    "author": "阿星AI工作室",
+    "column": null,
+    "article_type": "资讯/工具盘点",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "效率/工作流",
+      "工具/产品"
+    ],
+    "hook_type": "观点/结果式",
+    "structure_pattern": "过程/时间线",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 2223,
+    "notable": "自动初标；图片数=10；小标题数=0。分类字段需人工复核。",
+    "source_file": "360_告别重复劳动！用AI一键为全员生成考勤表格丨excel提效.md",
+    "image_count": 10,
+    "heading_count": 0
+  },
+  {
+    "title": "随笔丨唯有超越范式",
+    "date": "2025-09-24",
+    "author": "阿星AI工作室",
+    "column": null,
+    "article_type": "观点/观察",
+    "topic_tags": [
+      "AI/模型",
+      "自媒体/内容",
+      "创业/商业"
+    ],
+    "hook_type": "场景/时机式",
+    "structure_pattern": "过程/时间线",
+    "source_types": [
+      "公开信息/作者观察"
+    ],
+    "word_count": 1745,
+    "notable": "自动初标；图片数=0；小标题数=7。分类字段需人工复核。",
+    "source_file": "361_随笔丨唯有超越范式.md",
+    "image_count": 0,
+    "heading_count": 7
+  },
+  {
+    "title": "ClaudeCode中的效率神器SubAgents怎么用？",
+    "date": "2025-09-21",
+    "author": "阿星AI工作室",
+    "column": null,
+    "article_type": "教程/指南",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "效率/工作流",
+      "工具/产品"
+    ],
+    "hook_type": "问题式",
+    "structure_pattern": "过程/时间线",
+    "source_types": [
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 2587,
+    "notable": "自动初标；图片数=11；小标题数=0。分类字段需人工复核。",
+    "source_file": "362_ClaudeCode中的效率神器SubAgents怎么用？.md",
+    "image_count": 11,
+    "heading_count": 0
+  },
+  {
+    "title": "如何向AI借脑使用高级表达？",
+    "date": "2025-09-19",
+    "author": "阿星",
+    "column": null,
+    "article_type": "教程/指南",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "创业/商业",
+      "工具/产品"
+    ],
+    "hook_type": "问题式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 3735,
+    "notable": "自动初标；图片数=4；小标题数=0。分类字段需人工复核。",
+    "source_file": "363_如何向AI借脑使用高级表达？.md",
+    "image_count": 4,
+    "heading_count": 0
+  },
+  {
+    "title": "技术小白福音！给老旧命令行程序加个GUI界面，从此点点鼠标就能用！",
+    "date": "2025-09-17",
+    "author": "阿星",
+    "column": null,
+    "article_type": "资讯/工具盘点",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "工具/产品"
+    ],
+    "hook_type": "场景/时机式",
+    "structure_pattern": "过程/时间线",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料"
+    ],
+    "word_count": 2008,
+    "notable": "自动初标；图片数=7；小标题数=1。分类字段需人工复核。",
+    "source_file": "365_技术小白福音！给老旧命令行程序加个GUI界面，从此点点鼠标就能用！.md",
+    "image_count": 7,
+    "heading_count": 1
+  },
+  {
+    "title": "实测豆包P图4.0！一句话做3D手办视频、全套设计…我把修图软件都封印了！",
+    "date": "2025-09-08",
+    "author": "阿星AI工作室",
+    "column": null,
+    "article_type": "工具实测/开发记录",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "工具/产品"
+    ],
+    "hook_type": "数字/结果式",
+    "structure_pattern": "分节盘点/总分",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料"
+    ],
+    "word_count": 7195,
+    "notable": "自动初标；图片数=35；小标题数=7。分类字段需人工复核。",
+    "source_file": "367_实测豆包P图4.md",
+    "image_count": 35,
+    "heading_count": 7
+  },
+  {
+    "title": "Nano Banana官方推荐的6个文生图提示词技巧丨必备收藏",
+    "date": "2025-09-06",
+    "author": "阿星",
+    "column": null,
+    "article_type": "资讯/工具盘点",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容"
+    ],
+    "hook_type": "数字/结果式",
+    "structure_pattern": "比较评测",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 7820,
+    "notable": "自动初标；图片数=7；小标题数=0。分类字段需人工复核。",
+    "source_file": "368_Nano Banana官方推荐的6个文生图提示词技巧丨必备收藏.md",
+    "image_count": 7,
+    "heading_count": 0
+  },
+  {
+    "title": "香蕉P图已经 Out 了！纳米 AI “P 视频” 才是王炸，视频生成到剪辑一站式搞定，丝滑出片！",
+    "date": "2025-09-05",
+    "author": "产品推荐",
+    "column": null,
+    "article_type": "资讯/工具盘点",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "工具/产品"
+    ],
+    "hook_type": "观点/结果式",
+    "structure_pattern": "观点展开/总分总",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 1730,
+    "notable": "自动初标；图片数=5；小标题数=0。分类字段需人工复核。",
+    "source_file": "369_香蕉P图已经 Out 了！纳米 AI “P 视频” 才是王炸，视频生成到剪辑一站式搞定，丝滑出片！.md",
+    "image_count": 5,
+    "heading_count": 0
+  },
+  {
+    "title": "AI提示词增强丨用EARS语法进行产品原子化拆解",
+    "date": "2025-09-04",
+    "author": "阿星AI工作室",
+    "column": null,
+    "article_type": "资讯/工具盘点",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "效率/工作流",
+      "工具/产品"
+    ],
+    "hook_type": "场景/时机式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 2775,
+    "notable": "自动初标；图片数=3；小标题数=8。分类字段需人工复核。",
+    "source_file": "370_AI提示词增强丨用EARS语法进行产品原子化拆解.md",
+    "image_count": 3,
+    "heading_count": 8
+  },
+  {
+    "title": "Claude Code干活终于会「出声」了！再也不用盯屏幕等完成",
+    "date": "2025-09-03",
+    "author": "阿星AI工作室",
+    "column": null,
+    "article_type": "资讯/工具盘点",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "工具/产品"
+    ],
+    "hook_type": "观点/结果式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 3307,
+    "notable": "自动初标；图片数=4；小标题数=2。分类字段需人工复核。",
+    "source_file": "371_Claude Code干活终于会「出声」了！再也不用盯屏幕等完成.md",
+    "image_count": 4,
+    "heading_count": 2
+  },
+  {
+    "title": "玩转nano-banana：如何自己开发ChatBot一键生成3D模型",
+    "date": "2025-08-29",
+    "author": "阿星AI工作室",
+    "column": null,
+    "article_type": "教程/指南",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "工具/产品"
+    ],
+    "hook_type": "场景/时机式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 4663,
+    "notable": "自动初标；图片数=18；小标题数=7。分类字段需人工复核。",
+    "source_file": "372_玩转nano-banana：如何自己开发ChatBot一键生成3D模型.md",
+    "image_count": 18,
+    "heading_count": 7
+  },
+  {
+    "title": "一看就是AI做的网页？ClaudeCode+5句提示词5分钟告别「蓝紫色」AI味儿",
+    "date": "2025-08-26",
+    "author": "阿星AI工作室",
+    "column": null,
+    "article_type": "资讯/工具盘点",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "效率/工作流",
+      "工具/产品"
+    ],
+    "hook_type": "问题式",
+    "structure_pattern": "过程/时间线",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料"
+    ],
+    "word_count": 2955,
+    "notable": "自动初标；图片数=10；小标题数=8。分类字段需人工复核。",
+    "source_file": "373_一看就是AI做的网页？ClaudeCode+5句提示词5分钟告别「蓝紫色」AI味儿.md",
+    "image_count": 10,
+    "heading_count": 8
+  },
+  {
+    "title": "DeepSeekV3.1+ClaudeCode丨小白5分钟写出高颜值封面生成器",
+    "date": "2025-08-21",
+    "author": "阿星AI工作室",
+    "column": null,
+    "article_type": "资讯/工具盘点",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "工具/产品"
+    ],
+    "hook_type": "数字/结果式",
+    "structure_pattern": "过程/时间线",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 4375,
+    "notable": "自动初标；图片数=15；小标题数=0。分类字段需人工复核。",
+    "source_file": "375_DeepSeekV3.md",
+    "image_count": 15,
+    "heading_count": 0
+  },
+  {
+    "title": "一个普通文科生的AI创业之路丨2023-2025",
+    "date": "2025-08-09",
+    "author": "阿星AI工作室",
+    "column": null,
+    "article_type": "复盘/经验",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "效率/工作流",
+      "创业/商业",
+      "工具/产品"
+    ],
+    "hook_type": "场景/时机式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 13269,
+    "notable": "自动初标；图片数=34；小标题数=24。分类字段需人工复核。",
+    "source_file": "376_一个普通文科生的AI创业之路丨2023-2025.md",
+    "image_count": 34,
+    "heading_count": 24
+  },
+  {
+    "title": "普通人如何利用AI赛道搭建“前店后厂”？",
+    "date": "2025-08-08",
+    "author": "阿星",
+    "column": null,
+    "article_type": "教程/指南",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "效率/工作流",
+      "创业/商业",
+      "工具/产品"
+    ],
+    "hook_type": "问题式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 4233,
+    "notable": "自动初标；图片数=1；小标题数=13。分类字段需人工复核。",
+    "source_file": "377_普通人如何利用AI赛道搭建“前店后厂”？.md",
+    "image_count": 1,
+    "heading_count": 13
+  },
+  {
+    "title": "小红书文案采集插件，直连飞书多维表格丨附手把手教程",
+    "date": "2025-08-05",
+    "author": "阿星",
+    "column": null,
+    "article_type": "教程/指南",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "效率/工作流"
+    ],
+    "hook_type": "观点/结果式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 13501,
+    "notable": "自动初标；图片数=39；小标题数=15。分类字段需人工复核。",
+    "source_file": "378_小红书文案采集插件，直连飞书多维表格丨附手把手教程.md",
+    "image_count": 39,
+    "heading_count": 15
+  },
+  {
+    "title": "扣子可以发布到小米搞钱了！手把手教程来了丨coze开发者瓜分亿级流量池指南",
+    "date": "2025-08-01",
+    "author": "阿星",
+    "column": null,
+    "article_type": "教程/指南",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "效率/工作流"
+    ],
+    "hook_type": "场景/时机式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 2471,
+    "notable": "自动初标；图片数=10；小标题数=3。分类字段需人工复核。",
+    "source_file": "381_扣子可以发布到小米搞钱了！手把手教程来了丨coze开发者瓜分亿级流量池指南.md",
+    "image_count": 10,
+    "heading_count": 3
+  },
+  {
+    "title": "5000字谈普通人如何用AI扩大影响力",
+    "date": "2025-07-29",
+    "author": "阿星AI工作室",
+    "column": null,
+    "article_type": "教程/指南",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "效率/工作流",
+      "创业/商业",
+      "工具/产品"
+    ],
+    "hook_type": "场景/时机式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 5429,
+    "notable": "自动初标；图片数=1；小标题数=13。分类字段需人工复核。",
+    "source_file": "383_5000字谈普通人如何用AI扩大影响力.md",
+    "image_count": 1,
+    "heading_count": 13
+  },
+  {
+    "title": "扣子开源本地部署教程 丨Coze智能体小白喂饭级指南",
+    "date": "2025-07-26",
+    "author": "阿星AI工作室",
+    "column": null,
+    "article_type": "教程/指南",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "工具/产品"
+    ],
+    "hook_type": "观点/结果式",
+    "structure_pattern": "分节盘点/总分",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 3343,
+    "notable": "自动初标；图片数=13；小标题数=7。分类字段需人工复核。",
+    "source_file": "384_扣子开源本地部署教程 丨Coze智能体小白喂饭级指南.md",
+    "image_count": 13,
+    "heading_count": 7
+  },
+  {
+    "title": "5000字谈普通人如何用AI利益最大化",
+    "date": "2025-07-25",
+    "author": "阿星AI工作室",
+    "column": null,
+    "article_type": "教程/指南",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "效率/工作流",
+      "创业/商业",
+      "工具/产品"
+    ],
+    "hook_type": "数字/结果式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 6170,
+    "notable": "自动初标；图片数=1；小标题数=7。分类字段需人工复核。",
+    "source_file": "385_5000字谈普通人如何用AI利益最大化.md",
+    "image_count": 1,
+    "heading_count": 7
+  },
+  {
+    "title": "天工AI重磅升级！Mureka V7帮你3步生成爆款歌曲，TTS配音轻松搞定",
+    "date": "2025-07-23",
+    "author": "阿星",
+    "column": null,
+    "article_type": "资讯/工具盘点",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "工具/产品"
+    ],
+    "hook_type": "数字/结果式",
+    "structure_pattern": "比较评测",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 3846,
+    "notable": "自动初标；图片数=12；小标题数=0。分类字段需人工复核。",
+    "source_file": "386_天工AI重磅升级！Mureka V7帮你3步生成爆款歌曲，TTS配音轻松搞定.md",
+    "image_count": 12,
+    "heading_count": 0
+  },
+  {
+    "title": "亚马逊AI编程软件Kiro：产品经理赶紧抱紧饭碗！",
+    "date": "2025-07-18",
+    "author": "阿星",
+    "column": null,
+    "article_type": "资讯/工具盘点",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "工具/产品"
+    ],
+    "hook_type": "场景/时机式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 2931,
+    "notable": "自动初标；图片数=12；小标题数=15。分类字段需人工复核。",
+    "source_file": "388_亚马逊AI编程软件Kiro：产品经理赶紧抱紧饭碗！.md",
+    "image_count": 12,
+    "heading_count": 15
+  },
+  {
+    "title": "AI产品经理必懂的3个大模型微调指标",
+    "date": "2025-07-14",
+    "author": "阿星AI工作室",
+    "column": null,
+    "article_type": "资讯/工具盘点",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "工具/产品"
+    ],
+    "hook_type": "数字/结果式",
+    "structure_pattern": "过程/时间线",
+    "source_types": [
+      "官方/公开资料"
+    ],
+    "word_count": 2094,
+    "notable": "自动初标；图片数=4；小标题数=6。分类字段需人工复核。",
+    "source_file": "389_AI产品经理必懂的3个大模型微调指标.md",
+    "image_count": 4,
+    "heading_count": 6
+  },
+  {
+    "title": "kimi k2实测：5分钟造3D游戏+个人网站，真·国产Claude级编程体验，含Cline教程",
+    "date": "2025-07-13",
+    "author": "阿星AI工作室",
+    "column": null,
+    "article_type": "教程/指南",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "工具/产品"
+    ],
+    "hook_type": "数字/结果式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 8576,
+    "notable": "自动初标；图片数=24；小标题数=11。分类字段需人工复核。",
+    "source_file": "390_kimi k2实测：5分钟造3D游戏+个人网站，真·国产Claude级编程体验，含Cline教程.md",
+    "image_count": 24,
+    "heading_count": 11
+  },
+  {
+    "title": "大模型微调的数据成本到底有多吓人？丨实战笔记",
+    "date": "2025-07-09",
+    "author": "阿星AI工作室",
+    "column": null,
+    "article_type": "资讯/工具盘点",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "创业/商业",
+      "工具/产品"
+    ],
+    "hook_type": "问题式",
+    "structure_pattern": "比较评测",
+    "source_types": [
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 4700,
+    "notable": "自动初标；图片数=6；小标题数=3。分类字段需人工复核。",
+    "source_file": "393_大模型微调的数据成本到底有多吓人？丨实战笔记.md",
+    "image_count": 6,
+    "heading_count": 3
+  },
+  {
+    "title": "啥时候上RAG？啥时候上微调？丨实战笔记",
+    "date": "2025-07-02",
+    "author": "阿星AI工作室",
+    "column": null,
+    "article_type": "资讯/工具盘点",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "效率/工作流",
+      "工具/产品"
+    ],
+    "hook_type": "问题式",
+    "structure_pattern": "过程/时间线",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 2257,
+    "notable": "自动初标；图片数=2；小标题数=4。分类字段需人工复核。",
+    "source_file": "395_啥时候上RAG？啥时候上微调？丨实战笔记.md",
+    "image_count": 2,
+    "heading_count": 4
+  },
+  {
+    "title": "含100个邀请码丨实测Fellou2.2.0！一键生成AI日报+自动发小红书+数据可视化",
+    "date": "2025-06-23",
+    "author": "阿星AI工作室",
+    "column": null,
+    "article_type": "工具实测/开发记录",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "效率/工作流",
+      "工具/产品"
+    ],
+    "hook_type": "场景/时机式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 7468,
+    "notable": "自动初标；图片数=18；小标题数=9。分类字段需人工复核。",
+    "source_file": "398_含100个邀请码丨实测Fellou2.2.md",
+    "image_count": 18,
+    "heading_count": 9
+  },
+  {
+    "title": "零基础也能体验模型微调！魔塔+LLaMa Factory手把手教程",
+    "date": "2025-06-22",
+    "author": "阿星AI工作室",
+    "column": null,
+    "article_type": "教程/指南",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "工具/产品"
+    ],
+    "hook_type": "场景/时机式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料"
+    ],
+    "word_count": 7183,
+    "notable": "自动初标；图片数=24；小标题数=10。分类字段需人工复核。",
+    "source_file": "399_零基础也能体验模型微调！魔塔+LLaMa Factory手把手教程.md",
+    "image_count": 24,
+    "heading_count": 10
+  },
+  {
+    "title": "n8n教程：5分钟部署+自动生AI日报并写入飞书多维表格",
+    "date": "2025-06-19",
+    "author": "阿星AI工作室",
+    "column": null,
+    "article_type": "教程/指南",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "效率/工作流"
+    ],
+    "hook_type": "场景/时机式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 10324,
+    "notable": "自动初标；图片数=28；小标题数=14。分类字段需人工复核。",
+    "source_file": "400_n8n教程：5分钟部署+自动生AI日报并写入飞书多维表格.md",
+    "image_count": 28,
+    "heading_count": 14
+  },
+  {
+    "title": "一键榨干视频干货！这个开源神器让90%知识博主慌了",
+    "date": "2025-06-14",
+    "author": "阿星AI工作室",
+    "column": null,
+    "article_type": "工具实测/开发记录",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "工具/产品"
+    ],
+    "hook_type": "场景/时机式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 9464,
+    "notable": "自动初标；图片数=22；小标题数=6。分类字段需人工复核。",
+    "source_file": "401_一键榨干视频干货！这个开源神器让90%知识博主慌了.md",
+    "image_count": 22,
+    "heading_count": 6
+  },
+  {
+    "title": "5个case实测Fellou 2.0！做视频/网页/游戏/爬数据丝滑搞定！",
+    "date": "2025-06-03",
+    "author": "阿星AI工作室",
+    "column": null,
+    "article_type": "工具实测/开发记录",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "效率/工作流",
+      "工具/产品"
+    ],
+    "hook_type": "数字/结果式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料"
+    ],
+    "word_count": 5995,
+    "notable": "自动初标；图片数=8；小标题数=5。分类字段需人工复核。",
+    "source_file": "402_5个case实测Fellou 2.md",
+    "image_count": 8,
+    "heading_count": 5
+  },
+  {
+    "title": "零代码抓取网页！产品经理3分钟学会MCP神器（附保姆教程）",
+    "date": "2025-06-01",
+    "author": "阿星AI工作室",
+    "column": null,
+    "article_type": "教程/指南",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "工具/产品"
+    ],
+    "hook_type": "场景/时机式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 6641,
+    "notable": "自动初标；图片数=11；小标题数=3。分类字段需人工复核。",
+    "source_file": "403_零代码抓取网页！产品经理3分钟学会MCP神器（附保姆教程）.md",
+    "image_count": 11,
+    "heading_count": 3
+  },
+  {
+    "title": "国产大模型deepseek-R1 0528重大更新！接入mcp，写3D小游戏只要5分钟！",
+    "date": "2025-05-30",
+    "author": "阿星AI工作室",
+    "column": null,
+    "article_type": "资讯/工具盘点",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "工具/产品"
+    ],
+    "hook_type": "数字/结果式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 6871,
+    "notable": "自动初标；图片数=11；小标题数=6。分类字段需人工复核。",
+    "source_file": "404_国产大模型deepseek-R1 0528重大更新！接入mcp，写3D小游戏只要5分钟！.md",
+    "image_count": 11,
+    "heading_count": 6
+  },
+  {
+    "title": "工程级提示词攻防，注意这5点",
+    "date": "2025-05-29",
+    "author": "阿星AI工作室",
+    "column": null,
+    "article_type": "资讯/工具盘点",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "效率/工作流",
+      "工具/产品"
+    ],
+    "hook_type": "场景/时机式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 5237,
+    "notable": "自动初标；图片数=2；小标题数=9。分类字段需人工复核。",
+    "source_file": "405_工程级提示词攻防，注意这5点.md",
+    "image_count": 2,
+    "heading_count": 9
+  },
+  {
+    "title": "不会代码？1小时用AI克隆高颜值知识卡片网站！附保姆级部署教程",
+    "date": "2025-05-27",
+    "author": "阿星AI工作室",
+    "column": null,
+    "article_type": "教程/指南",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "创业/商业",
+      "工具/产品"
+    ],
+    "hook_type": "问题式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 7517,
+    "notable": "自动初标；图片数=16；小标题数=2。分类字段需人工复核。",
+    "source_file": "406_不会代码？1小时用AI克隆高颜值知识卡片网站！附保姆级部署教程.md",
+    "image_count": 16,
+    "heading_count": 2
+  },
+  {
+    "title": "北京 Community Day 超强讲师天团来了，倒计时！",
+    "date": "2025-05-25",
+    "author": "阿星",
+    "column": null,
+    "article_type": "资讯/工具盘点",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "效率/工作流",
+      "创业/商业",
+      "工具/产品"
+    ],
+    "hook_type": "观点/结果式",
+    "structure_pattern": "观点展开/总分总",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 7330,
+    "notable": "自动初标；图片数=3；小标题数=0。分类字段需人工复核。",
+    "source_file": "408_北京 Community Day 超强讲师天团来了，倒计时！.md",
+    "image_count": 3,
+    "heading_count": 0
+  },
+  {
+    "title": "零基础也能用AI开发苹果APP，从注册到上架全流程拆解",
+    "date": "2025-05-20",
+    "author": "阿星AI工作室",
+    "column": null,
+    "article_type": "教程/指南",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "工具/产品"
+    ],
+    "hook_type": "场景/时机式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 13285,
+    "notable": "自动初标；图片数=40；小标题数=20。分类字段需人工复核。",
+    "source_file": "409_零基础也能用AI开发苹果APP，从注册到上架全流程拆解.md",
+    "image_count": 40,
+    "heading_count": 20
+  },
+  {
+    "title": "开发者集结！亚马逊云开发者掼蛋/生成式AI挑战赛！赢取限定周边大礼包！",
+    "date": "2025-05-20",
+    "author": "阿星",
+    "column": null,
+    "article_type": "工具实测/开发记录",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "工具/产品"
+    ],
+    "hook_type": "观点/结果式",
+    "structure_pattern": "比较评测",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料"
+    ],
+    "word_count": 3844,
+    "notable": "自动初标；图片数=11；小标题数=0。分类字段需人工复核。",
+    "source_file": "410_开发者集结！亚马逊云开发者掼蛋_生成式AI挑战赛！赢取限定周边大礼包！.md",
+    "image_count": 11,
+    "heading_count": 0
+  },
+  {
+    "title": "北京开发者集结！亚马逊云开发者掼蛋/生成式AI挑战赛！赢取限定周边大礼包！",
+    "date": "2025-05-15",
+    "author": "阿星",
+    "column": null,
+    "article_type": "工具实测/开发记录",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "工具/产品"
+    ],
+    "hook_type": "观点/结果式",
+    "structure_pattern": "比较评测",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料"
+    ],
+    "word_count": 3784,
+    "notable": "自动初标；图片数=11；小标题数=0。分类字段需人工复核。",
+    "source_file": "411_北京开发者集结！亚马逊云开发者掼蛋_生成式AI挑战赛！赢取限定周边大礼包！.md",
+    "image_count": 11,
+    "heading_count": 0
+  },
+  {
+    "title": "滑跪级好用！2025年最火AI自媒体工具，第2个让我的播放量翻了10倍！",
+    "date": "2025-05-15",
+    "author": "阿星AI工作室",
+    "column": null,
+    "article_type": "资讯/工具盘点",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "效率/工作流",
+      "工具/产品"
+    ],
+    "hook_type": "数字/结果式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 12099,
+    "notable": "自动初标；图片数=31；小标题数=22。分类字段需人工复核。",
+    "source_file": "412_滑跪级好用！2025年最火AI自媒体工具，第2个让我的播放量翻了10倍！.md",
+    "image_count": 31,
+    "heading_count": 22
+  },
+  {
+    "title": "超酷！苹果最新开源摄像头会看的AI，fastvlm视觉模型真机实测",
+    "date": "2025-05-13",
+    "author": "阿星AI工作室",
+    "column": null,
+    "article_type": "工具实测/开发记录",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "工具/产品"
+    ],
+    "hook_type": "观点/结果式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 8608,
+    "notable": "自动初标；图片数=19；小标题数=9。分类字段需人工复核。",
+    "source_file": "413_超酷！苹果最新开源摄像头会看的AI，fastvlm视觉模型真机实测.md",
+    "image_count": 19,
+    "heading_count": 9
+  },
+  {
+    "title": "手把手教你用AI开发小红书关键词挖掘插件丨Curosr+Xmind",
+    "date": "2025-05-08",
+    "author": "阿星AI工作室",
+    "column": null,
+    "article_type": "工具实测/开发记录",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "效率/工作流",
+      "创业/商业",
+      "工具/产品"
+    ],
+    "hook_type": "场景/时机式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 7914,
+    "notable": "自动初标；图片数=17；小标题数=5。分类字段需人工复核。",
+    "source_file": "414_手把手教你用AI开发小红书关键词挖掘插件丨Curosr+Xmind.md",
+    "image_count": 17,
+    "heading_count": 5
+  },
+  {
+    "title": "3分钟开发MCP！Cursor一句指令实现飞书机器人自动发消息丨手把手教程提示词",
+    "date": "2025-05-04",
+    "author": "阿星AI工作室",
+    "column": null,
+    "article_type": "教程/指南",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "工具/产品"
+    ],
+    "hook_type": "场景/时机式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 9111,
+    "notable": "自动初标；图片数=20；小标题数=4。分类字段需人工复核。",
+    "source_file": "417_3分钟开发MCP！Cursor一句指令实现飞书机器人自动发消息丨手把手教程提示词.md",
+    "image_count": 20,
+    "heading_count": 4
+  },
+  {
+    "title": "我让AI接管了浏览器！Browser Tools MCP教程：自动Debug+截屏+SEO分析",
+    "date": "2025-05-02",
+    "author": "阿星AI工作室",
+    "column": null,
+    "article_type": "教程/指南",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "效率/工作流"
+    ],
+    "hook_type": "场景/时机式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 9845,
+    "notable": "自动初标；图片数=21；小标题数=8。分类字段需人工复核。",
+    "source_file": "418_我让AI接管了浏览器！Browser Tools MCP教程：自动Debug+截屏+SEO分析.md",
+    "image_count": 21,
+    "heading_count": 8
+  },
+  {
+    "title": "7天涨粉破万！AI治愈系墙绘视频全拆解｜附提示词+中间商躺赚攻略",
+    "date": "2025-05-01",
+    "author": "阿星AI工作室",
+    "column": null,
+    "article_type": "资讯/工具盘点",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "工具/产品"
+    ],
+    "hook_type": "场景/时机式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料"
+    ],
+    "word_count": 6262,
+    "notable": "自动初标；图片数=12；小标题数=5。分类字段需人工复核。",
+    "source_file": "419_7天涨粉破万！AI治愈系墙绘视频全拆解｜附提示词+中间商躺赚攻略.md",
+    "image_count": 12,
+    "heading_count": 5
+  },
+  {
+    "title": "小白也能用AI开发「小红书自动归档多维表格」采集神器，躺平整理笔记真香",
+    "date": "2025-04-29",
+    "author": "阿星AI工作室",
+    "column": null,
+    "article_type": "工具实测/开发记录",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "效率/工作流"
+    ],
+    "hook_type": "观点/结果式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 12682,
+    "notable": "自动初标；图片数=39；小标题数=15。分类字段需人工复核。",
+    "source_file": "421_小白也能用AI开发「小红书自动归档多维表格」采集神器，躺平整理笔记真香.md",
+    "image_count": 39,
+    "heading_count": 15
+  },
+  {
+    "title": "手把手教你用AI自动发小红书｜魔搭MCP+cherrystudio",
+    "date": "2025-04-24",
+    "author": "阿星AI工作室",
+    "column": null,
+    "article_type": "资讯/工具盘点",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "效率/工作流",
+      "工具/产品"
+    ],
+    "hook_type": "场景/时机式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 8966,
+    "notable": "自动初标；图片数=23；小标题数=7。分类字段需人工复核。",
+    "source_file": "423_手把手教你用AI自动发小红书｜魔搭MCP+cherrystudio.md",
+    "image_count": 23,
+    "heading_count": 7
+  },
+  {
+    "title": "飞书文档秒变高颜值网站！扣子空间MCP杀疯了，小白3步生成商务风主页！",
+    "date": "2025-04-22",
+    "author": "阿星AI工作室",
+    "column": null,
+    "article_type": "资讯/工具盘点",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "效率/工作流",
+      "创业/商业",
+      "工具/产品"
+    ],
+    "hook_type": "数字/结果式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 8507,
+    "notable": "自动初标；图片数=17；小标题数=3。分类字段需人工复核。",
+    "source_file": "424_飞书文档秒变高颜值网站！扣子空间MCP杀疯了，小白3步生成商务风主页！.md",
+    "image_count": 17,
+    "heading_count": 3
+  },
+  {
+    "title": "扣子空间杀疯了！3分钟写出并上线小游戏「赛博木鱼」附邀请码",
+    "date": "2025-04-19",
+    "author": "阿星AI工作室",
+    "column": null,
+    "article_type": "资讯/工具盘点",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "创业/商业",
+      "工具/产品"
+    ],
+    "hook_type": "数字/结果式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 6482,
+    "notable": "自动初标；图片数=11；小标题数=0。分类字段需人工复核。",
+    "source_file": "425_扣子空间杀疯了！3分钟写出并上线小游戏「赛博木鱼」附邀请码.md",
+    "image_count": 11,
+    "heading_count": 0
+  },
+  {
+    "title": "扣子应用×吴彦祖！上传自拍测测你们的「赛博宝宝」长啥样？",
+    "date": "2025-04-12",
+    "author": "阿星AI工作室",
+    "column": null,
+    "article_type": "资讯/工具盘点",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "效率/工作流",
+      "工具/产品"
+    ],
+    "hook_type": "问题式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 12524,
+    "notable": "自动初标；图片数=39；小标题数=8。分类字段需人工复核。",
+    "source_file": "427_扣子应用×吴彦祖！上传自拍测测你们的「赛博宝宝」长啥样？.md",
+    "image_count": 39,
+    "heading_count": 8
+  },
+  {
+    "title": "我开发了史上最矫情MCP：偷偷记录\"我想你了\"",
+    "date": "2025-04-10",
+    "author": "阿星AI工作室",
+    "column": null,
+    "article_type": "工具实测/开发记录",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "效率/工作流",
+      "工具/产品"
+    ],
+    "hook_type": "第一人称行动式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 9688,
+    "notable": "自动初标；图片数=16；小标题数=10。分类字段需人工复核。",
+    "source_file": "428_我开发了史上最矫情MCP：偷偷记录_我想你了_.md",
+    "image_count": 16,
+    "heading_count": 10
+  },
+  {
+    "title": "把高德地图插进AI的USB接口！0代码配置MCP小白喂饭指南丨cherrystudio",
+    "date": "2025-04-09",
+    "author": "阿星AI工作室",
+    "column": null,
+    "article_type": "教程/指南",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "工具/产品"
+    ],
+    "hook_type": "数字/结果式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 6691,
+    "notable": "自动初标；图片数=12；小标题数=7。分类字段需人工复核。",
+    "source_file": "429_把高德地图插进AI的USB接口！0代码配置MCP小白喂饭指南丨cherrystudio.md",
+    "image_count": 12,
+    "heading_count": 7
+  },
+  {
+    "title": "手残党狂喜！不用PS！GPT4o搞定微信表情包上架，AI副业赚到第一桶金",
+    "date": "2025-04-01",
+    "author": "阿星AI工作室",
+    "column": null,
+    "article_type": "资讯/工具盘点",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "效率/工作流",
+      "工具/产品"
+    ],
+    "hook_type": "数字/结果式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料"
+    ],
+    "word_count": 8130,
+    "notable": "自动初标；图片数=21；小标题数=5。分类字段需人工复核。",
+    "source_file": "430_手残党狂喜！不用PS！GPT4o搞定微信表情包上架，AI副业赚到第一桶金.md",
+    "image_count": 21,
+    "heading_count": 5
+  },
+  {
+    "title": "AI圈炸锅！一夜估值翻5倍？让全网疯抢邀请码的manus要起飞了？",
+    "date": "2025-03-29",
+    "author": "阿星",
+    "column": null,
+    "article_type": "资讯/工具盘点",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "效率/工作流",
+      "创业/商业",
+      "工具/产品"
+    ],
+    "hook_type": "问题式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 5025,
+    "notable": "自动初标；图片数=6；小标题数=2。分类字段需人工复核。",
+    "source_file": "431_AI圈炸锅！一夜估值翻5倍？让全网疯抢邀请码的manus要起飞了？.md",
+    "image_count": 6,
+    "heading_count": 2
+  },
+  {
+    "title": "引爆你的知识力！腾讯ima「知识号」重磅上线新流量玩法！",
+    "date": "2025-03-27",
+    "author": "阿星",
+    "column": null,
+    "article_type": "资讯/工具盘点",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "创业/商业",
+      "工具/产品"
+    ],
+    "hook_type": "场景/时机式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料"
+    ],
+    "word_count": 4841,
+    "notable": "自动初标；图片数=6；小标题数=0。分类字段需人工复核。",
+    "source_file": "433_引爆你的知识力！腾讯ima「知识号」重磅上线新流量玩法！.md",
+    "image_count": 6,
+    "heading_count": 0
+  },
+  {
+    "title": "DeepSeek一键生成小红书封面，0324模型能力大爆发！丨附神级提示词",
+    "date": "2025-03-25",
+    "author": "阿星AI工作室",
+    "column": null,
+    "article_type": "资讯/工具盘点",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "效率/工作流",
+      "创业/商业",
+      "工具/产品"
+    ],
+    "hook_type": "场景/时机式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料"
+    ],
+    "word_count": 5515,
+    "notable": "自动初标；图片数=7；小标题数=6。分类字段需人工复核。",
+    "source_file": "434_DeepSeek一键生成小红书封面，0324模型能力大爆发！丨附神级提示词.md",
+    "image_count": 7,
+    "heading_count": 6
+  },
+  {
+    "title": "字节大佬真开源了！复刻Manus的AI生产力神器免费白嫖！打工人速存TARS Agent",
+    "date": "2025-03-21",
+    "author": "阿星AI工作室",
+    "column": null,
+    "article_type": "工具实测/开发记录",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "效率/工作流",
+      "创业/商业",
+      "工具/产品"
+    ],
+    "hook_type": "场景/时机式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 5964,
+    "notable": "自动初标；图片数=8；小标题数=6。分类字段需人工复核。",
+    "source_file": "436_字节大佬真开源了！复刻Manus的AI生产力神器免费白嫖！打工人速存TARS Agent.md",
+    "image_count": 8,
+    "heading_count": 6
+  },
+  {
+    "title": "3步deepseek回答一键转思维导图笔记！打工人学生党必备",
+    "date": "2025-03-18",
+    "author": "阿星AI工作室",
+    "column": null,
+    "article_type": "资讯/工具盘点",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "创业/商业",
+      "工具/产品"
+    ],
+    "hook_type": "数字/结果式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 4668,
+    "notable": "自动初标；图片数=7；小标题数=0。分类字段需人工复核。",
+    "source_file": "437_3步deepseek回答一键转思维导图笔记！打工人学生党必备.md",
+    "image_count": 7,
+    "heading_count": 0
+  },
+  {
+    "title": "扣子智能体变现！手把手教你0门槛接入Zion，小白也能收获第一桶金！",
+    "date": "2025-03-14",
+    "author": "阿星AI工作室",
+    "column": null,
+    "article_type": "资讯/工具盘点",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "效率/工作流",
+      "工具/产品"
+    ],
+    "hook_type": "场景/时机式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 7802,
+    "notable": "自动初标；图片数=22；小标题数=6。分类字段需人工复核。",
+    "source_file": "440_扣子智能体变现！手把手教你0门槛接入Zion，小白也能收获第一桶金！.md",
+    "image_count": 22,
+    "heading_count": 6
+  },
+  {
+    "title": "保姆级教程｜5分钟扣子搞定AI日报！打工人必备提效神器",
+    "date": "2025-03-12",
+    "author": "阿星AI工作室",
+    "column": null,
+    "article_type": "教程/指南",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "效率/工作流",
+      "工具/产品"
+    ],
+    "hook_type": "场景/时机式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 6417,
+    "notable": "自动初标；图片数=16；小标题数=4。分类字段需人工复核。",
+    "source_file": "441_保姆级教程｜5分钟扣子搞定AI日报！打工人必备提效神器.md",
+    "image_count": 16,
+    "heading_count": 4
+  },
+  {
+    "title": "DeepSeek-R2或将于下周一发布",
+    "date": "2025-03-11",
+    "author": "阿星",
+    "column": null,
+    "article_type": "工具实测/开发记录",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "效率/工作流",
+      "工具/产品"
+    ],
+    "hook_type": "数字/结果式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 3953,
+    "notable": "自动初标；图片数=3；小标题数=0。分类字段需人工复核。",
+    "source_file": "442_DeepSeek-R2或将于下周一发布.md",
+    "image_count": 3,
+    "heading_count": 0
+  },
+  {
+    "title": "后Manus时代生存指南：普通人的危机，还是最大机会？",
+    "date": "2025-03-08",
+    "author": "阿星AI工作室",
+    "column": null,
+    "article_type": "教程/指南",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "效率/工作流",
+      "创业/商业",
+      "工具/产品"
+    ],
+    "hook_type": "问题式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 6058,
+    "notable": "自动初标；图片数=4；小标题数=6。分类字段需人工复核。",
+    "source_file": "444_后Manus时代生存指南：普通人的危机，还是最大机会？.md",
+    "image_count": 4,
+    "heading_count": 6
+  },
+  {
+    "title": "闲鱼5万天价激活码背后：Manus会砸了打工人的饭碗吗？",
+    "date": "2025-03-06",
+    "author": "阿星AI工作室",
+    "column": null,
+    "article_type": "资讯/工具盘点",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "效率/工作流",
+      "创业/商业",
+      "工具/产品"
+    ],
+    "hook_type": "问题式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 5552,
+    "notable": "自动初标；图片数=8；小标题数=4。分类字段需人工复核。",
+    "source_file": "446_闲鱼5万天价激活码背后：Manus会砸了打工人的饭碗吗？.md",
+    "image_count": 8,
+    "heading_count": 4
+  },
+  {
+    "title": "即梦无水印视频下载通道流出｜手把手保姆级攻略（附插件福利）",
+    "date": "2025-02-22",
+    "author": "阿星AI工作室",
+    "column": null,
+    "article_type": "教程/指南",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "效率/工作流",
+      "创业/商业",
+      "工具/产品"
+    ],
+    "hook_type": "场景/时机式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料"
+    ],
+    "word_count": 4814,
+    "notable": "自动初标；图片数=7；小标题数=2。分类字段需人工复核。",
+    "source_file": "451_即梦无水印视频下载通道流出｜手把手保姆级攻略（附插件福利）.md",
+    "image_count": 7,
+    "heading_count": 2
+  },
+  {
+    "title": "112个DeepSeek-R1指令模板直接抄！职场效率暴涨！",
+    "date": "2025-02-22",
+    "author": "阿星",
+    "column": null,
+    "article_type": "资讯/工具盘点",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "效率/工作流",
+      "创业/商业",
+      "工具/产品"
+    ],
+    "hook_type": "数字/结果式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 7598,
+    "notable": "自动初标；图片数=3；小标题数=15。分类字段需人工复核。",
+    "source_file": "452_112个DeepSeek-R1指令模板直接抄！职场效率暴涨！.md",
+    "image_count": 3,
+    "heading_count": 15
+  },
+  {
+    "title": "5步解锁满血版DeepSeek-R1！Chatbox+火山引擎保姆级教程",
+    "date": "2025-02-19",
+    "author": "阿星",
+    "column": null,
+    "article_type": "教程/指南",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程"
+    ],
+    "hook_type": "数字/结果式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料"
+    ],
+    "word_count": 5360,
+    "notable": "自动初标；图片数=12；小标题数=5。分类字段需人工复核。",
+    "source_file": "454_5步解锁满血版DeepSeek-R1！Chatbox+火山引擎保姆级教程.md",
+    "image_count": 12,
+    "heading_count": 5
+  },
+  {
+    "title": "深夜王炸！微信+DeepSeek-R1满血版真的来了",
+    "date": "2025-02-17",
+    "author": "阿星",
+    "column": null,
+    "article_type": "资讯/工具盘点",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "工具/产品"
+    ],
+    "hook_type": "数字/结果式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 5259,
+    "notable": "自动初标；图片数=9；小标题数=0。分类字段需人工复核。",
+    "source_file": "455_深夜王炸！微信+DeepSeek-R1满血版真的来了.md",
+    "image_count": 9,
+    "heading_count": 0
+  },
+  {
+    "title": "飞书多维表格+DeepSeek R1=10倍速AI革命｜喂饭级教程+模板免费领",
+    "date": "2025-02-10",
+    "author": "阿星AI工作室",
+    "column": null,
+    "article_type": "教程/指南",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "效率/工作流",
+      "工具/产品"
+    ],
+    "hook_type": "数字/结果式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 5961,
+    "notable": "自动初标；图片数=15；小标题数=9。分类字段需人工复核。",
+    "source_file": "457_飞书多维表格+DeepSeek R1=10倍速AI革命｜喂饭级教程+模板免费领.md",
+    "image_count": 15,
+    "heading_count": 9
+  },
+  {
+    "title": "免费调用DeepSeek-R1！硅基流动注册&API密钥使用全攻略 | 手把手教程",
+    "date": "2025-02-03",
+    "author": "阿星AI工作室",
+    "column": null,
+    "article_type": "教程/指南",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容"
+    ],
+    "hook_type": "数字/结果式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 5679,
+    "notable": "自动初标；图片数=15；小标题数=5。分类字段需人工复核。",
+    "source_file": "462_免费调用DeepSeek-R1！硅基流动注册&API密钥使用全攻略 _ 手把手教程.md",
+    "image_count": 15,
+    "heading_count": 5
+  },
+  {
+    "title": "全球算力炸裂？中国最强开源AI DeepSeek竟能白嫖到家用电脑本地？教你一键下载，小白秒变AI大神！",
+    "date": "2025-01-28",
+    "author": "阿星",
+    "column": null,
+    "article_type": "工具实测/开发记录",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "工具/产品"
+    ],
+    "hook_type": "问题式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 4554,
+    "notable": "自动初标；图片数=5；小标题数=4。分类字段需人工复核。",
+    "source_file": "468_全球算力炸裂？中国最强开源AI DeepSeek竟能白嫖到家用电脑本地？教你一键下载，小白秒变AI大神！.md",
+    "image_count": 5,
+    "heading_count": 4
+  },
+  {
+    "title": "见证历史！中国大模型杀疯了！DeepSeek血洗美国榜单，硅谷大厂被逼出“恐慌模式”",
+    "date": "2025-01-27",
+    "author": "阿星",
+    "column": null,
+    "article_type": "资讯/工具盘点",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "效率/工作流",
+      "工具/产品"
+    ],
+    "hook_type": "观点/结果式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料"
+    ],
+    "word_count": 4541,
+    "notable": "自动初标；图片数=9；小标题数=5。分类字段需人工复核。",
+    "source_file": "471_见证历史！中国大模型杀疯了！DeepSeek血洗美国榜单，硅谷大厂被逼出“恐慌模式”.md",
+    "image_count": 9,
+    "heading_count": 5
+  },
+  {
+    "title": "DeepSeek梁文锋采访整理：R1大模型火出圈之前",
+    "date": "2025-01-26",
+    "author": "阿星",
+    "column": null,
+    "article_type": "访谈/对谈",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "效率/工作流",
+      "工具/产品"
+    ],
+    "hook_type": "数字/结果式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料"
+    ],
+    "word_count": 4126,
+    "notable": "自动初标；图片数=1；小标题数=0。分类字段需人工复核。",
+    "source_file": "472_DeepSeek梁文锋采访整理：R1大模型火出圈之前.md",
+    "image_count": 1,
+    "heading_count": 0
+  },
+  {
+    "title": "横空出世的AI黑马！DeepSeekR1凭什么让巨头们坐不住了？",
+    "date": "2025-01-25",
+    "author": "阿星",
+    "column": null,
+    "article_type": "资讯/工具盘点",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "效率/工作流",
+      "工具/产品"
+    ],
+    "hook_type": "问题式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 3460,
+    "notable": "自动初标；图片数=6；小标题数=0。分类字段需人工复核。",
+    "source_file": "473_横空出世的AI黑马！DeepSeekR1凭什么让巨头们坐不住了？.md",
+    "image_count": 6,
+    "heading_count": 0
+  },
+  {
+    "title": "快下载！字节全新AI编程软件：Trae！免费无限量使用Claude",
+    "date": "2025-01-20",
+    "author": "阿星",
+    "column": null,
+    "article_type": "资讯/工具盘点",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "效率/工作流",
+      "工具/产品"
+    ],
+    "hook_type": "场景/时机式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 3916,
+    "notable": "自动初标；图片数=10；小标题数=7。分类字段需人工复核。",
+    "source_file": "476_快下载！字节全新AI编程软件：Trae！免费无限量使用Claude.md",
+    "image_count": 10,
+    "heading_count": 7
+  },
+  {
+    "title": "好用到哭！一键全网分发你的动态、图文、视频内容，自媒体人救星",
+    "date": "2025-01-16",
+    "author": "阿星",
+    "column": null,
+    "article_type": "资讯/工具盘点",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "效率/工作流"
+    ],
+    "hook_type": "场景/时机式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料"
+    ],
+    "word_count": 3725,
+    "notable": "自动初标；图片数=10；小标题数=10。分类字段需人工复核。",
+    "source_file": "478_好用到哭！一键全网分发你的动态、图文、视频内容，自媒体人救星.md",
+    "image_count": 10,
+    "heading_count": 10
+  },
+  {
+    "title": "重磅！ChatGPT首次进化成24h智能管家，见证OpenAI迈向L3智能时代",
+    "date": "2025-01-15",
+    "author": "阿星",
+    "column": null,
+    "article_type": "观点/观察",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "效率/工作流"
+    ],
+    "hook_type": "场景/时机式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 3704,
+    "notable": "自动初标；图片数=10；小标题数=1。分类字段需人工复核。",
+    "source_file": "480_重磅！ChatGPT首次进化成24h智能管家，见证OpenAI迈向L3智能时代.md",
+    "image_count": 10,
+    "heading_count": 1
+  },
+  {
+    "title": "妈耶！一夜之间，小红书上挤满了TikTok美国“难民”……",
+    "date": "2025-01-14",
+    "author": "阿星",
+    "column": null,
+    "article_type": "资讯/工具盘点",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容"
+    ],
+    "hook_type": "场景/时机式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 7947,
+    "notable": "自动初标；图片数=30；小标题数=1。分类字段需人工复核。",
+    "source_file": "481_妈耶！一夜之间，小红书上挤满了TikTok美国“难民”…….md",
+    "image_count": 30,
+    "heading_count": 1
+  },
+  {
+    "title": "阿里通义千问又整活，开放多个旗舰模型免费使用",
+    "date": "2025-01-13",
+    "author": "阿星AI工作室",
+    "column": null,
+    "article_type": "资讯/工具盘点",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "效率/工作流"
+    ],
+    "hook_type": "场景/时机式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 2339,
+    "notable": "自动初标；图片数=6；小标题数=1。分类字段需人工复核。",
+    "source_file": "482_阿里通义千问又整活，开放多个旗舰模型免费使用.md",
+    "image_count": 6,
+    "heading_count": 1
+  },
+  {
+    "title": "扣子2025首次重磅更新，1分钟看完6大功能",
+    "date": "2025-01-12",
+    "author": "阿星",
+    "column": null,
+    "article_type": "资讯/工具盘点",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "效率/工作流",
+      "工具/产品"
+    ],
+    "hook_type": "场景/时机式",
+    "structure_pattern": "比较评测",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 1617,
+    "notable": "自动初标；图片数=5；小标题数=1。分类字段需人工复核。",
+    "source_file": "483_扣子2025首次重磅更新，1分钟看完6大功能.md",
+    "image_count": 5,
+    "heading_count": 1
+  },
+  {
+    "title": "AI小程序备案：深度合成类目保姆级避坑教程",
+    "date": "2025-01-10",
+    "author": "阿星AI工作室",
+    "column": null,
+    "article_type": "教程/指南",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "效率/工作流",
+      "工具/产品"
+    ],
+    "hook_type": "观点/结果式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料"
+    ],
+    "word_count": 2371,
+    "notable": "自动初标；图片数=8；小标题数=6。分类字段需人工复核。",
+    "source_file": "484_AI小程序备案：深度合成类目保姆级避坑教程.md",
+    "image_count": 8,
+    "heading_count": 6
+  },
+  {
+    "title": "Cursor+Coze快速入门：小白也能轻松开发小程序！",
+    "date": "2025-01-10",
+    "author": "阿星",
+    "column": null,
+    "article_type": "工具实测/开发记录",
+    "topic_tags": [
+      "AI/模型",
+      "开发/编程",
+      "自媒体/内容",
+      "工具/产品"
+    ],
+    "hook_type": "场景/时机式",
+    "structure_pattern": "步骤递进",
+    "source_types": [
+      "一手体验/操作",
+      "官方/公开资料",
+      "案例/用户场景"
+    ],
+    "word_count": 5289,
+    "notable": "自动初标；图片数=15；小标题数=18。分类字段需人工复核。",
+    "source_file": "485_Cursor+Coze快速入门：小白也能轻松开发小程序！.md",
+    "image_count": 15,
+    "heading_count": 18
+  }
+]

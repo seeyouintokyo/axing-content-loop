@@ -1,0 +1,32 @@
+/* 可选：圆润卡通解说组件。放在 theme-v4.css 之后加载。 */
+:root{--ink:#111111;--paper:#FFF6BB;--red:#FF0808;--yellow:#FFE36E;--card:#FFF7CA;--fill:#EFDFA9;--fill2:#F8EFCD;--muted:#7C7150}
+.head{position:absolute;left:52px;right:52px;text-align:left;font-size:80px;font-weight:900;line-height:1.14;letter-spacing:-1.5px}
+.head em{font-style:normal;background:var(--red);color:#fff;padding:2px 16px 10px;border-radius:16px;display:inline-block;transform:rotate(-1.5deg);line-height:1.06}
+.kick{position:absolute;display:inline-block;background:var(--card);border:4px solid var(--ink);border-radius:999px;padding:12px 30px 14px;font-size:34px;font-weight:900;color:var(--ink);box-shadow:7px 7px 0 var(--ink)}
+.kick.r{color:var(--red)}
+.cartoon-card{background:var(--card);border:5px solid var(--ink);border-radius:26px;box-shadow:9px 9px 0 var(--ink)}
+.stamp{position:relative;width:190px;height:190px;border-radius:50%;border:9px solid var(--red);color:var(--red);display:flex;align-items:center;justify-content:center;text-align:center;font-size:44px;font-weight:900;line-height:1.15;transform:rotate(-14deg);background:var(--card)}
+.term{position:absolute;left:52px;width:976px;background:#17181A;border:6px solid #111;border-radius:26px;overflow:hidden;box-shadow:12px 12px 0 rgba(17,17,17,.24)}
+.term .tb{height:66px;background:#2a2b2e;display:flex;align-items:center;gap:12px;padding:0 22px}
+.term .tb s{width:20px;height:20px;border-radius:50%;background:#ff5f57;text-decoration:none;display:block}
+.term .tb s:nth-child(2){background:#febc2e}.term .tb s:nth-child(3){background:#28c840}
+.term .tb u{text-decoration:none;color:#9a9a9a;font-size:26px;margin-left:14px;font-family:Menlo,monospace}
+.term .bd{min-height:248px;padding:32px 36px;font-family:Menlo,monospace;font-size:33px;line-height:1.6;color:#e6e6e6}
+.term .bd .ln{display:block}.term .bd .pr{color:var(--yellow)}.term .bd .er{color:#FF5A4E;font-weight:700}
+.flow{position:absolute;left:72px;right:72px;height:270px}
+.flow .rail{position:absolute;left:46px;right:46px;top:72px;height:16px;background:var(--ink);border-radius:10px}
+.flow .nd{position:absolute;top:0;width:160px;height:160px;margin-left:-80px;border-radius:50%;background:var(--card);border:9px solid var(--ink);display:flex;align-items:center;justify-content:center;font-size:78px;font-weight:900;color:var(--ink);box-shadow:9px 9px 0 rgba(17,17,17,.18)}
+.flow .nd.bad{background:var(--red);color:#fff;border-color:#8f0000}
+.flow .lb2{position:absolute;top:186px;width:320px;margin-left:-160px;text-align:center;font-size:40px;font-weight:900;line-height:1.2}
+.shot{position:absolute;left:52px;width:976px;border-radius:26px;box-shadow:12px 12px 0 rgba(17,17,17,.22);border:6px solid var(--ink);overflow:hidden;background:var(--card);display:flex;flex-direction:column}
+.shot img{display:block;width:100%;height:auto;flex:1;min-height:0;object-fit:cover;object-position:center}
+.shot .label{font-size:34px;font-weight:900;background:var(--ink);color:#fff;padding:12px 24px}
+.shot .label s{color:var(--yellow);text-decoration:none}
+.rgrid{position:absolute;left:52px;width:976px;display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.rv{background:var(--card);border:4px solid var(--ink);border-radius:20px;padding:7px 7px 0;box-shadow:6px 6px 0 var(--ink)}
+.rv u{position:relative;display:block;border-radius:13px;overflow:hidden;height:122px;background:var(--fill)}
+.rv u img{display:block;width:100%;height:100%;object-fit:cover}
+.rv v{display:block;font-size:27px;font-weight:900;padding:9px 0 10px;text-align:center}
+.timer{position:relative;margin:0 auto;width:520px;height:520px;border-radius:50%;border:16px solid var(--ink);background:var(--card);display:flex;flex-direction:column;align-items:center;justify-content:center;box-shadow:18px 18px 0 var(--ink)}
+.timer b{font-family:"Smiley Sans";font-size:176px;font-weight:400;line-height:1;letter-spacing:-5px}
+.timer u{text-decoration:none;font-size:38px;font-weight:900;color:var(--muted);margin-top:12px;letter-spacing:8px}

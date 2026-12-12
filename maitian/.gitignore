@@ -1,0 +1,15 @@
+config.json
+config.json.bak
+data/
+node_modules/
+chrome-profile/
+logs/
+scratch/
+state/
+scripts-*.sh
+MAINTENANCE.md
+demo/
+src/*.local.mjs
+mock-overrides.json
+
+.superpowers/

@@ -1,0 +1,18 @@
+{
+  "name": "axing-layout",
+  "version": "0.1.0",
+  "description": "阿星排版器：把 Markdown 排成能直接粘进公众号编辑器的 HTML，风格和配色分开选，一键复制。",
+  "type": "module",
+  "license": "MIT",
+  "bin": {
+    "axing-layout": "bin/axing-layout.mjs"
+  },
+  "scripts": {
+    "build": "node tools/bundle.mjs",
+    "test": "node tools/bundle.mjs && node --test tests/*.test.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "files": ["bin", "src", "web", "tools", "dist", "SKILL.md", "README.md", "LICENSE"]
+}

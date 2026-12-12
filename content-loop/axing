@@ -1,0 +1,4 @@
+#!/usr/bin/env bash
+# 阿星内容总控台命令行：任何 agent 在任何目录都能调用，不用开网页。说明见 AGENTS.md
+DIR="$(cd "$(dirname "$0")" && pwd)"
+PYTHONPATH="$DIR${PYTHONPATH:+:$PYTHONPATH}" exec python3 -m app.cli "$@"

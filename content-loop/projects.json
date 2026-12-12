@@ -1,0 +1,8 @@
+[
+  {"id": "content-loop", "name": "内容总控台", "path": "content-loop", "role": "选题 → 写稿 → 拍板 → 排版 / 封面 / 口播，课程物料、IP 成长", "docs": ["HANDOFF.md", "README.md"]},
+  {"id": "archive", "name": "文章库与课程事实", "path": "content-archive", "role": "历史文章、课程事实总表", "docs": ["README.md", "paid-courses/课程事实总表.md"]},
+  {"id": "video", "name": "视频脚本与包装", "path": "video", "role": "视频脚本 / 剪辑包装 / 录屏准备；制作/ 下每条视频一个目录", "subdirs": "制作", "docs": ["README.md"]},
+  {"id": "writing-dna", "name": "写作规范", "path": "writing-dna", "role": "写作规范", "docs": ["SKILL.md"]},
+  {"id": "layout", "name": "公众号排版", "path": "layout", "role": "Markdown 一条命令排成公众号 HTML", "docs": ["SKILL.md"]},
+  {"id": "cover", "name": "封面", "path": "cover", "role": "公众号 + 小红书双端封面", "docs": ["SKILL.md"]}
+]

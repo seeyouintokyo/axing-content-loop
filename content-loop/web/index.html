@@ -1,0 +1,490 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>阿星内容总控台 · Content Loop</title>
+  <link rel="stylesheet" href="/styles.css" />
+  <link rel="stylesheet" href="/hub.css" />
+</head>
+<body>
+  <div class="shell">
+    <!-- 顶部通栏：标题 + 全局开关 + 流水线状态灯 -->
+    <header class="topbar">
+      <div class="brand-group">
+        <span class="brand-seal">星</span>
+        <div>
+          <h1 class="brand-title">阿星内容总控台</h1>
+          <p class="brand-sub">选题雷达 → 挑题写稿 → 挂起拍板 → 并发排版 / 双封面 / 口播</p>
+        </div>
+      </div>
+
+      <label class="global-writer" title="全局：文章、口播、课程物料、事实核对都用这个模型写。改了立即生效">
+        <span>写作用</span>
+        <select id="globalWriter" class="select"><option>读取中…</option></select>
+      </label>
+
+      <nav class="view-tabs" aria-label="切换视图">
+        <button class="view-tab" data-view="today">今天</button>
+        <button class="view-tab active" data-view="pipeline">内容流水线</button>
+        <button class="view-tab" data-view="scripts">脚本库</button>
+        <button class="view-tab" data-view="course">课程物料</button>
+        <button class="view-tab" data-view="projects">项目总览</button>
+        <button class="view-tab" data-view="ip">IP 成长</button>
+        <button class="view-tab" id="btnSettings" title="配置 Key、模型、人像照片">设置</button>
+      </nav>
+
+      <!-- 流水线状态灯 -->
+      <nav class="pipeline-bar" aria-label="流水线状态灯">
+        <div class="lamp" data-stage="radar">
+          <span class="dot"></span><span class="lamp-label">选题雷达</span>
+        </div>
+        <span class="arrow">→</span>
+        <div class="lamp" data-stage="draft">
+          <span class="dot"></span><span class="lamp-label">写初稿</span>
+        </div>
+        <span class="arrow">→</span>
+        <div class="lamp" data-stage="review">
+          <span class="dot"></span><span class="lamp-label">挂起拍板</span>
+        </div>
+        <span class="arrow">→</span>
+        <div class="lamp-group">
+          <div class="lamp" data-stage="layout">
+            <span class="dot"></span><span class="lamp-label">排版</span>
+          </div>
+          <div class="lamp" data-stage="cover">
+            <span class="dot"></span><span class="lamp-label">双封面</span>
+          </div>
+          <div class="lamp" data-stage="script">
+            <span class="dot"></span><span class="lamp-label">90s口播</span>
+          </div>
+        </div>
+        <span class="arrow">→</span>
+        <div class="lamp" data-stage="deliver">
+          <span class="dot"></span><span class="lamp-label">交付清单</span>
+        </div>
+      </nav>
+
+      <!-- 全局控制：任务切换 + 引擎 + 文风 -->
+      <div class="controls">
+        <select id="runSelect" class="select" title="切换历史交付任务">
+          <option value="">暂无任务（请先挑题）</option>
+        </select>
+        <select id="writerSelect" class="select" title="总控台在后台调用谁来写（写初稿、提炼选题卡、封面三行字）：deepseek 走接口；claude / codex 调本机命令行。WorkBuddy 等桌面客户端无法被调用，反过来在它里面打开本仓库，按 AGENTS.md 让它自己写">
+          <option value="gemini">引擎：gemini</option>
+          <option value="gpt">引擎：gpt</option>
+          <option value="deepseek">引擎：deepseek</option>
+          <option value="claude">引擎：claude</option>
+          <option value="codex">引擎：codex</option>
+        </select>
+        <select id="styleSelect" class="select" title="选择 axing-writing-dna 文风">
+          <option value="biscuit">默认：饼干风</option>
+          <option value="axing">切换：阿星唠嗑风</option>
+        </select>
+        <span id="envBadge" class="env-badge" title="外部主力仓与 Key 状态">检查中…</span>
+        <a class="btn btn-xs" id="maitianLink" href="#" target="_blank" rel="noopener" title="打开麦田大屏（各平台流量 / 粉丝 / 转化）" hidden>麦田大屏 ↗</a>
+        <a class="btn btn-xs" id="xhsFeishuLink" href="#" target="_blank" rel="noopener" title="打开小红书采集结果的飞书多维表格" hidden>小红书采集 ↗</a>
+        <button class="btn btn-xs" id="btnTestNotify" title="测试桌面通知 / 飞书卡片提醒">测通知</button>
+      </div>
+    </header>
+
+    <!-- 一屏四宫格 -->
+    <main class="grid-4 view" id="view-pipeline">
+      <!-- 宫格 1：选题雷达 -->
+      <section class="panel" id="panelRadar">
+        <div class="panel-head">
+          <div class="panel-title">
+            <span class="num">01</span>
+            <h2>选题雷达</h2>
+            <span class="meta" id="radarMeta">待抓取</span>
+          </div>
+          <div class="panel-actions">
+            <label class="cron-toggle" title="每天按设定时间自动抓一次公开选题并推送通知">
+              <input type="checkbox" id="cronEnabled" />
+              <span>每日</span>
+              <input type="time" id="cronTime" value="09:00" class="cron-time" />
+            </label>
+            <button class="btn btn-sm" id="btnCollect">抓取信号</button>
+            <button class="btn btn-sm btn-accent" id="btnRank">AI提炼选题卡</button>
+          </div>
+        </div>
+
+        <div class="subbar">
+          <div class="checks">
+            <label><input type="checkbox" name="src" value="hn" checked /> HN</label>
+            <label><input type="checkbox" name="src" value="github" checked /> GitHub</label>
+            <label><input type="checkbox" name="src" value="x" checked /> follow-builders</label>
+            <label><input type="checkbox" name="src" value="rss" checked /> RSS热榜</label>
+            <label id="unifuncsLabel"><input type="checkbox" name="src" value="unifuncs" /> UniFuncs</label>
+          </div>
+          <div class="tabs" data-panel="radar">
+            <button class="tab active" data-tab="topics">选题卡</button>
+            <button class="tab" data-tab="signals">原始信号</button>
+            <button class="tab" data-tab="custom">自填选题</button>
+          </div>
+        </div>
+
+        <div class="panel-body">
+          <div class="tab-pane active" id="radar-topics">
+            <div class="empty">点击右上角「抓取信号」，再点「AI提炼选题卡」调用 vibeflow 查重打分；也可直接切换到「原始信号」或「自填选题」开写。</div>
+          </div>
+          <div class="tab-pane" id="radar-signals">
+            <div class="empty">尚未抓取公开信号。</div>
+          </div>
+          <div class="tab-pane" id="radar-custom">
+            <form id="customTopicForm" class="stack">
+              <label class="field">
+                <span>选题标题（必填）</span>
+                <input type="text" id="customTitle" placeholder="例如：我用 3 个本地工具搭了一套内容闭环总控台" required />
+              </label>
+              <label class="field">
+                <span>核心判断 / 背景材料（可选，越具体初稿越扎实）</span>
+                <textarea id="customNotes" rows="5" placeholder="粘贴链接、核心观点、要解决什么问题、你观察到的真实痛点..."></textarea>
+              </label>
+              <button type="submit" class="btn btn-accent">直接以此题写初稿</button>
+            </form>
+          </div>
+        </div>
+      </section>
+
+      <!-- 宫格 2：初稿工坊 & 人工拍板门 -->
+      <section class="panel" id="panelDraft">
+        <div class="panel-head">
+          <div class="panel-title">
+            <span class="num">02</span>
+            <h2>初稿工坊 · 拍板门</h2>
+            <span class="meta" id="draftMeta">未选任务</span>
+          </div>
+          <div class="panel-actions">
+            <button class="btn btn-sm" id="btnEmbedImages" title="从来源新闻链接自动抓取原图并嵌入母稿">抓新闻图</button>
+            <button class="btn btn-sm" id="btnToggleEdit">编辑母稿</button>
+            <button class="btn btn-sm" id="btnSaveDraft" hidden>保存修改</button>
+          </div>
+        </div>
+
+        <div class="panel-body draft-body">
+          <div id="draftPreview" class="markdown-view">
+            <div class="empty">从左侧「选题雷达」挑中一个选题后，这里将按 axing-writing-dna 规范生成 文章母稿.md，写完自动挂起等你拍板。</div>
+          </div>
+          <textarea id="draftEditor" class="draft-editor" hidden></textarea>
+        </div>
+
+        <!-- 拍板门底部条 -->
+        <div class="gate-bar" id="gateBar">
+          <div class="gate-cover-inputs">
+            <input type="text" id="coverLine1" placeholder="封面第1行（深黑，留空自动提炼）" />
+            <input type="text" id="coverLine2" placeholder="封面第2行（亮红冲击，留空自动提炼）" />
+            <input type="text" id="coverLine3" placeholder="封面第3行（小字补充，留空自动提炼）" />
+          </div>
+          <div class="gate-actions">
+            <input type="text" id="rejectFeedback" class="reject-input" placeholder="打回意见（如：开头太慢、少讲概念多给案例）" />
+            <button class="btn btn-sm" id="btnReject">打回重写</button>
+            <button class="btn btn-accent" id="btnApprove">通过拍板 · 并发三路产出</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- 宫格 3：公众号排版 + 双端封面 -->
+      <section class="panel" id="panelVisual">
+        <div class="panel-head">
+          <div class="panel-title">
+            <span class="num">03</span>
+            <h2>公众号排版 & 双端封面</h2>
+            <span class="meta" id="visualMeta">待拍板</span>
+          </div>
+          <div class="tabs" data-panel="visual">
+            <button class="tab active" data-tab="layout">公众号排版</button>
+            <button class="tab" data-tab="cover">双端封面</button>
+          </div>
+        </div>
+
+        <div class="panel-body">
+          <div class="tab-pane active full-pane" id="visual-layout">
+            <div class="inline-toolbar">
+              <span id="layoutHint" class="hint">默认：大气 + 阿星</span>
+              <div class="toolbar-btns">
+                <button class="btn btn-xs" id="btnCopyHtml">复制全文到公众号</button>
+                <a class="btn btn-xs" id="btnOpenPreview" href="#" target="_blank" rel="noopener">新开换风格预览</a>
+                <button class="btn btn-xs" id="btnRetryLayout">重跑排版</button>
+              </div>
+            </div>
+            <iframe id="layoutFrame" class="layout-frame" title="公众号排版预览"></iframe>
+          </div>
+
+          <div class="tab-pane" id="visual-cover">
+            <div class="inline-toolbar">
+              <span id="coverHint" class="hint">公众号 2.35:1 + 小红书 3:4</span>
+              <div class="toolbar-btns">
+                <button class="btn btn-xs" id="btnCopyCoverPrompt" hidden>复制提示词</button>
+                <button class="btn btn-xs" id="btnRetryCover">重出双封面</button>
+              </div>
+            </div>
+            <div id="coverContent" class="cover-content">
+              <div class="empty">拍板通过后自动并发调用 viral-cover-skill 出双封面（未配 COVER_API_KEY 时自动 --dry-run 出提示词）。</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 宫格 4：90秒口播稿 & 交付清单 -->
+      <section class="panel" id="panelDeliver">
+        <div class="panel-head">
+          <div class="panel-title">
+            <span class="num">04</span>
+            <h2>90秒口播 & 交付清单</h2>
+            <span class="meta" id="deliverMeta">待拍板</span>
+          </div>
+          <div class="tabs" data-panel="deliver">
+            <button class="tab active" data-tab="script">提词器版</button>
+            <button class="tab" data-tab="table">剪辑版</button>
+            <button class="tab" data-tab="manifest">交付清单</button>
+            <button class="tab" data-tab="logs">运行日志</button>
+          </div>
+        </div>
+
+        <div class="panel-body">
+          <div class="tab-pane active" id="deliver-script">
+            <div class="inline-toolbar">
+              <span class="hint" id="scriptEngineHint">90 秒录屏提词器版（无批注，直接开念）</span>
+              <div class="toolbar-btns">
+                <button class="btn btn-xs" id="btnCopyScript">复制口播稿</button>
+                <button class="btn btn-xs" id="btnRetryScript">重跑口播</button>
+                <button class="btn btn-xs btn-accent" id="btnHandoff">剪辑交接</button>
+              </div>
+            </div>
+            <div id="scriptContent" class="markdown-view">
+              <div class="empty">拍板通过后同时生成两版口播：剪辑版（带画面标注）和提词器版（纯文字直接念）。</div>
+            </div>
+          </div>
+
+          <div class="tab-pane" id="deliver-table">
+            <div id="scriptTableContent" class="markdown-view">
+              <div class="empty">口播剪辑版（短视频脚本_剪辑版.md）：每行字幕标了画面类型、素材和来源。</div>
+            </div>
+          </div>
+
+          <div class="tab-pane" id="deliver-manifest">
+            <div id="manifestContent" class="manifest-wrap">
+              <div class="empty">所有下游完成后自动生成中文平铺交付清单（交付清单.md）。</div>
+            </div>
+          </div>
+
+          <div class="tab-pane" id="deliver-logs">
+            <div id="logList" class="log-list">
+              <div class="empty">暂无运行日志。</div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- 视图：今天 -->
+    <main class="view hub-view" id="view-today" hidden>
+      <section class="panel hub-col hub-col-wide">
+        <div class="panel-head"><div class="panel-title"><h2 id="todayTitle">今天建议先做</h2><span class="meta" id="todayMeta"></span></div>
+          <button class="btn btn-xs" id="btnTodayRefresh">刷新</button></div>
+        <div class="panel-body hub-scroll">
+          <div id="todayPicks"></div>
+          <h3 class="hub-h3">全部待办（按来源）</h3>
+          <div id="todayAll"></div>
+        </div>
+      </section>
+      <section class="panel hub-col hub-col-wide">
+        <div class="panel-head"><div class="panel-title"><h2>今天动过的代码</h2><span class="meta" id="todayChangesMeta"></span></div></div>
+        <div class="panel-body hub-scroll"><div id="todayChanges"></div>
+          <p class="hint">待办从各仓库已有的计划表、清单和视频脚本里挑出来，每条都写了出处。要加来源，改 projects.json 里的 schedules / checklist / videos。勾掉只记在看板里，不改原文件。</p>
+        </div>
+      </section>
+    </main>
+
+    <!-- 视图：脚本库 -->
+    <main class="view hub-view-single" id="view-scripts" hidden>
+      <div class="hub-bar">
+        <span class="hint" id="scriptsMeta">读取中…</span>
+        <input type="search" id="scriptsFilter" class="select" placeholder="搜作品名，如 圣诞树、北京" />
+      </div>
+      <div class="project-grid hub-scroll" id="scriptsGrid"></div>
+    </main>
+
+    <!-- 视图：课程物料 -->
+    <main class="view hub-view" id="view-course" hidden>
+      <section class="panel hub-col hub-col-form">
+        <div class="panel-head"><div class="panel-title"><h2>选课生成</h2><span class="meta" id="courseFactsMeta">读取中…</span></div></div>
+        <div class="panel-body hub-scroll">
+          <div class="facts-warn" id="courseFactsWarn"></div>
+          <div id="courseProducts" class="product-list"></div>
+          <div id="courseEditor" class="course-editor stack"></div>
+          <div class="stack">
+            <div class="field">
+              <span>要生成什么</span>
+              <div class="checks" id="courseKinds">
+                <label><input type="checkbox" value="softpost" checked /> 课程软文</label>
+                <label><input type="checkbox" value="moments" checked /> 朋友圈</label>
+                <label><input type="checkbox" value="script" checked /> 课程口播（两版）</label>
+              </div>
+            </div>
+            <label class="field"><span>发布平台</span><select id="coursePlatform" class="select"></select></label>
+            <div class="field-row">
+              <label class="field"><span>口播时长（秒）</span><input type="number" id="courseSeconds" value="60" min="20" max="300" /></label>
+              <label class="field" title="总控台在后台调用谁来写：deepseek 走接口；claude / codex 调本机命令行。WorkBuddy 这类桌面客户端没有可调用的接口，用法反过来：在它里面打开本仓库，让它按 AGENTS.md 自己写"><span>引擎（后台调用谁写）</span>
+                <select id="courseEngine" class="select">
+                  <option value="gemini">gemini</option>
+                  <option value="gpt">gpt</option>
+                  <option value="deepseek">deepseek</option>
+                  <option value="claude">claude</option>
+                  <option value="codex">codex</option>
+                </select>
+              </label>
+            </div>
+            <label class="field" title="按《用户状态驱动的内容获客系统》：只把这个阶段的人此刻的问题、顾虑、证据交给模型。阶段卡在 rules/用户阶段.md，可以直接改"><span>写给哪个阶段的人</span>
+              <select id="courseStage" class="select"><option value="">不指定</option></select>
+            </label>
+            <label class="field"><span>写法</span>
+              <select id="courseEffort" class="select">
+                <option value="">细写（DeepSeek 全力思考，慢，默认）</option>
+                <option value="low">快写（少思考，快几倍，适合先出初稿）</option>
+              </select>
+            </label>
+            <label class="field"><span>这次的角度 / 补充素材（可选）</span>
+              <textarea id="courseNotes" rows="4" placeholder="例如：主打“录完的课半年就过时”；这期新加了 Codex 新版的回放"></textarea>
+            </label>
+            <button class="btn btn-accent" id="btnCourseGenerate">生成</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="panel hub-col hub-col-list">
+        <div class="panel-head"><div class="panel-title"><h2>课程任务</h2><span class="meta" id="courseJobsMeta"></span></div></div>
+        <div class="panel-body hub-scroll" id="courseJobs"><div class="empty">还没有课程任务。</div></div>
+      </section>
+
+      <section class="panel hub-col hub-col-main">
+        <div class="panel-head">
+          <div class="panel-title"><h2 id="courseViewTitle">物料</h2><span class="meta" id="courseViewMeta"></span></div>
+          <div class="tabs" id="courseTabs">
+            <button class="tab active" data-ctab="softpost">软文</button>
+            <button class="tab" data-ctab="moments">朋友圈</button>
+            <button class="tab" data-ctab="table">口播剪辑版</button>
+            <button class="tab" data-ctab="tele">口播提词器</button>
+          </div>
+        </div>
+        <div class="inline-toolbar hub-toolbar">
+          <span class="hint" id="courseHint">选一个课程任务查看</span>
+          <div class="toolbar-btns">
+            <button class="btn btn-xs" id="btnCourseCopy">复制</button>
+            <button class="btn btn-xs" id="btnCourseRetry">重跑这项</button>
+            <button class="btn btn-xs" id="btnCourseOpenHtml" hidden>看排版</button>
+            <button class="btn btn-xs btn-accent" id="btnCourseHandoff">剪辑交接</button>
+          </div>
+        </div>
+        <div class="hint sources-line" id="courseSources"></div>
+        <div class="panel-body hub-scroll"><div id="courseContent" class="markdown-view"><div class="empty">左边选课、勾物料，点“生成”。</div></div></div>
+      </section>
+    </main>
+
+    <!-- 视图：项目总览 -->
+    <main class="view hub-view-single" id="view-projects" hidden>
+      <div class="hub-bar">
+        <span class="hint" id="projectsMeta">读取中…</span>
+        <button class="btn btn-xs" id="btnProjectsRefresh">刷新</button>
+      </div>
+      <div class="project-grid hub-scroll" id="projectGrid"></div>
+    </main>
+
+    <!-- 视图：IP 成长 -->
+    <main class="view hub-view" id="view-ip" hidden>
+      <section class="panel hub-col hub-col-wide">
+        <div class="panel-head"><div class="panel-title"><h2>IP 说明书</h2><span class="meta" id="ipManualMeta"></span></div></div>
+        <div class="panel-body hub-scroll"><div id="ipManual" class="markdown-view"></div></div>
+      </section>
+
+      <section class="panel hub-col hub-col-wide">
+        <div class="panel-head"><div class="panel-title"><h2>每月 1 号看四个数</h2><span class="meta" id="ipMonthMeta"></span></div></div>
+        <div class="panel-body hub-scroll">
+          <form id="ipMonthForm" class="stack">
+            <label class="field"><span>月份</span><input type="month" id="ipMonth" /></label>
+            <div id="ipMetricInputs" class="metric-inputs"></div>
+            <label class="field"><span>这个月的一句话</span><input type="text" id="ipMonthNote" placeholder="比如：亦庄讲完，第一次有人复述了那句话" /></label>
+            <button class="btn btn-accent" type="submit">记下</button>
+          </form>
+          <div id="ipMonths" class="ip-months"></div>
+          <div class="ip-output" id="ipOutput"></div>
+          <h3 class="hub-h3">复盘笔记</h3>
+          <form id="ipJournalForm" class="stack">
+            <textarea id="ipJournalText" rows="3" placeholder="今天想明白了什么、哪件事让你不舒服、现场谁说了什么"></textarea>
+            <div class="field-row">
+              <button class="btn" type="submit">记一笔</button>
+              <button class="btn btn-accent" type="button" id="btnIpReflect" title="把说明书、没定的问题、最近的四个数和笔记发给 DeepSeek，只让它提问题">帮我想想</button>
+            </div>
+          </form>
+          <div id="ipJournal" class="ip-journal"></div>
+        </div>
+      </section>
+
+      <section class="panel hub-col hub-col-wide">
+        <div class="panel-head"><div class="panel-title"><h2>还没想清楚的</h2><span class="meta" id="ipQMeta"></span></div></div>
+        <div class="panel-body hub-scroll">
+          <h3 class="hub-h3">没定的问题</h3>
+          <div id="ipQuestions"></div>
+          <h3 class="hub-h3">数据缺口</h3>
+          <div id="ipGaps"></div>
+          <h3 class="hub-h3">最近的变更记录</h3>
+          <div id="ipChanges" class="markdown-view"></div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <!-- 剪辑交接弹窗 -->
+  <div class="modal" id="handoffModal" hidden>
+    <div class="modal-card">
+      <div class="panel-head"><div class="panel-title"><h2>剪辑交接</h2><span class="meta" id="handoffTitle"></span></div>
+        <button class="btn btn-xs" data-close>关闭</button></div>
+      <div class="modal-body stack">
+        <label class="field"><span>口播原片路径（录完再填，可以先空着）</span><input type="text" id="handoffRaw" placeholder="~/Movies/xxx.mov" /></label>
+        <label class="field"><span>素材文件夹（录屏、截图、成品图）</span><input type="text" id="handoffMats" placeholder="~/Downloads/code/video/素材/10" /></label>
+        <label class="field"><span>平台</span><select id="handoffPlatform" class="select"><option>视频号/抖音</option><option>小红书</option></select></label>
+        <button class="btn btn-accent" id="btnHandoffGo">生成交接包</button>
+        <div id="handoffResult"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 设置弹窗 -->
+  <div class="modal" id="settingsModal" hidden>
+    <div class="modal-card modal-wide">
+      <div class="panel-head"><div class="panel-title"><h2>配置 Key 和模型</h2><span class="meta">保存进本机 .env（不进 git），立即生效；Key 只显示后 4 位，留空就是不改</span></div>
+        <div class="toolbar-btns"><button class="btn btn-xs btn-accent" id="btnSettingsSave">保存</button><button class="btn btn-xs" data-close>关闭</button></div></div>
+      <div class="modal-body hub-scroll"><div id="settingsBody"></div></div>
+    </div>
+  </div>
+
+  <!-- 提词器弹窗 -->
+  <div class="modal" id="teleModal" hidden>
+    <div class="modal-card modal-wide tele-card">
+      <div class="panel-head"><div class="panel-title"><h2 id="teleTitle">提词器</h2><span class="meta" id="telePath"></span></div>
+        <div class="toolbar-btns">
+          <button class="btn btn-xs" id="btnTeleSmaller">字小</button>
+          <button class="btn btn-xs" id="btnTeleBigger">字大</button>
+          <button class="btn btn-xs" id="btnTeleCopy">复制全文</button>
+          <button class="btn btn-xs" id="btnTeleOpen">用系统打开</button>
+          <button class="btn btn-xs" data-close>关闭</button>
+        </div></div>
+      <div class="modal-body hub-scroll"><div id="teleContent" class="tele-view"></div></div>
+    </div>
+  </div>
+
+  <!-- 文档查看弹窗 -->
+  <div class="modal" id="docModal" hidden>
+    <div class="modal-card modal-wide">
+      <div class="panel-head"><div class="panel-title"><h2 id="docTitle">文档</h2></div>
+        <div class="toolbar-btns"><button class="btn btn-xs" id="btnDocOpen">用系统打开</button><button class="btn btn-xs" data-close>关闭</button></div></div>
+      <div class="modal-body hub-scroll"><div id="docContent" class="markdown-view"></div></div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast" hidden></div>
+  <script src="/hub.js"></script>
+  <script src="/app.js"></script>
+</body>
+</html>

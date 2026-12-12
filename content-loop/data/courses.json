@@ -1,0 +1,22 @@
+{
+  "_说明": "课程清单（示例模板）：价格、原价、期次、状态以这里为准，在总控台「课程物料」里改。fact_heading 对应课程事实总表里的小节；sources 是喂给模型的资料，images 是可用配图（路径相对课程事实库目录）。开源版只放一条示例，换成你自己的课程即可。",
+  "courses": [
+    {
+      "id": "example-course",
+      "name": "示例课程（换成你自己的）",
+      "price": "¥99",
+      "original": "¥199",
+      "period": "",
+      "status": "示例，请替换",
+      "fact_heading": "示例课程",
+      "sources": [
+        "课程站点/example.html"
+      ],
+      "images": [
+        "课程站点/example.html"
+      ],
+      "enabled": true,
+      "confirmed": false
+    }
+  ]
+}

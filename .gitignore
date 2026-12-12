@@ -1,0 +1,28 @@
+# 环境与密钥（模板保留）
+.env
+.env.*
+!.env.example
+!.env.*.example
+
+# 运行时状态与真实数据备份
+.state/
+*.real.json
+
+# 人像照与视频素材（本地才有，绝不上传）
+data/portraits/
+**/portraits/
+英雄之旅视频素材/
+
+# 依赖与构建产物
+node_modules/
+__pycache__/
+*.pyc
+dist/
+.venv/
+venv/
+
+# 编辑器 / 系统
+.DS_Store
+.idea/
+.vscode/
+*.swp

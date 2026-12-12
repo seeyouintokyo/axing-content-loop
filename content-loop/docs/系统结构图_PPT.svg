@@ -1,0 +1,297 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080">
+  <defs>
+    <style>
+      text {
+        font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", -apple-system, BlinkMacSystemFont, sans-serif;
+        fill: #1F1D1A;
+      }
+      .title { font-size: 50px; font-weight: 800; letter-spacing: 0.5px; }
+      .subtitle { font-size: 22px; font-weight: 500; fill: #5E5950; }
+      .pill-text { font-size: 20px; font-weight: 700; }
+      .step-num { font-size: 21px; font-weight: 800; fill: #FAF7F0; }
+      .step-title { font-size: 32px; font-weight: 800; }
+      .row-text { font-size: 21px; font-weight: 600; fill: #26231E; }
+      .row-sub { font-size: 18px; font-weight: 500; fill: #605A50; }
+      .base-label { font-size: 20px; font-weight: 800; fill: #5E5950; letter-spacing: 0.5px; }
+      .base-title { font-size: 24px; font-weight: 800; }
+      .base-sub { font-size: 19px; font-weight: 500; fill: #5E5950; }
+    </style>
+
+    <filter id="shadow" x="-5%" y="-5%" width="110%" height="114%">
+      <feDropShadow dx="0" dy="5" stdDeviation="8" flood-color="#1F1D1A" flood-opacity="0.08" />
+    </filter>
+
+    <marker id="arrowInk" viewBox="0 0 16 16" refX="12" refY="8" markerWidth="12" markerHeight="12" orient="auto">
+      <path d="M 1 1 L 14 8 L 1 15 z" fill="#1F1D1A" />
+    </marker>
+    <marker id="arrowRed" viewBox="0 0 16 16" refX="12" refY="8" markerWidth="12" markerHeight="12" orient="auto">
+      <path d="M 1 1 L 14 8 L 1 15 z" fill="#C8402F" />
+    </marker>
+    <marker id="arrowGreen" viewBox="0 0 16 16" refX="12" refY="8" markerWidth="12" markerHeight="12" orient="auto">
+      <path d="M 1 1 L 14 8 L 1 15 z" fill="#2D6A4F" />
+    </marker>
+    <marker id="arrowFeishu" viewBox="0 0 14 14" refX="10" refY="7" markerWidth="10" markerHeight="10" orient="auto">
+      <path d="M 1 1 L 12 7 L 1 13 z" fill="#3370FF" />
+    </marker>
+  </defs>
+
+  <!-- 宣纸米白底 -->
+  <rect width="1920" height="1080" fill="#FAF7F0" />
+
+  <!-- ==================== 顶部标题 + 3 枚带 Icon 的核心能力胶囊 ==================== -->
+  <rect x="60" y="48" width="68" height="68" rx="15" fill="#C8402F" />
+  <text x="94" y="96" text-anchor="middle" style="font-size:38px;font-weight:800;fill:#FAF7F0;">星</text>
+
+  <text x="148" y="88" class="title">阿星本地内容总控台</text>
+  <text x="148" y="122" class="subtitle">一屏四宫格 · 事件日志可续跑 · 飞书 / 桌面提醒拍板 · 三端成品并发出齐</text>
+
+  <!-- 右上胶囊 1：每日定时 -->
+  <g transform="translate(1070, 54)" filter="url(#shadow)">
+    <rect x="0" y="0" width="236" height="58" rx="29" fill="#FFFDF8" stroke="#1F1D1A" stroke-opacity="0.18" stroke-width="1.5" />
+    <!-- 时钟 Icon -->
+    <circle cx="34" cy="29" r="14" fill="#FDF3E3" stroke="#B67113" stroke-width="2.4" />
+    <path d="M 34 21 L 34 29 L 40 33" fill="none" stroke="#B67113" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="60" y="36" class="pill-text">每日定时抓选题</text>
+  </g>
+
+  <!-- 右上胶囊 2：飞书 + 桌面通知（醒目飞书蓝羽翼 Icon） -->
+  <g transform="translate(1324, 54)" filter="url(#shadow)">
+    <rect x="0" y="0" width="256" height="58" rx="29" fill="#EEF4FF" stroke="#3370FF" stroke-opacity="0.45" stroke-width="1.8" />
+    <!-- 飞书双翼 Icon -->
+    <circle cx="34" cy="29" r="16" fill="#3370FF" />
+    <path d="M 26 23 L 43 29 L 30 35 L 33 29 Z" fill="#FFFFFF" />
+    <text x="60" y="36" class="pill-text" style="fill:#1D4ED8;">飞书 + 桌面提醒</text>
+  </g>
+
+  <!-- 右上胶囊 3：重启续跑 & 防死循环 -->
+  <g transform="translate(1598, 54)" filter="url(#shadow)">
+    <rect x="0" y="0" width="262" height="58" rx="29" fill="#FFFDF8" stroke="#1F1D1A" stroke-opacity="0.18" stroke-width="1.5" />
+    <!-- 盾牌 Icon -->
+    <path d="M 34 15 L 46 20 L 46 30 C 46 37 40 42 34 44 C 28 42 22 37 22 30 L 22 20 Z" fill="#EBF4EF" stroke="#2D6A4F" stroke-width="2.4" stroke-linejoin="round" />
+    <path d="M 29 29 L 33 33 L 40 25" fill="none" stroke="#2D6A4F" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="60" y="36" class="pill-text">续跑 · 防死循环</text>
+  </g>
+
+  <line x1="60" y1="146" x2="1860" y2="146" stroke="#1F1D1A" stroke-opacity="0.12" stroke-width="1.8" />
+
+  <!-- ==================== 核心主区：4 大步骤 + 丰富矢量 Icon ==================== -->
+
+  <!-- Step 1：选题雷达 -->
+  <g filter="url(#shadow)">
+    <rect x="60" y="198" width="388" height="528" rx="22" fill="#FFFDF8" stroke="#1F1D1A" stroke-opacity="0.18" stroke-width="2" />
+    <!-- 顶部 Icon + 标题 -->
+    <rect x="90" y="228" width="56" height="56" rx="14" fill="#1F1D1A" />
+    <!-- 雷达 Icon -->
+    <circle cx="118" cy="256" r="17" fill="none" stroke="#FAF7F0" stroke-width="2.4" stroke-opacity="0.45" />
+    <circle cx="118" cy="256" r="9" fill="none" stroke="#FAF7F0" stroke-width="2.4" stroke-opacity="0.8" />
+    <circle cx="118" cy="256" r="3" fill="#FAF7F0" />
+    <line x1="118" y1="256" x2="131" y2="244" stroke="#FAF7F0" stroke-width="2.8" stroke-linecap="round" />
+
+    <text x="164" y="254" class="step-title">01 选题雷达</text>
+    <text x="164" y="280" class="row-sub">多源热榜自动汇总</text>
+
+    <!-- 细节点 1 -->
+    <rect x="90" y="316" width="328" height="102" rx="14" fill="#FAF7F0" stroke="#1F1D1A" stroke-opacity="0.12" stroke-width="1.5" />
+    <!-- 火焰/趋势 Icon -->
+    <circle cx="126" cy="367" r="20" fill="#FBECE6" />
+    <path d="M 118 375 L 124 365 L 129 370 L 136 358" fill="none" stroke="#C8402F" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="160" y="360" class="row-text">HN · GitHub 热榜</text>
+    <text x="160" y="390" class="row-sub">海外 AI 博主 + 可选全网搜</text>
+
+    <!-- 细节点 2 -->
+    <rect x="90" y="436" width="328" height="102" rx="14" fill="#FAF7F0" stroke="#1F1D1A" stroke-opacity="0.12" stroke-width="1.5" />
+    <!-- RSS 波纹 Icon -->
+    <circle cx="126" cy="487" r="20" fill="#FDF3E3" />
+    <circle cx="119" cy="494" r="3" fill="#B67113" />
+    <path d="M 118 484 A 10 10 0 0 1 128 494" fill="none" stroke="#B67113" stroke-width="2.6" stroke-linecap="round" />
+    <path d="M 118 476 A 18 18 0 0 1 136 494" fill="none" stroke="#B67113" stroke-width="2.6" stroke-linecap="round" />
+    <text x="160" y="480" class="row-text">9 路 RSS 热榜扩展</text>
+    <text x="160" y="510" class="row-sub">少数派 · 36氪 · V2EX · 知乎</text>
+
+    <!-- 细节点 3 -->
+    <rect x="90" y="556" width="328" height="136" rx="14" fill="#F2EDE2" />
+    <!-- 查重勾 Icon -->
+    <circle cx="126" cy="612" r="20" fill="#EBF4EF" />
+    <path d="M 117 612 L 123 618 L 136 604" fill="none" stroke="#2D6A4F" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="160" y="606" class="row-text">AI 提炼 + 历史查重</text>
+    <text x="160" y="636" class="row-sub">比对阿星旧文库自动打分</text>
+    <text x="160" y="666" class="row-sub">标出撞题风险，支持自填选题</text>
+  </g>
+
+  <!-- 箭头 1 -> 2 -->
+  <line x1="448" y1="462" x2="496" y2="462" stroke="#1F1D1A" stroke-width="4" marker-end="url(#arrowInk)" />
+
+  <!-- Step 2：写初稿 & 自动嵌新闻图 -->
+  <g filter="url(#shadow)">
+    <rect x="506" y="198" width="388" height="528" rx="22" fill="#FFFDF8" stroke="#1F1D1A" stroke-opacity="0.18" stroke-width="2" />
+    <!-- 顶部 Icon + 标题 -->
+    <rect x="536" y="228" width="56" height="56" rx="14" fill="#1F1D1A" />
+    <!-- 钢笔 Icon -->
+    <path d="M 552 268 L 556 254 L 572 238 L 580 246 L 564 262 Z" fill="none" stroke="#FAF7F0" stroke-width="2.6" stroke-linejoin="round" />
+    <line x1="552" y1="272" x2="578" y2="272" stroke="#FAF7F0" stroke-width="2.6" stroke-linecap="round" />
+
+    <text x="610" y="254" class="step-title">02 写稿 &amp; 嵌图</text>
+    <text x="610" y="280" class="row-sub">母稿为唯一事实源</text>
+
+    <!-- 细节点 1：新闻配图 -->
+    <rect x="536" y="316" width="328" height="114" rx="14" fill="#FAF7F0" stroke="#1F1D1A" stroke-opacity="0.12" stroke-width="1.5" />
+    <!-- 图片 Icon -->
+    <rect x="552" y="346" width="40" height="34" rx="7" fill="#EEF4FF" stroke="#3370FF" stroke-width="2.2" />
+    <circle cx="564" cy="358" r="3.5" fill="#3370FF" />
+    <path d="M 555 376 L 566 365 L 574 372 L 581 364 L 589 376" fill="none" stroke="#3370FF" stroke-width="2.2" stroke-linejoin="round" />
+    <text x="608" y="356" class="row-text">自动抓真实新闻图</text>
+    <text x="608" y="386" class="row-sub">高清原图存入 _资源/</text>
+    <text x="608" y="414" class="row-sub" style="fill:#C8402F;font-weight:700;">拦截假路径 · 彻底零裂图</text>
+
+    <!-- 细节点 2：AI 写作 -->
+    <rect x="536" y="448" width="328" height="114" rx="14" fill="#FAF7F0" stroke="#1F1D1A" stroke-opacity="0.12" stroke-width="1.5" />
+    <!-- 终端/文档 Icon -->
+    <rect x="552" y="478" width="40" height="34" rx="7" fill="#F2EDE2" stroke="#1F1D1A" stroke-width="2.2" />
+    <path d="M 560 490 L 567 496 L 560 502" fill="none" stroke="#1F1D1A" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+    <line x1="572" y1="502" x2="584" y2="502" stroke="#1F1D1A" stroke-width="2.4" stroke-linecap="round" />
+    <text x="608" y="488" class="row-text">本机 CLI 生成母稿</text>
+    <text x="608" y="518" class="row-sub">Codex / Claude 一键切换</text>
+    <text x="608" y="546" class="row-sub">默认饼干风 · 可切阿星唠嗑风</text>
+
+    <!-- 细节点 3：打回局部精修 -->
+    <rect x="536" y="580" width="328" height="112" rx="14" fill="#F2EDE2" />
+    <!-- 循环精修 Icon -->
+    <circle cx="572" cy="636" r="20" fill="#FFFDF8" />
+    <path d="M 563 632 A 10 10 0 0 1 581 632" fill="none" stroke="#1F1D1A" stroke-width="2.6" stroke-linecap="round" />
+    <path d="M 581 640 A 10 10 0 0 1 563 640" fill="none" stroke="#1F1D1A" stroke-width="2.6" stroke-linecap="round" />
+    <text x="608" y="626" class="row-text">支持带母稿局部精修</text>
+    <text x="608" y="656" class="row-sub">打回重写保留好段落</text>
+    <text x="608" y="680" class="row-sub">不推倒重来，更省 Token</text>
+  </g>
+
+  <!-- 箭头 2 -> 3 -->
+  <line x1="894" y1="462" x2="942" y2="462" stroke="#C8402F" stroke-width="4" marker-end="url(#arrowRed)" />
+
+  <!-- Step 3：人工拍板门（朱砂红 C 位 + 醒目飞书卡片通知！） -->
+  <g filter="url(#shadow)">
+    <rect x="952" y="182" width="400" height="560" rx="24" fill="#C8402F" />
+    <!-- 顶部 Icon + 标题 -->
+    <rect x="984" y="216" width="56" height="56" rx="14" fill="#FAF7F0" />
+    <!-- 印章/审核通过 Icon -->
+    <circle cx="1012" cy="244" r="15" fill="none" stroke="#C8402F" stroke-width="2.8" />
+    <path d="M 1004 244 L 1010 250 L 1021 238" fill="none" stroke="#C8402F" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+
+    <text x="1058" y="242" class="step-title" style="fill:#FAF7F0;">03 人工拍板门</text>
+    <text x="1058" y="268" class="row-sub" style="fill:#FDE4DF;">质量守门 · 挂起零占用</text>
+
+    <!-- 重点亮出：飞书 + 桌面通知卡片 -->
+    <rect x="984" y="302" width="336" height="122" rx="14" fill="#FAF7F0" />
+    <!-- 飞书蓝 Icon -->
+    <circle cx="1022" cy="344" r="20" fill="#3370FF" />
+    <path d="M 1013 337 L 1033 344 L 1017 351 L 1021 344 Z" fill="#FFFFFF" />
+    <text x="1056" y="338" class="row-text" style="fill:#1D4ED8;">飞书机器人交互卡片</text>
+    <text x="1056" y="366" class="row-sub">桌面弹窗 · Webhook 同步提醒</text>
+    <text x="1004" y="404" class="row-sub" style="fill:#1F1D1A;font-weight:600;">初稿一写完自动推提醒，不用盯网页</text>
+
+    <!-- 挂起零占用 & 事件日志 -->
+    <rect x="984" y="442" width="336" height="122" rx="14" fill="#A93021" />
+    <!-- 暂停 Icon -->
+    <rect x="1008" y="472" width="8" height="28" rx="3" fill="#FAF7F0" />
+    <rect x="1024" y="472" width="8" height="28" rx="3" fill="#FAF7F0" />
+    <text x="1054" y="482" class="row-text" style="fill:#FAF7F0;">挂起退出 · 零进程占用</text>
+    <text x="1054" y="512" class="row-sub" style="fill:#FDE4DF;">状态写入事件日志</text>
+    <text x="1008" y="546" class="row-sub" style="fill:#FDE4DF;">哪怕重启电脑，回来照样接着跑</text>
+
+    <!-- 底部通过按钮视觉 -->
+    <rect x="984" y="588" width="336" height="116" rx="14" fill="#FAF7F0" />
+    <text x="1152" y="632" text-anchor="middle" class="row-text">在线微调母稿 &amp; 封面三行字</text>
+    <rect x="1018" y="648" width="268" height="42" rx="10" fill="#C8402F" />
+    <text x="1152" y="676" text-anchor="middle" style="font-size:21px;font-weight:800;fill:#FAF7F0;">点「通过」并发出三端 →</text>
+  </g>
+
+  <!-- 箭头 3 -> 4 -->
+  <line x1="1352" y1="462" x2="1400" y2="462" stroke="#2D6A4F" stroke-width="4" marker-end="url(#arrowGreen)" />
+
+  <!-- Step 4：三路并发分发 + 中文平铺交付 -->
+  <g filter="url(#shadow)">
+    <rect x="1410" y="198" width="450" height="528" rx="22" fill="#FFFDF8" stroke="#2D6A4F" stroke-width="3" />
+    <!-- 顶部 Icon + 标题 -->
+    <rect x="1440" y="228" width="56" height="56" rx="14" fill="#2D6A4F" />
+    <!-- 并发分支 Icon -->
+    <circle cx="1456" cy="256" r="4" fill="#FAF7F0" />
+    <circle cx="1482" cy="242" r="4" fill="#FAF7F0" />
+    <circle cx="1482" cy="256" r="4" fill="#FAF7F0" />
+    <circle cx="1482" cy="270" r="4" fill="#FAF7F0" />
+    <path d="M 1460 256 L 1478 242 M 1460 256 L 1478 256 M 1460 256 L 1478 270" stroke="#FAF7F0" stroke-width="2.4" />
+
+    <text x="1514" y="254" class="step-title" style="fill:#2D6A4F;">04 三路并发交付</text>
+    <text x="1514" y="280" class="row-sub">并行生成 · 单路可重试</text>
+
+    <!-- 成品 1：公众号排版 -->
+    <rect x="1440" y="316" width="390" height="92" rx="14" fill="#EBF4EF" stroke="#2D6A4F" stroke-opacity="0.3" stroke-width="1.5" />
+    <!-- 排版文档 Icon -->
+    <rect x="1458" y="342" width="36" height="40" rx="6" fill="#2D6A4F" />
+    <line x1="1466" y1="354" x2="1486" y2="354" stroke="#FAF7F0" stroke-width="2.5" stroke-linecap="round" />
+    <line x1="1466" y1="363" x2="1486" y2="363" stroke="#FAF7F0" stroke-width="2.5" stroke-linecap="round" />
+    <line x1="1466" y1="372" x2="1478" y2="372" stroke="#FAF7F0" stroke-width="2.5" stroke-linecap="round" />
+    <text x="1510" y="356" class="row-text" style="fill:#2D6A4F;">公众号排版.html</text>
+    <text x="1510" y="386" class="row-sub">大气+阿星 · 新闻图直嵌 · 一键粘</text>
+
+    <!-- 成品 2：双端封面 -->
+    <rect x="1440" y="424" width="390" height="92" rx="14" fill="#FAF7F0" stroke="#1F1D1A" stroke-opacity="0.14" stroke-width="1.5" />
+    <!-- 双画幅 Icon -->
+    <rect x="1456" y="448" width="24" height="16" rx="3" fill="#C8402F" />
+    <rect x="1472" y="460" width="20" height="28" rx="3" fill="#1F1D1A" stroke="#FAF7F0" stroke-width="2" />
+    <text x="1510" y="464" class="row-text">双端爆款封面</text>
+    <text x="1510" y="494" class="row-sub">公众号 2.35:1 + 小红书 3:4</text>
+
+    <!-- 成品 3：90秒口播 -->
+    <rect x="1440" y="532" width="390" height="92" rx="14" fill="#FAF7F0" stroke="#1F1D1A" stroke-opacity="0.14" stroke-width="1.5" />
+    <!-- 麦克风 Icon -->
+    <rect x="1469" y="554" width="14" height="24" rx="7" fill="#1F1D1A" />
+    <path d="M 1461 572 A 15 15 0 0 0 1491 572" fill="none" stroke="#1F1D1A" stroke-width="2.6" stroke-linecap="round" />
+    <line x1="1476" y1="587" x2="1476" y2="594" stroke="#1F1D1A" stroke-width="2.6" stroke-linecap="round" />
+    <text x="1510" y="572" class="row-text">90 秒纯提词口播稿</text>
+    <text x="1510" y="602" class="row-sub">无批注大白话 · 贴进提词器即念</text>
+
+    <!-- 底部中文平铺归档条 -->
+    <rect x="1440" y="640" width="390" height="58" rx="12" fill="#1F1D1A" />
+    <!-- 文件夹 Icon -->
+    <path d="M 1460 658 L 1471 658 L 1475 662 L 1488 662 L 1488 680 L 1460 680 Z" fill="none" stroke="#FAF7F0" stroke-width="2.2" stroke-linejoin="round" />
+    <text x="1504" y="676" style="font-size:19px;font-weight:700;fill:#FAF7F0;">中文平铺交付清单 + _资源/ 隔离</text>
+  </g>
+
+  <!-- ==================== 底部底座：4 大核心系统结构能力（全中文，不写 Skill 英文名） ==================== -->
+  <rect x="60" y="794" width="1800" height="232" rx="22" fill="#F2EDE2" stroke="#1F1D1A" stroke-opacity="0.14" stroke-width="1.5" />
+  <text x="92" y="838" class="base-label">底层架构支撑 · 让系统稳跑、可恢复、随时扩展新能力</text>
+
+  <!-- 底座 1：事件日志与续跑 -->
+  <rect x="92" y="862" width="416" height="136" rx="16" fill="#FFFDF8" stroke="#1F1D1A" stroke-opacity="0.14" stroke-width="1.5" />
+  <circle cx="136" cy="930" r="24" fill="#EBF4EF" />
+  <path d="M 126 922 L 146 922 M 126 930 L 146 930 M 126 938 L 138 938" stroke="#2D6A4F" stroke-width="2.6" stroke-linecap="round" />
+  <text x="176" y="922" class="base-title">事件日志 · 重启续跑</text>
+  <text x="176" y="954" class="base-sub">状态可重放 · 防死循环熔断</text>
+
+  <!-- 底座 2：AI 写作引擎 -->
+  <rect x="532" y="862" width="416" height="136" rx="16" fill="#FFFDF8" stroke="#1F1D1A" stroke-opacity="0.14" stroke-width="1.5" />
+  <circle cx="576" cy="930" r="24" fill="#FBECE6" />
+  <rect x="564" y="918" width="24" height="24" rx="5" fill="none" stroke="#C8402F" stroke-width="2.4" />
+  <circle cx="572" cy="928" r="2" fill="#C8402F" />
+  <circle cx="580" cy="928" r="2" fill="#C8402F" />
+  <path d="M 571 935 L 581 935" stroke="#C8402F" stroke-width="2.2" stroke-linecap="round" />
+  <text x="616" y="922" class="base-title">本机 AI 引擎调度</text>
+  <text x="616" y="954" class="base-sub">Codex / Claude 自由切换</text>
+
+  <!-- 底座 3：多通道通知（飞书 / 桌面 / Webhook） -->
+  <rect x="972" y="862" width="416" height="136" rx="16" fill="#FFFDF8" stroke="#3370FF" stroke-opacity="0.3" stroke-width="1.5" />
+  <circle cx="1016" cy="930" r="24" fill="#EEF4FF" />
+  <circle cx="1016" cy="930" r="14" fill="#3370FF" />
+  <path d="M 1009 925 L 1024 930 L 1012 935 L 1015 930 Z" fill="#FFFFFF" />
+  <text x="1056" y="922" class="base-title" style="fill:#1D4ED8;">多通道消息触达</text>
+  <text x="1056" y="954" class="base-sub">飞书卡片 · 桌面弹窗 · Webhook</text>
+
+  <!-- 底座 4：插件化扩展 -->
+  <rect x="1412" y="862" width="416" height="136" rx="16" fill="#FFFDF8" stroke="#1F1D1A" stroke-opacity="0.14" stroke-width="1.5" />
+  <circle cx="1456" cy="930" r="24" fill="#FDF3E3" />
+  <rect x="1445" y="919" width="10" height="10" rx="2" fill="#B67113" />
+  <rect x="1458" y="919" width="10" height="10" rx="2" fill="#B67113" fill-opacity="0.45" />
+  <rect x="1445" y="932" width="10" height="10" rx="2" fill="#B67113" fill-opacity="0.45" />
+  <rect x="1458" y="932" width="10" height="10" rx="2" fill="#B67113" />
+  <text x="1496" y="922" class="base-title">插件自动发现扩展</text>
+  <text x="1496" y="954" class="base-sub">加新能力只加文件，不改旧代码</text>
+</svg>
